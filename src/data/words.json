@@ -1,0 +1,14167 @@
+[
+{
+"en": "the",
+"az": "(müəyyənlik artikli)",
+"level": "ngsl"
+},
+{
+"en": "be",
+"az": "olmaq",
+"level": "ngsl"
+},
+{
+"en": "and",
+"az": "və",
+"level": "ngsl"
+},
+{
+"en": "of",
+"az": "-ın, -in (aid)",
+"level": "ngsl"
+},
+{
+"en": "to",
+"az": "-a, -ə; -mək",
+"level": "ngsl"
+},
+{
+"en": "a",
+"az": "bir",
+"level": "ngsl"
+},
+{
+"en": "in",
+"az": "-da, -də; içində",
+"level": "ngsl"
+},
+{
+"en": "have",
+"az": "malik olmaq",
+"level": "ngsl"
+},
+{
+"en": "it",
+"az": "o (cansız)",
+"level": "ngsl"
+},
+{
+"en": "you",
+"az": "sən, siz",
+"level": "ngsl"
+},
+{
+"en": "he",
+"az": "o (kişi)",
+"level": "ngsl"
+},
+{
+"en": "for",
+"az": "üçün",
+"level": "ngsl"
+},
+{
+"en": "they",
+"az": "onlar",
+"level": "ngsl"
+},
+{
+"en": "not",
+"az": "deyil",
+"level": "ngsl"
+},
+{
+"en": "that",
+"az": "o; ki",
+"level": "ngsl"
+},
+{
+"en": "we",
+"az": "biz",
+"level": "ngsl"
+},
+{
+"en": "on",
+"az": "üstündə",
+"level": "ngsl"
+},
+{
+"en": "with",
+"az": "ilə",
+"level": "ngsl"
+},
+{
+"en": "this",
+"az": "bu",
+"level": "ngsl"
+},
+{
+"en": "I",
+"az": "mən",
+"level": "ngsl"
+},
+{
+"en": "do",
+"az": "etmək",
+"level": "ngsl"
+},
+{
+"en": "as",
+"az": "kimi; olaraq",
+"level": "ngsl"
+},
+{
+"en": "at",
+"az": "-da, -də (yer/zaman)",
+"level": "ngsl"
+},
+{
+"en": "she",
+"az": "o (qadın)",
+"level": "ngsl"
+},
+{
+"en": "but",
+"az": "amma",
+"level": "ngsl"
+},
+{
+"en": "from",
+"az": "-dan, -dən",
+"level": "ngsl"
+},
+{
+"en": "by",
+"az": "tərəfindən; yanında",
+"level": "ngsl"
+},
+{
+"en": "will",
+"az": "-acaq (gələcək); iradə",
+"level": "ngsl"
+},
+{
+"en": "or",
+"az": "və ya",
+"level": "ngsl"
+},
+{
+"en": "say",
+"az": "demək",
+"level": "ngsl"
+},
+{
+"en": "go",
+"az": "getmək",
+"level": "ngsl"
+},
+{
+"en": "so",
+"az": "belə; buna görə",
+"level": "ngsl"
+},
+{
+"en": "all",
+"az": "hamısı, bütün",
+"level": "ngsl"
+},
+{
+"en": "if",
+"az": "əgər",
+"level": "ngsl"
+},
+{
+"en": "one",
+"az": "bir",
+"level": "ngsl"
+},
+{
+"en": "would",
+"az": "-ardı (şərt/ehtimal)",
+"level": "ngsl"
+},
+{
+"en": "about",
+"az": "haqqında; təxminən",
+"level": "ngsl"
+},
+{
+"en": "can",
+"az": "bilmək, bacarmaq",
+"level": "ngsl"
+},
+{
+"en": "which",
+"az": "hansı",
+"level": "ngsl"
+},
+{
+"en": "there",
+"az": "orada",
+"level": "ngsl"
+},
+{
+"en": "know",
+"az": "bilmək",
+"level": "ngsl"
+},
+{
+"en": "more",
+"az": "daha çox",
+"level": "ngsl"
+},
+{
+"en": "get",
+"az": "əldə etmək; olmaq",
+"level": "ngsl"
+},
+{
+"en": "who",
+"az": "kim",
+"level": "ngsl"
+},
+{
+"en": "like",
+"az": "bəyənmək; kimi",
+"level": "ngsl"
+},
+{
+"en": "when",
+"az": "nə vaxt",
+"level": "ngsl"
+},
+{
+"en": "think",
+"az": "düşünmək",
+"level": "ngsl"
+},
+{
+"en": "make",
+"az": "etmək, düzəltmək",
+"level": "ngsl"
+},
+{
+"en": "time",
+"az": "vaxt; dəfə",
+"level": "ngsl"
+},
+{
+"en": "see",
+"az": "görmək",
+"level": "ngsl"
+},
+{
+"en": "what",
+"az": "nə",
+"level": "ngsl"
+},
+{
+"en": "up",
+"az": "yuxarı",
+"level": "ngsl"
+},
+{
+"en": "some",
+"az": "bir qədər, bəzi",
+"level": "ngsl"
+},
+{
+"en": "other",
+"az": "başqa",
+"level": "ngsl"
+},
+{
+"en": "out",
+"az": "çöldə, çölə",
+"level": "ngsl"
+},
+{
+"en": "good",
+"az": "yaxşı",
+"level": "ngsl"
+},
+{
+"en": "people",
+"az": "insanlar",
+"level": "ngsl"
+},
+{
+"en": "year",
+"az": "il",
+"level": "ngsl"
+},
+{
+"en": "take",
+"az": "götürmək; aparmaq",
+"level": "ngsl"
+},
+{
+"en": "no",
+"az": "xeyr, yox",
+"level": "ngsl"
+},
+{
+"en": "well",
+"az": "yaxşı; kifayət",
+"level": "ngsl"
+},
+{
+"en": "because",
+"az": "çünki",
+"level": "ngsl"
+},
+{
+"en": "very",
+"az": "çox",
+"level": "ngsl"
+},
+{
+"en": "just",
+"az": "sadəcə; indicə",
+"level": "ngsl"
+},
+{
+"en": "come",
+"az": "gəlmək",
+"level": "ngsl"
+},
+{
+"en": "could",
+"az": "bilərdi (can-ın keçmişi)",
+"level": "ngsl"
+},
+{
+"en": "work",
+"az": "işləmək; iş",
+"level": "ngsl"
+},
+{
+"en": "use",
+"az": "istifadə etmək",
+"level": "ngsl"
+},
+{
+"en": "than",
+"az": "-dan, -dən (müqayisə)",
+"level": "ngsl"
+},
+{
+"en": "now",
+"az": "indi",
+"level": "ngsl"
+},
+{
+"en": "then",
+"az": "sonra, o zaman",
+"level": "ngsl"
+},
+{
+"en": "also",
+"az": "həmçinin, də",
+"level": "ngsl"
+},
+{
+"en": "into",
+"az": "içinə",
+"level": "ngsl"
+},
+{
+"en": "only",
+"az": "yalnız",
+"level": "ngsl"
+},
+{
+"en": "look",
+"az": "baxmaq",
+"level": "ngsl"
+},
+{
+"en": "want",
+"az": "istəmək",
+"level": "ngsl"
+},
+{
+"en": "give",
+"az": "vermək",
+"level": "ngsl"
+},
+{
+"en": "first",
+"az": "birinci, ilk",
+"level": "ngsl"
+},
+{
+"en": "new",
+"az": "yeni",
+"level": "ngsl"
+},
+{
+"en": "way",
+"az": "yol, üsul",
+"level": "ngsl"
+},
+{
+"en": "find",
+"az": "tapmaq",
+"level": "ngsl"
+},
+{
+"en": "over",
+"az": "üstündən; bitmiş",
+"level": "ngsl"
+},
+{
+"en": "any",
+"az": "hər hansı",
+"level": "ngsl"
+},
+{
+"en": "after",
+"az": "sonra",
+"level": "ngsl"
+},
+{
+"en": "day",
+"az": "gün",
+"level": "ngsl"
+},
+{
+"en": "where",
+"az": "harada",
+"level": "ngsl"
+},
+{
+"en": "thing",
+"az": "şey",
+"level": "ngsl"
+},
+{
+"en": "most",
+"az": "ən çox",
+"level": "ngsl"
+},
+{
+"en": "should",
+"az": "-malıdır, lazımdır",
+"level": "ngsl"
+},
+{
+"en": "need",
+"az": "ehtiyac duymaq",
+"level": "ngsl"
+},
+{
+"en": "much",
+"az": "çox (miqdar)",
+"level": "ngsl"
+},
+{
+"en": "right",
+"az": "düzgün; sağ; hüquq",
+"level": "ngsl"
+},
+{
+"en": "how",
+"az": "necə",
+"level": "ngsl"
+},
+{
+"en": "back",
+"az": "arxa; geri",
+"level": "ngsl"
+},
+{
+"en": "mean",
+"az": "nəzərdə tutmaq; demək",
+"level": "ngsl"
+},
+{
+"en": "even",
+"az": "hətta",
+"level": "ngsl"
+},
+{
+"en": "may",
+"az": "ola bilər; icazə var",
+"level": "ngsl"
+},
+{
+"en": "here",
+"az": "burada",
+"level": "ngsl"
+},
+{
+"en": "many",
+"az": "çox (sayca)",
+"level": "ngsl"
+},
+{
+"en": "such",
+"az": "belə",
+"level": "ngsl"
+},
+{
+"en": "last",
+"az": "sonuncu; davam etmək",
+"level": "ngsl"
+},
+{
+"en": "child",
+"az": "uşaq",
+"level": "ngsl"
+},
+{
+"en": "tell",
+"az": "demək, söyləmək",
+"level": "ngsl"
+},
+{
+"en": "really",
+"az": "həqiqətən",
+"level": "ngsl"
+},
+{
+"en": "call",
+"az": "zəng etmək; çağırmaq",
+"level": "ngsl"
+},
+{
+"en": "before",
+"az": "əvvəl",
+"level": "ngsl"
+},
+{
+"en": "company",
+"az": "şirkət",
+"level": "ngsl"
+},
+{
+"en": "through",
+"az": "içindən, vasitəsilə",
+"level": "ngsl"
+},
+{
+"en": "down",
+"az": "aşağı",
+"level": "ngsl"
+},
+{
+"en": "show",
+"az": "göstərmək",
+"level": "ngsl"
+},
+{
+"en": "life",
+"az": "həyat",
+"level": "ngsl"
+},
+{
+"en": "man",
+"az": "kişi",
+"level": "ngsl"
+},
+{
+"en": "change",
+"az": "dəyişmək; dəyişiklik",
+"level": "ngsl"
+},
+{
+"en": "place",
+"az": "yer",
+"level": "ngsl"
+},
+{
+"en": "long",
+"az": "uzun",
+"level": "ngsl"
+},
+{
+"en": "between",
+"az": "arasında",
+"level": "ngsl"
+},
+{
+"en": "feel",
+"az": "hiss etmək",
+"level": "ngsl"
+},
+{
+"en": "too",
+"az": "həm də; həddindən artıq",
+"level": "ngsl"
+},
+{
+"en": "still",
+"az": "hələ də",
+"level": "ngsl"
+},
+{
+"en": "problem",
+"az": "problem",
+"level": "ngsl"
+},
+{
+"en": "write",
+"az": "yazmaq",
+"level": "ngsl"
+},
+{
+"en": "same",
+"az": "eyni",
+"level": "ngsl"
+},
+{
+"en": "lot",
+"az": "çox (a lot — çoxlu)",
+"level": "ngsl"
+},
+{
+"en": "great",
+"az": "əla, böyük",
+"level": "ngsl"
+},
+{
+"en": "try",
+"az": "cəhd etmək",
+"level": "ngsl"
+},
+{
+"en": "leave",
+"az": "tərk etmək; getmək",
+"level": "ngsl"
+},
+{
+"en": "number",
+"az": "rəqəm, nömrə",
+"level": "ngsl"
+},
+{
+"en": "both",
+"az": "hər ikisi",
+"level": "ngsl"
+},
+{
+"en": "own",
+"az": "öz; sahib olmaq",
+"level": "ngsl"
+},
+{
+"en": "part",
+"az": "hissə",
+"level": "ngsl"
+},
+{
+"en": "point",
+"az": "məqam; nöqtə",
+"level": "ngsl"
+},
+{
+"en": "little",
+"az": "kiçik; az",
+"level": "ngsl"
+},
+{
+"en": "help",
+"az": "kömək etmək",
+"level": "ngsl"
+},
+{
+"en": "ask",
+"az": "soruşmaq",
+"level": "ngsl"
+},
+{
+"en": "meet",
+"az": "görüşmək, tanış olmaq",
+"level": "ngsl"
+},
+{
+"en": "start",
+"az": "başlamaq",
+"level": "ngsl"
+},
+{
+"en": "talk",
+"az": "danışmaq; söhbət",
+"level": "ngsl"
+},
+{
+"en": "something",
+"az": "nəsə",
+"level": "ngsl"
+},
+{
+"en": "put",
+"az": "qoymaq",
+"level": "ngsl"
+},
+{
+"en": "another",
+"az": "başqa, digər",
+"level": "ngsl"
+},
+{
+"en": "become",
+"az": "olmaq, çevrilmək",
+"level": "ngsl"
+},
+{
+"en": "interest",
+"az": "maraq",
+"level": "ngsl"
+},
+{
+"en": "country",
+"az": "ölkə",
+"level": "ngsl"
+},
+{
+"en": "old",
+"az": "qoca, köhnə",
+"level": "ngsl"
+},
+{
+"en": "each",
+"az": "hər biri",
+"level": "ngsl"
+},
+{
+"en": "school",
+"az": "məktəb",
+"level": "ngsl"
+},
+{
+"en": "late",
+"az": "gec",
+"level": "ngsl"
+},
+{
+"en": "high",
+"az": "hündür, yüksək",
+"level": "ngsl"
+},
+{
+"en": "different",
+"az": "fərqli",
+"level": "ngsl"
+},
+{
+"en": "off",
+"az": "söndürülmüş; uzaqda",
+"level": "ngsl"
+},
+{
+"en": "next",
+"az": "növbəti",
+"level": "ngsl"
+},
+{
+"en": "end",
+"az": "son; bitmək",
+"level": "ngsl"
+},
+{
+"en": "live",
+"az": "yaşamaq",
+"level": "ngsl"
+},
+{
+"en": "why",
+"az": "niyə",
+"level": "ngsl"
+},
+{
+"en": "while",
+"az": "-ərkən; müddət",
+"level": "ngsl"
+},
+{
+"en": "world",
+"az": "dünya",
+"level": "ngsl"
+},
+{
+"en": "week",
+"az": "həftə",
+"level": "ngsl"
+},
+{
+"en": "play",
+"az": "oynamaq",
+"level": "ngsl"
+},
+{
+"en": "might",
+"az": "ola bilər",
+"level": "ngsl"
+},
+{
+"en": "must",
+"az": "məcburdur, lazımdır",
+"level": "ngsl"
+},
+{
+"en": "home",
+"az": "ev",
+"level": "ngsl"
+},
+{
+"en": "never",
+"az": "heç vaxt",
+"level": "ngsl"
+},
+{
+"en": "include",
+"az": "daxil etmək",
+"level": "ngsl"
+},
+{
+"en": "course",
+"az": "kurs; gediş",
+"level": "ngsl"
+},
+{
+"en": "house",
+"az": "ev (bina)",
+"level": "ngsl"
+},
+{
+"en": "report",
+"az": "hesabat",
+"level": "ngsl"
+},
+{
+"en": "group",
+"az": "qrup",
+"level": "ngsl"
+},
+{
+"en": "case",
+"az": "hal, vəziyyət",
+"level": "ngsl"
+},
+{
+"en": "woman",
+"az": "qadın",
+"level": "ngsl"
+},
+{
+"en": "around",
+"az": "ətrafında",
+"level": "ngsl"
+},
+{
+"en": "book",
+"az": "kitab",
+"level": "ngsl"
+},
+{
+"en": "family",
+"az": "ailə",
+"level": "ngsl"
+},
+{
+"en": "seem",
+"az": "görünmək",
+"level": "ngsl"
+},
+{
+"en": "let",
+"az": "icazə vermək",
+"level": "ngsl"
+},
+{
+"en": "again",
+"az": "yenidən",
+"level": "ngsl"
+},
+{
+"en": "kind",
+"az": "mehriban; növ",
+"level": "ngsl"
+},
+{
+"en": "keep",
+"az": "saxlamaq",
+"level": "ngsl"
+},
+{
+"en": "hear",
+"az": "eşitmək",
+"level": "ngsl"
+},
+{
+"en": "system",
+"az": "sistem",
+"level": "ngsl"
+},
+{
+"en": "every",
+"az": "hər",
+"level": "ngsl"
+},
+{
+"en": "question",
+"az": "sual",
+"level": "ngsl"
+},
+{
+"en": "during",
+"az": "ərzində",
+"level": "ngsl"
+},
+{
+"en": "always",
+"az": "həmişə",
+"level": "ngsl"
+},
+{
+"en": "big",
+"az": "böyük",
+"level": "ngsl"
+},
+{
+"en": "set",
+"az": "qoymaq; dəst",
+"level": "ngsl"
+},
+{
+"en": "small",
+"az": "kiçik",
+"level": "ngsl"
+},
+{
+"en": "study",
+"az": "öyrənmək, oxumaq",
+"level": "ngsl"
+},
+{
+"en": "follow",
+"az": "izləmək, ardınca getmək",
+"level": "ngsl"
+},
+{
+"en": "begin",
+"az": "başlamaq",
+"level": "ngsl"
+},
+{
+"en": "important",
+"az": "vacib",
+"level": "ngsl"
+},
+{
+"en": "since",
+"az": "-dən bəri; çünki",
+"level": "ngsl"
+},
+{
+"en": "run",
+"az": "qaçmaq",
+"level": "ngsl"
+},
+{
+"en": "under",
+"az": "altında",
+"level": "ngsl"
+},
+{
+"en": "turn",
+"az": "dönmək; növbə",
+"level": "ngsl"
+},
+{
+"en": "few",
+"az": "az sayda",
+"level": "ngsl"
+},
+{
+"en": "bring",
+"az": "gətirmək",
+"level": "ngsl"
+},
+{
+"en": "early",
+"az": "tez, erkən",
+"level": "ngsl"
+},
+{
+"en": "hand",
+"az": "əl",
+"level": "ngsl"
+},
+{
+"en": "state",
+"az": "dövlət; vəziyyət",
+"level": "ngsl"
+},
+{
+"en": "move",
+"az": "hərəkət etmək; köçmək",
+"level": "ngsl"
+},
+{
+"en": "money",
+"az": "pul",
+"level": "ngsl"
+},
+{
+"en": "fact",
+"az": "fakt",
+"level": "ngsl"
+},
+{
+"en": "however",
+"az": "lakin, ancaq",
+"level": "ngsl"
+},
+{
+"en": "area",
+"az": "sahə, ərazi",
+"level": "ngsl"
+},
+{
+"en": "provide",
+"az": "təmin etmək",
+"level": "ngsl"
+},
+{
+"en": "name",
+"az": "ad",
+"level": "ngsl"
+},
+{
+"en": "read",
+"az": "oxumaq",
+"level": "ngsl"
+},
+{
+"en": "friend",
+"az": "dost",
+"level": "ngsl"
+},
+{
+"en": "month",
+"az": "ay",
+"level": "ngsl"
+},
+{
+"en": "large",
+"az": "iri, geniş",
+"level": "ngsl"
+},
+{
+"en": "business",
+"az": "biznes, iş",
+"level": "ngsl"
+},
+{
+"en": "without",
+"az": "-sız, -siz",
+"level": "ngsl"
+},
+{
+"en": "information",
+"az": "məlumat",
+"level": "ngsl"
+},
+{
+"en": "open",
+"az": "açıq; açmaq",
+"level": "ngsl"
+},
+{
+"en": "order",
+"az": "sifariş; əmr",
+"level": "ngsl"
+},
+{
+"en": "government",
+"az": "hökumət",
+"level": "ngsl"
+},
+{
+"en": "word",
+"az": "söz",
+"level": "ngsl"
+},
+{
+"en": "issue",
+"az": "məsələ",
+"level": "ngsl"
+},
+{
+"en": "market",
+"az": "bazar",
+"level": "ngsl"
+},
+{
+"en": "pay",
+"az": "ödəmək",
+"level": "ngsl"
+},
+{
+"en": "build",
+"az": "tikmək, qurmaq",
+"level": "ngsl"
+},
+{
+"en": "hold",
+"az": "tutmaq",
+"level": "ngsl"
+},
+{
+"en": "service",
+"az": "xidmət",
+"level": "ngsl"
+},
+{
+"en": "against",
+"az": "əleyhinə, qarşı",
+"level": "ngsl"
+},
+{
+"en": "believe",
+"az": "inanmaq",
+"level": "ngsl"
+},
+{
+"en": "second",
+"az": "saniyə; ikinci",
+"level": "ngsl"
+},
+{
+"en": "though",
+"az": "baxmayaraq",
+"level": "ngsl"
+},
+{
+"en": "yes",
+"az": "bəli",
+"level": "ngsl"
+},
+{
+"en": "love",
+"az": "sevmək; sevgi",
+"level": "ngsl"
+},
+{
+"en": "increase",
+"az": "artmaq; artırmaq",
+"level": "ngsl"
+},
+{
+"en": "job",
+"az": "iş, vəzifə",
+"level": "ngsl"
+},
+{
+"en": "plan",
+"az": "plan",
+"level": "ngsl"
+},
+{
+"en": "result",
+"az": "nəticə",
+"level": "ngsl"
+},
+{
+"en": "away",
+"az": "uzaqda, kənarda",
+"level": "ngsl"
+},
+{
+"en": "example",
+"az": "nümunə, misal",
+"level": "ngsl"
+},
+{
+"en": "happen",
+"az": "baş vermək",
+"level": "ngsl"
+},
+{
+"en": "offer",
+"az": "təklif etmək",
+"level": "ngsl"
+},
+{
+"en": "young",
+"az": "gənc",
+"level": "ngsl"
+},
+{
+"en": "close",
+"az": "bağlamaq; yaxın",
+"level": "ngsl"
+},
+{
+"en": "program",
+"az": "proqram",
+"level": "ngsl"
+},
+{
+"en": "lead",
+"az": "rəhbərlik etmək; aparmaq",
+"level": "ngsl"
+},
+{
+"en": "buy",
+"az": "almaq",
+"level": "ngsl"
+},
+{
+"en": "understand",
+"az": "başa düşmək",
+"level": "ngsl"
+},
+{
+"en": "thank",
+"az": "təşəkkür etmək",
+"level": "ngsl"
+},
+{
+"en": "far",
+"az": "uzaq",
+"level": "ngsl"
+},
+{
+"en": "today",
+"az": "bu gün",
+"level": "ngsl"
+},
+{
+"en": "hour",
+"az": "saat (60 dəqiqə)",
+"level": "ngsl"
+},
+{
+"en": "student",
+"az": "tələbə",
+"level": "ngsl"
+},
+{
+"en": "face",
+"az": "üz; üzləşmək",
+"level": "ngsl"
+},
+{
+"en": "hope",
+"az": "ümid",
+"level": "ngsl"
+},
+{
+"en": "idea",
+"az": "fikir, ideya",
+"level": "ngsl"
+},
+{
+"en": "cost",
+"az": "qiymət; başa gəlmək",
+"level": "ngsl"
+},
+{
+"en": "less",
+"az": "daha az",
+"level": "ngsl"
+},
+{
+"en": "room",
+"az": "otaq",
+"level": "ngsl"
+},
+{
+"en": "until",
+"az": "-a qədər",
+"level": "ngsl"
+},
+{
+"en": "reason",
+"az": "səbəb",
+"level": "ngsl"
+},
+{
+"en": "form",
+"az": "forma; blank",
+"level": "ngsl"
+},
+{
+"en": "spend",
+"az": "xərcləmək; keçirmək (vaxt)",
+"level": "ngsl"
+},
+{
+"en": "head",
+"az": "baş",
+"level": "ngsl"
+},
+{
+"en": "car",
+"az": "maşın",
+"level": "ngsl"
+},
+{
+"en": "learn",
+"az": "öyrənmək",
+"level": "ngsl"
+},
+{
+"en": "level",
+"az": "səviyyə",
+"level": "ngsl"
+},
+{
+"en": "person",
+"az": "şəxs, adam",
+"level": "ngsl"
+},
+{
+"en": "experience",
+"az": "təcrübə",
+"level": "ngsl"
+},
+{
+"en": "once",
+"az": "bir dəfə",
+"level": "ngsl"
+},
+{
+"en": "member",
+"az": "üzv",
+"level": "ngsl"
+},
+{
+"en": "enough",
+"az": "kifayət qədər",
+"level": "ngsl"
+},
+{
+"en": "bad",
+"az": "pis",
+"level": "ngsl"
+},
+{
+"en": "city",
+"az": "şəhər",
+"level": "ngsl"
+},
+{
+"en": "night",
+"az": "gecə",
+"level": "ngsl"
+},
+{
+"en": "able",
+"az": "bacarıqlı, qadir",
+"level": "ngsl"
+},
+{
+"en": "support",
+"az": "dəstək",
+"level": "ngsl"
+},
+{
+"en": "whether",
+"az": "-mi, -sa",
+"level": "ngsl"
+},
+{
+"en": "line",
+"az": "xətt; sıra",
+"level": "ngsl"
+},
+{
+"en": "present",
+"az": "indiki; hədiyyə",
+"level": "ngsl"
+},
+{
+"en": "side",
+"az": "tərəf",
+"level": "ngsl"
+},
+{
+"en": "quite",
+"az": "kifayət qədər",
+"level": "ngsl"
+},
+{
+"en": "although",
+"az": "baxmayaraq ki",
+"level": "ngsl"
+},
+{
+"en": "sure",
+"az": "əmin",
+"level": "ngsl"
+},
+{
+"en": "term",
+"az": "termin; müddət",
+"level": "ngsl"
+},
+{
+"en": "least",
+"az": "ən az",
+"level": "ngsl"
+},
+{
+"en": "age",
+"az": "yaş",
+"level": "ngsl"
+},
+{
+"en": "low",
+"az": "alçaq, aşağı",
+"level": "ngsl"
+},
+{
+"en": "speak",
+"az": "danışmaq",
+"level": "ngsl"
+},
+{
+"en": "within",
+"az": "daxilində",
+"level": "ngsl"
+},
+{
+"en": "process",
+"az": "proses",
+"level": "ngsl"
+},
+{
+"en": "public",
+"az": "ictimai",
+"level": "ngsl"
+},
+{
+"en": "often",
+"az": "tez-tez",
+"level": "ngsl"
+},
+{
+"en": "train",
+"az": "qatar",
+"level": "ngsl"
+},
+{
+"en": "possible",
+"az": "mümkün",
+"level": "ngsl"
+},
+{
+"en": "actually",
+"az": "əslində",
+"level": "ngsl"
+},
+{
+"en": "rather",
+"az": "daha çox; kifayət qədər",
+"level": "ngsl"
+},
+{
+"en": "view",
+"az": "baxış, fikir",
+"level": "ngsl"
+},
+{
+"en": "together",
+"az": "birlikdə",
+"level": "ngsl"
+},
+{
+"en": "consider",
+"az": "nəzərə almaq, düşünmək",
+"level": "ngsl"
+},
+{
+"en": "price",
+"az": "qiymət",
+"level": "ngsl"
+},
+{
+"en": "parent",
+"az": "valideyn",
+"level": "ngsl"
+},
+{
+"en": "hard",
+"az": "çətin; bərk",
+"level": "ngsl"
+},
+{
+"en": "party",
+"az": "məclis; partiya",
+"level": "ngsl"
+},
+{
+"en": "local",
+"az": "yerli",
+"level": "ngsl"
+},
+{
+"en": "control",
+"az": "nəzarət; idarə etmək",
+"level": "ngsl"
+},
+{
+"en": "already",
+"az": "artıq",
+"level": "ngsl"
+},
+{
+"en": "concern",
+"az": "narahatlıq; əlaqədar olmaq",
+"level": "ngsl"
+},
+{
+"en": "product",
+"az": "məhsul",
+"level": "ngsl"
+},
+{
+"en": "lose",
+"az": "itirmək; uduzmaq",
+"level": "ngsl"
+},
+{
+"en": "story",
+"az": "hekayə",
+"level": "ngsl"
+},
+{
+"en": "almost",
+"az": "demək olar ki",
+"level": "ngsl"
+},
+{
+"en": "continue",
+"az": "davam etmək",
+"level": "ngsl"
+},
+{
+"en": "stand",
+"az": "ayaqda durmaq",
+"level": "ngsl"
+},
+{
+"en": "whole",
+"az": "bütöv",
+"level": "ngsl"
+},
+{
+"en": "yet",
+"az": "hələ; hələ də",
+"level": "ngsl"
+},
+{
+"en": "rate",
+"az": "nisbət, sürət",
+"level": "ngsl"
+},
+{
+"en": "care",
+"az": "qayğı; əhəmiyyət vermək",
+"level": "ngsl"
+},
+{
+"en": "expect",
+"az": "gözləmək, ummaq",
+"level": "ngsl"
+},
+{
+"en": "effect",
+"az": "təsir, nəticə",
+"level": "ngsl"
+},
+{
+"en": "sort",
+"az": "növ; çeşidləmək",
+"level": "ngsl"
+},
+{
+"en": "ever",
+"az": "nə vaxtsa",
+"level": "ngsl"
+},
+{
+"en": "anything",
+"az": "hər şey, heç nə",
+"level": "ngsl"
+},
+{
+"en": "cause",
+"az": "səbəb; səbəb olmaq",
+"level": "ngsl"
+},
+{
+"en": "fall",
+"az": "düşmək; payız",
+"level": "ngsl"
+},
+{
+"en": "deal",
+"az": "razılaşma; məşğul olmaq",
+"level": "ngsl"
+},
+{
+"en": "water",
+"az": "su",
+"level": "ngsl"
+},
+{
+"en": "send",
+"az": "göndərmək",
+"level": "ngsl"
+},
+{
+"en": "allow",
+"az": "icazə vermək",
+"level": "ngsl"
+},
+{
+"en": "soon",
+"az": "tezliklə",
+"level": "ngsl"
+},
+{
+"en": "watch",
+"az": "izləmək; qol saatı",
+"level": "ngsl"
+},
+{
+"en": "base",
+"az": "baza, əsas",
+"level": "ngsl"
+},
+{
+"en": "probably",
+"az": "yəqin ki",
+"level": "ngsl"
+},
+{
+"en": "suggest",
+"az": "təklif etmək",
+"level": "ngsl"
+},
+{
+"en": "past",
+"az": "keçmiş",
+"level": "ngsl"
+},
+{
+"en": "power",
+"az": "güc, hakimiyyət",
+"level": "ngsl"
+},
+{
+"en": "test",
+"az": "test, imtahan",
+"level": "ngsl"
+},
+{
+"en": "visit",
+"az": "ziyarət etmək",
+"level": "ngsl"
+},
+{
+"en": "center",
+"az": "mərkəz",
+"level": "ngsl"
+},
+{
+"en": "grow",
+"az": "böyümək",
+"level": "ngsl"
+},
+{
+"en": "nothing",
+"az": "heç nə",
+"level": "ngsl"
+},
+{
+"en": "return",
+"az": "qayıtmaq; qaytarmaq",
+"level": "ngsl"
+},
+{
+"en": "mother",
+"az": "ana",
+"level": "ngsl"
+},
+{
+"en": "walk",
+"az": "piyada getmək",
+"level": "ngsl"
+},
+{
+"en": "matter",
+"az": "məsələ; əhəmiyyəti olmaq",
+"level": "ngsl"
+},
+{
+"en": "mind",
+"az": "ağıl; etiraz etmək",
+"level": "ngsl"
+},
+{
+"en": "value",
+"az": "dəyər",
+"level": "ngsl"
+},
+{
+"en": "office",
+"az": "ofis",
+"level": "ngsl"
+},
+{
+"en": "record",
+"az": "qeyd; yazmaq",
+"level": "ngsl"
+},
+{
+"en": "stay",
+"az": "qalmaq",
+"level": "ngsl"
+},
+{
+"en": "force",
+"az": "güc; məcbur etmək",
+"level": "ngsl"
+},
+{
+"en": "stop",
+"az": "dayanmaq",
+"level": "ngsl"
+},
+{
+"en": "several",
+"az": "bir neçə",
+"level": "ngsl"
+},
+{
+"en": "light",
+"az": "işıq; yüngül",
+"level": "ngsl"
+},
+{
+"en": "develop",
+"az": "inkişaf etdirmək",
+"level": "ngsl"
+},
+{
+"en": "remember",
+"az": "xatırlamaq",
+"level": "ngsl"
+},
+{
+"en": "bit",
+"az": "az miqdar, parça",
+"level": "ngsl"
+},
+{
+"en": "share",
+"az": "bölüşmək; pay",
+"level": "ngsl"
+},
+{
+"en": "real",
+"az": "real, həqiqi",
+"level": "ngsl"
+},
+{
+"en": "answer",
+"az": "cavab",
+"level": "ngsl"
+},
+{
+"en": "sit",
+"az": "oturmaq",
+"level": "ngsl"
+},
+{
+"en": "figure",
+"az": "rəqəm; fiqur",
+"level": "ngsl"
+},
+{
+"en": "letter",
+"az": "məktub; hərf",
+"level": "ngsl"
+},
+{
+"en": "decide",
+"az": "qərar vermək",
+"level": "ngsl"
+},
+{
+"en": "language",
+"az": "dil",
+"level": "ngsl"
+},
+{
+"en": "subject",
+"az": "mövzu; fənn",
+"level": "ngsl"
+},
+{
+"en": "class",
+"az": "sinif, dərs",
+"level": "ngsl"
+},
+{
+"en": "development",
+"az": "inkişaf",
+"level": "ngsl"
+},
+{
+"en": "town",
+"az": "kiçik şəhər",
+"level": "ngsl"
+},
+{
+"en": "half",
+"az": "yarım",
+"level": "ngsl"
+},
+{
+"en": "minute",
+"az": "dəqiqə",
+"level": "ngsl"
+},
+{
+"en": "food",
+"az": "yemək, qida",
+"level": "ngsl"
+},
+{
+"en": "break",
+"az": "qırmaq; fasilə",
+"level": "ngsl"
+},
+{
+"en": "clear",
+"az": "aydın",
+"level": "ngsl"
+},
+{
+"en": "future",
+"az": "gələcək",
+"level": "ngsl"
+},
+{
+"en": "either",
+"az": "ya bu, ya o; hər ikisi",
+"level": "ngsl"
+},
+{
+"en": "ago",
+"az": "əvvəl (zaman)",
+"level": "ngsl"
+},
+{
+"en": "per",
+"az": "hər (başına)",
+"level": "ngsl"
+},
+{
+"en": "remain",
+"az": "qalmaq",
+"level": "ngsl"
+},
+{
+"en": "top",
+"az": "zirvə, üst",
+"level": "ngsl"
+},
+{
+"en": "among",
+"az": "arasında",
+"level": "ngsl"
+},
+{
+"en": "win",
+"az": "qazanmaq",
+"level": "ngsl"
+},
+{
+"en": "color",
+"az": "rəng",
+"level": "ngsl"
+},
+{
+"en": "involve",
+"az": "cəlb etmək, əhatə etmək",
+"level": "ngsl"
+},
+{
+"en": "reach",
+"az": "çatmaq",
+"level": "ngsl"
+},
+{
+"en": "social",
+"az": "sosial, ictimai",
+"level": "ngsl"
+},
+{
+"en": "period",
+"az": "dövr",
+"level": "ngsl"
+},
+{
+"en": "across",
+"az": "qarşı tərəfə, boyunca",
+"level": "ngsl"
+},
+{
+"en": "note",
+"az": "qeyd",
+"level": "ngsl"
+},
+{
+"en": "history",
+"az": "tarix",
+"level": "ngsl"
+},
+{
+"en": "create",
+"az": "yaratmaq",
+"level": "ngsl"
+},
+{
+"en": "drive",
+"az": "sürmək (maşın)",
+"level": "ngsl"
+},
+{
+"en": "along",
+"az": "boyunca",
+"level": "ngsl"
+},
+{
+"en": "type",
+"az": "növ",
+"level": "ngsl"
+},
+{
+"en": "sound",
+"az": "səs",
+"level": "ngsl"
+},
+{
+"en": "eye",
+"az": "göz",
+"level": "ngsl"
+},
+{
+"en": "music",
+"az": "musiqi",
+"level": "ngsl"
+},
+{
+"en": "game",
+"az": "oyun",
+"level": "ngsl"
+},
+{
+"en": "political",
+"az": "siyasi",
+"level": "ngsl"
+},
+{
+"en": "free",
+"az": "pulsuz; azad",
+"level": "ngsl"
+},
+{
+"en": "receive",
+"az": "almaq (qəbul)",
+"level": "ngsl"
+},
+{
+"en": "moment",
+"az": "an",
+"level": "ngsl"
+},
+{
+"en": "sale",
+"az": "satış; endirim",
+"level": "ngsl"
+},
+{
+"en": "policy",
+"az": "siyasət, qayda",
+"level": "ngsl"
+},
+{
+"en": "further",
+"az": "daha uzaq; əlavə",
+"level": "ngsl"
+},
+{
+"en": "body",
+"az": "bədən",
+"level": "ngsl"
+},
+{
+"en": "require",
+"az": "tələb etmək",
+"level": "ngsl"
+},
+{
+"en": "wait",
+"az": "gözləmək",
+"level": "ngsl"
+},
+{
+"en": "general",
+"az": "ümumi",
+"level": "ngsl"
+},
+{
+"en": "appear",
+"az": "görünmək, peyda olmaq",
+"level": "ngsl"
+},
+{
+"en": "toward",
+"az": "tərəfə doğru",
+"level": "ngsl"
+},
+{
+"en": "team",
+"az": "komanda",
+"level": "ngsl"
+},
+{
+"en": "easy",
+"az": "asan",
+"level": "ngsl"
+},
+{
+"en": "individual",
+"az": "fərdi; şəxs",
+"level": "ngsl"
+},
+{
+"en": "full",
+"az": "dolu",
+"level": "ngsl"
+},
+{
+"en": "black",
+"az": "qara",
+"level": "ngsl"
+},
+{
+"en": "sense",
+"az": "hiss; məna",
+"level": "ngsl"
+},
+{
+"en": "perhaps",
+"az": "bəlkə",
+"level": "ngsl"
+},
+{
+"en": "add",
+"az": "əlavə etmək",
+"level": "ngsl"
+},
+{
+"en": "rule",
+"az": "qayda",
+"level": "ngsl"
+},
+{
+"en": "pass",
+"az": "keçmək; vermək",
+"level": "ngsl"
+},
+{
+"en": "produce",
+"az": "istehsal etmək",
+"level": "ngsl"
+},
+{
+"en": "sell",
+"az": "satmaq",
+"level": "ngsl"
+},
+{
+"en": "short",
+"az": "qısa",
+"level": "ngsl"
+},
+{
+"en": "agree",
+"az": "razılaşmaq",
+"level": "ngsl"
+},
+{
+"en": "law",
+"az": "qanun",
+"level": "ngsl"
+},
+{
+"en": "everything",
+"az": "hər şey",
+"level": "ngsl"
+},
+{
+"en": "research",
+"az": "tədqiqat",
+"level": "ngsl"
+},
+{
+"en": "cover",
+"az": "örtmək",
+"level": "ngsl"
+},
+{
+"en": "paper",
+"az": "kağız",
+"level": "ngsl"
+},
+{
+"en": "position",
+"az": "mövqe, vəzifə",
+"level": "ngsl"
+},
+{
+"en": "near",
+"az": "yaxın",
+"level": "ngsl"
+},
+{
+"en": "human",
+"az": "insan",
+"level": "ngsl"
+},
+{
+"en": "computer",
+"az": "kompüter",
+"level": "ngsl"
+},
+{
+"en": "situation",
+"az": "vəziyyət",
+"level": "ngsl"
+},
+{
+"en": "staff",
+"az": "işçi heyəti",
+"level": "ngsl"
+},
+{
+"en": "activity",
+"az": "fəaliyyət",
+"level": "ngsl"
+},
+{
+"en": "film",
+"az": "film",
+"level": "ngsl"
+},
+{
+"en": "morning",
+"az": "səhər",
+"level": "ngsl"
+},
+{
+"en": "war",
+"az": "müharibə",
+"level": "ngsl"
+},
+{
+"en": "account",
+"az": "hesab; izahat",
+"level": "ngsl"
+},
+{
+"en": "shop",
+"az": "mağaza",
+"level": "ngsl"
+},
+{
+"en": "major",
+"az": "əsas, mühüm",
+"level": "ngsl"
+},
+{
+"en": "someone",
+"az": "kimsə",
+"level": "ngsl"
+},
+{
+"en": "above",
+"az": "yuxarıda, üstündə",
+"level": "ngsl"
+},
+{
+"en": "design",
+"az": "dizayn; layihələşdirmək",
+"level": "ngsl"
+},
+{
+"en": "event",
+"az": "hadisə, tədbir",
+"level": "ngsl"
+},
+{
+"en": "special",
+"az": "xüsusi",
+"level": "ngsl"
+},
+{
+"en": "sometimes",
+"az": "bəzən",
+"level": "ngsl"
+},
+{
+"en": "condition",
+"az": "şərt; vəziyyət",
+"level": "ngsl"
+},
+{
+"en": "carry",
+"az": "daşımaq",
+"level": "ngsl"
+},
+{
+"en": "choose",
+"az": "seçmək",
+"level": "ngsl"
+},
+{
+"en": "father",
+"az": "ata",
+"level": "ngsl"
+},
+{
+"en": "decision",
+"az": "qərar",
+"level": "ngsl"
+},
+{
+"en": "table",
+"az": "masa; cədvəl",
+"level": "ngsl"
+},
+{
+"en": "certain",
+"az": "əmin; müəyyən",
+"level": "ngsl"
+},
+{
+"en": "forward",
+"az": "irəli",
+"level": "ngsl"
+},
+{
+"en": "main",
+"az": "əsas",
+"level": "ngsl"
+},
+{
+"en": "die",
+"az": "ölmək",
+"level": "ngsl"
+},
+{
+"en": "bear",
+"az": "dözmək; ayı",
+"level": "ngsl"
+},
+{
+"en": "cut",
+"az": "kəsmək",
+"level": "ngsl"
+},
+{
+"en": "describe",
+"az": "təsvir etmək",
+"level": "ngsl"
+},
+{
+"en": "himself",
+"az": "özü (kişi)",
+"level": "ngsl"
+},
+{
+"en": "available",
+"az": "mövcud, əlçatan",
+"level": "ngsl"
+},
+{
+"en": "especially",
+"az": "xüsusilə",
+"level": "ngsl"
+},
+{
+"en": "strong",
+"az": "güclü",
+"level": "ngsl"
+},
+{
+"en": "rise",
+"az": "qalxmaq, artmaq",
+"level": "ngsl"
+},
+{
+"en": "girl",
+"az": "qız",
+"level": "ngsl"
+},
+{
+"en": "maybe",
+"az": "bəlkə",
+"level": "ngsl"
+},
+{
+"en": "community",
+"az": "icma",
+"level": "ngsl"
+},
+{
+"en": "else",
+"az": "başqa",
+"level": "ngsl"
+},
+{
+"en": "particular",
+"az": "xüsusi",
+"level": "ngsl"
+},
+{
+"en": "role",
+"az": "rol",
+"level": "ngsl"
+},
+{
+"en": "join",
+"az": "qoşulmaq",
+"level": "ngsl"
+},
+{
+"en": "difficult",
+"az": "çətin",
+"level": "ngsl"
+},
+{
+"en": "please",
+"az": "zəhmət olmasa",
+"level": "ngsl"
+},
+{
+"en": "detail",
+"az": "təfərrüat",
+"level": "ngsl"
+},
+{
+"en": "difference",
+"az": "fərq",
+"level": "ngsl"
+},
+{
+"en": "action",
+"az": "hərəkət, fəaliyyət",
+"level": "ngsl"
+},
+{
+"en": "health",
+"az": "sağlamlıq",
+"level": "ngsl"
+},
+{
+"en": "eat",
+"az": "yemək",
+"level": "ngsl"
+},
+{
+"en": "step",
+"az": "addım",
+"level": "ngsl"
+},
+{
+"en": "true",
+"az": "doğru",
+"level": "ngsl"
+},
+{
+"en": "phone",
+"az": "telefon",
+"level": "ngsl"
+},
+{
+"en": "themselves",
+"az": "özləri",
+"level": "ngsl"
+},
+{
+"en": "draw",
+"az": "çəkmək (şəkil); cəlb etmək",
+"level": "ngsl"
+},
+{
+"en": "white",
+"az": "ağ",
+"level": "ngsl"
+},
+{
+"en": "date",
+"az": "tarix; görüş",
+"level": "ngsl"
+},
+{
+"en": "practice",
+"az": "təcrübə; məşq etmək",
+"level": "ngsl"
+},
+{
+"en": "model",
+"az": "model",
+"level": "ngsl"
+},
+{
+"en": "raise",
+"az": "qaldırmaq",
+"level": "ngsl"
+},
+{
+"en": "customer",
+"az": "müştəri",
+"level": "ngsl"
+},
+{
+"en": "front",
+"az": "ön",
+"level": "ngsl"
+},
+{
+"en": "explain",
+"az": "izah etmək",
+"level": "ngsl"
+},
+{
+"en": "door",
+"az": "qapı",
+"level": "ngsl"
+},
+{
+"en": "outside",
+"az": "çöl, bayır",
+"level": "ngsl"
+},
+{
+"en": "behind",
+"az": "arxasında",
+"level": "ngsl"
+},
+{
+"en": "economic",
+"az": "iqtisadi",
+"level": "ngsl"
+},
+{
+"en": "site",
+"az": "sayt; yer",
+"level": "ngsl"
+},
+{
+"en": "approach",
+"az": "yanaşma; yaxınlaşmaq",
+"level": "ngsl"
+},
+{
+"en": "teacher",
+"az": "müəllim",
+"level": "ngsl"
+},
+{
+"en": "land",
+"az": "torpaq, quru",
+"level": "ngsl"
+},
+{
+"en": "charge",
+"az": "qiymət tələb etmək; ödəniş",
+"level": "ngsl"
+},
+{
+"en": "finally",
+"az": "nəhayət",
+"level": "ngsl"
+},
+{
+"en": "sign",
+"az": "işarə; imzalamaq",
+"level": "ngsl"
+},
+{
+"en": "claim",
+"az": "iddia etmək",
+"level": "ngsl"
+},
+{
+"en": "relationship",
+"az": "münasibət",
+"level": "ngsl"
+},
+{
+"en": "travel",
+"az": "səyahət etmək",
+"level": "ngsl"
+},
+{
+"en": "enjoy",
+"az": "zövq almaq",
+"level": "ngsl"
+},
+{
+"en": "death",
+"az": "ölüm",
+"level": "ngsl"
+},
+{
+"en": "nice",
+"az": "xoş, yaxşı",
+"level": "ngsl"
+},
+{
+"en": "amount",
+"az": "miqdar",
+"level": "ngsl"
+},
+{
+"en": "improve",
+"az": "yaxşılaşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "picture",
+"az": "şəkil",
+"level": "ngsl"
+},
+{
+"en": "boy",
+"az": "oğlan",
+"level": "ngsl"
+},
+{
+"en": "regard",
+"az": "hesab etmək; münasibət",
+"level": "ngsl"
+},
+{
+"en": "organization",
+"az": "təşkilat",
+"level": "ngsl"
+},
+{
+"en": "happy",
+"az": "xoşbəxt",
+"level": "ngsl"
+},
+{
+"en": "couple",
+"az": "cüt, cütlük",
+"level": "ngsl"
+},
+{
+"en": "act",
+"az": "hərəkət etmək; akt",
+"level": "ngsl"
+},
+{
+"en": "range",
+"az": "diapazon, çeşid",
+"level": "ngsl"
+},
+{
+"en": "quality",
+"az": "keyfiyyət",
+"level": "ngsl"
+},
+{
+"en": "project",
+"az": "layihə",
+"level": "ngsl"
+},
+{
+"en": "round",
+"az": "dairəvi",
+"level": "ngsl"
+},
+{
+"en": "opportunity",
+"az": "fürsət",
+"level": "ngsl"
+},
+{
+"en": "road",
+"az": "yol",
+"level": "ngsl"
+},
+{
+"en": "accord",
+"az": "razılıq; uyğun gəlmək",
+"level": "ngsl"
+},
+{
+"en": "list",
+"az": "siyahı",
+"level": "ngsl"
+},
+{
+"en": "wish",
+"az": "arzulamaq",
+"level": "ngsl"
+},
+{
+"en": "therefore",
+"az": "buna görə",
+"level": "ngsl"
+},
+{
+"en": "wear",
+"az": "geyinmək",
+"level": "ngsl"
+},
+{
+"en": "fund",
+"az": "fond, vəsait",
+"level": "ngsl"
+},
+{
+"en": "rest",
+"az": "istirahət; qalan",
+"level": "ngsl"
+},
+{
+"en": "kid",
+"az": "uşaq",
+"level": "ngsl"
+},
+{
+"en": "industry",
+"az": "sənaye",
+"level": "ngsl"
+},
+{
+"en": "education",
+"az": "təhsil",
+"level": "ngsl"
+},
+{
+"en": "measure",
+"az": "ölçmək; tədbir",
+"level": "ngsl"
+},
+{
+"en": "kill",
+"az": "öldürmək",
+"level": "ngsl"
+},
+{
+"en": "serve",
+"az": "xidmət etmək",
+"level": "ngsl"
+},
+{
+"en": "likely",
+"az": "ehtimal ki, ehtimallı",
+"level": "ngsl"
+},
+{
+"en": "certainly",
+"az": "əlbəttə, şübhəsiz",
+"level": "ngsl"
+},
+{
+"en": "national",
+"az": "milli",
+"level": "ngsl"
+},
+{
+"en": "itself",
+"az": "özü (cansız)",
+"level": "ngsl"
+},
+{
+"en": "teach",
+"az": "öyrətmək",
+"level": "ngsl"
+},
+{
+"en": "field",
+"az": "sahə; tarla",
+"level": "ngsl"
+},
+{
+"en": "security",
+"az": "təhlükəsizlik",
+"level": "ngsl"
+},
+{
+"en": "air",
+"az": "hava",
+"level": "ngsl"
+},
+{
+"en": "benefit",
+"az": "fayda",
+"level": "ngsl"
+},
+{
+"en": "trade",
+"az": "ticarət",
+"level": "ngsl"
+},
+{
+"en": "risk",
+"az": "risk",
+"level": "ngsl"
+},
+{
+"en": "news",
+"az": "xəbər",
+"level": "ngsl"
+},
+{
+"en": "standard",
+"az": "standart",
+"level": "ngsl"
+},
+{
+"en": "vote",
+"az": "səs vermək",
+"level": "ngsl"
+},
+{
+"en": "percent",
+"az": "faiz",
+"level": "ngsl"
+},
+{
+"en": "focus",
+"az": "diqqət; fokuslanmaq",
+"level": "ngsl"
+},
+{
+"en": "stage",
+"az": "mərhələ; səhnə",
+"level": "ngsl"
+},
+{
+"en": "space",
+"az": "məkan; kosmos",
+"level": "ngsl"
+},
+{
+"en": "instead",
+"az": "əvəzinə",
+"level": "ngsl"
+},
+{
+"en": "realize",
+"az": "dərk etmək",
+"level": "ngsl"
+},
+{
+"en": "usually",
+"az": "adətən",
+"level": "ngsl"
+},
+{
+"en": "data",
+"az": "məlumatlar",
+"level": "ngsl"
+},
+{
+"en": "single",
+"az": "tək; subay",
+"level": "ngsl"
+},
+{
+"en": "address",
+"az": "ünvan",
+"level": "ngsl"
+},
+{
+"en": "performance",
+"az": "performans; çıxış",
+"level": "ngsl"
+},
+{
+"en": "chance",
+"az": "şans, fürsət",
+"level": "ngsl"
+},
+{
+"en": "accept",
+"az": "qəbul etmək",
+"level": "ngsl"
+},
+{
+"en": "society",
+"az": "cəmiyyət",
+"level": "ngsl"
+},
+{
+"en": "technology",
+"az": "texnologiya",
+"level": "ngsl"
+},
+{
+"en": "mention",
+"az": "qeyd etmək",
+"level": "ngsl"
+},
+{
+"en": "choice",
+"az": "seçim",
+"level": "ngsl"
+},
+{
+"en": "save",
+"az": "xilas etmək; qənaət etmək",
+"level": "ngsl"
+},
+{
+"en": "common",
+"az": "ümumi; adi",
+"level": "ngsl"
+},
+{
+"en": "culture",
+"az": "mədəniyyət",
+"level": "ngsl"
+},
+{
+"en": "total",
+"az": "ümumi, cəmi",
+"level": "ngsl"
+},
+{
+"en": "demand",
+"az": "tələb",
+"level": "ngsl"
+},
+{
+"en": "material",
+"az": "material",
+"level": "ngsl"
+},
+{
+"en": "limit",
+"az": "hədd; məhdudlaşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "listen",
+"az": "dinləmək",
+"level": "ngsl"
+},
+{
+"en": "due",
+"az": "görə; vaxtı çatmış",
+"level": "ngsl"
+},
+{
+"en": "wrong",
+"az": "səhv",
+"level": "ngsl"
+},
+{
+"en": "foot",
+"az": "ayaq (pəncə)",
+"level": "ngsl"
+},
+{
+"en": "effort",
+"az": "səy, cəhd",
+"level": "ngsl"
+},
+{
+"en": "attention",
+"az": "diqqət",
+"level": "ngsl"
+},
+{
+"en": "upon",
+"az": "üzərində",
+"level": "ngsl"
+},
+{
+"en": "check",
+"az": "yoxlamaq",
+"level": "ngsl"
+},
+{
+"en": "complete",
+"az": "tam; tamamlamaq",
+"level": "ngsl"
+},
+{
+"en": "lie",
+"az": "yalan; uzanmaq",
+"level": "ngsl"
+},
+{
+"en": "pick",
+"az": "seçmək; götürmək",
+"level": "ngsl"
+},
+{
+"en": "reduce",
+"az": "azaltmaq",
+"level": "ngsl"
+},
+{
+"en": "personal",
+"az": "şəxsi",
+"level": "ngsl"
+},
+{
+"en": "ground",
+"az": "yer, torpaq",
+"level": "ngsl"
+},
+{
+"en": "animal",
+"az": "heyvan",
+"level": "ngsl"
+},
+{
+"en": "arrive",
+"az": "gəlib çatmaq",
+"level": "ngsl"
+},
+{
+"en": "patient",
+"az": "xəstə; səbirli",
+"level": "ngsl"
+},
+{
+"en": "current",
+"az": "cari, indiki",
+"level": "ngsl"
+},
+{
+"en": "century",
+"az": "əsr",
+"level": "ngsl"
+},
+{
+"en": "evidence",
+"az": "sübut",
+"level": "ngsl"
+},
+{
+"en": "exist",
+"az": "mövcud olmaq",
+"level": "ngsl"
+},
+{
+"en": "similar",
+"az": "oxşar",
+"level": "ngsl"
+},
+{
+"en": "fight",
+"az": "döyüşmək; dava",
+"level": "ngsl"
+},
+{
+"en": "leader",
+"az": "lider",
+"level": "ngsl"
+},
+{
+"en": "fine",
+"az": "yaxşı, qaydasında; cərimə",
+"level": "ngsl"
+},
+{
+"en": "street",
+"az": "küçə",
+"level": "ngsl"
+},
+{
+"en": "former",
+"az": "keçmiş, əvvəlki",
+"level": "ngsl"
+},
+{
+"en": "contact",
+"az": "əlaqə",
+"level": "ngsl"
+},
+{
+"en": "particularly",
+"az": "xüsusilə",
+"level": "ngsl"
+},
+{
+"en": "wife",
+"az": "arvad, həyat yoldaşı",
+"level": "ngsl"
+},
+{
+"en": "sport",
+"az": "idman",
+"level": "ngsl"
+},
+{
+"en": "prepare",
+"az": "hazırlamaq",
+"level": "ngsl"
+},
+{
+"en": "discuss",
+"az": "müzakirə etmək",
+"level": "ngsl"
+},
+{
+"en": "response",
+"az": "cavab, reaksiya",
+"level": "ngsl"
+},
+{
+"en": "voice",
+"az": "səs",
+"level": "ngsl"
+},
+{
+"en": "piece",
+"az": "parça",
+"level": "ngsl"
+},
+{
+"en": "finish",
+"az": "bitirmək",
+"level": "ngsl"
+},
+{
+"en": "suppose",
+"az": "fərz etmək",
+"level": "ngsl"
+},
+{
+"en": "apply",
+"az": "müraciət etmək; tətbiq etmək",
+"level": "ngsl"
+},
+{
+"en": "president",
+"az": "prezident",
+"level": "ngsl"
+},
+{
+"en": "fire",
+"az": "od, yanğın",
+"level": "ngsl"
+},
+{
+"en": "compare",
+"az": "müqayisə etmək",
+"level": "ngsl"
+},
+{
+"en": "court",
+"az": "məhkəmə",
+"level": "ngsl"
+},
+{
+"en": "police",
+"az": "polis",
+"level": "ngsl"
+},
+{
+"en": "store",
+"az": "mağaza; saxlamaq",
+"level": "ngsl"
+},
+{
+"en": "poor",
+"az": "kasıb; zəif",
+"level": "ngsl"
+},
+{
+"en": "knowledge",
+"az": "bilik",
+"level": "ngsl"
+},
+{
+"en": "laugh",
+"az": "gülmək",
+"level": "ngsl"
+},
+{
+"en": "arm",
+"az": "qol",
+"level": "ngsl"
+},
+{
+"en": "heart",
+"az": "ürək",
+"level": "ngsl"
+},
+{
+"en": "source",
+"az": "mənbə",
+"level": "ngsl"
+},
+{
+"en": "employee",
+"az": "işçi",
+"level": "ngsl"
+},
+{
+"en": "manage",
+"az": "idarə etmək; bacarmaq",
+"level": "ngsl"
+},
+{
+"en": "simply",
+"az": "sadəcə",
+"level": "ngsl"
+},
+{
+"en": "bank",
+"az": "bank",
+"level": "ngsl"
+},
+{
+"en": "firm",
+"az": "firma; möhkəm",
+"level": "ngsl"
+},
+{
+"en": "cell",
+"az": "hüceyrə; kamera",
+"level": "ngsl"
+},
+{
+"en": "article",
+"az": "məqalə",
+"level": "ngsl"
+},
+{
+"en": "fast",
+"az": "sürətli",
+"level": "ngsl"
+},
+{
+"en": "attack",
+"az": "hücum",
+"level": "ngsl"
+},
+{
+"en": "foreign",
+"az": "xarici",
+"level": "ngsl"
+},
+{
+"en": "surprise",
+"az": "sürpriz, təəccüb",
+"level": "ngsl"
+},
+{
+"en": "feature",
+"az": "xüsusiyyət",
+"level": "ngsl"
+},
+{
+"en": "factor",
+"az": "amil",
+"level": "ngsl"
+},
+{
+"en": "pretty",
+"az": "xeyli; yaraşıqlı",
+"level": "ngsl"
+},
+{
+"en": "recently",
+"az": "bu yaxınlarda",
+"level": "ngsl"
+},
+{
+"en": "affect",
+"az": "təsir etmək",
+"level": "ngsl"
+},
+{
+"en": "drop",
+"az": "salmaq; düşmək",
+"level": "ngsl"
+},
+{
+"en": "recent",
+"az": "son, yeni",
+"level": "ngsl"
+},
+{
+"en": "relate",
+"az": "əlaqələndirmək",
+"level": "ngsl"
+},
+{
+"en": "official",
+"az": "rəsmi",
+"level": "ngsl"
+},
+{
+"en": "financial",
+"az": "maliyyə",
+"level": "ngsl"
+},
+{
+"en": "miss",
+"az": "darıxmaq; qaçırmaq",
+"level": "ngsl"
+},
+{
+"en": "art",
+"az": "incəsənət",
+"level": "ngsl"
+},
+{
+"en": "campaign",
+"az": "kampaniya",
+"level": "ngsl"
+},
+{
+"en": "private",
+"az": "şəxsi, özəl",
+"level": "ngsl"
+},
+{
+"en": "pause",
+"az": "fasilə",
+"level": "ngsl"
+},
+{
+"en": "everyone",
+"az": "hamı",
+"level": "ngsl"
+},
+{
+"en": "forget",
+"az": "unutmaq",
+"level": "ngsl"
+},
+{
+"en": "page",
+"az": "səhifə",
+"level": "ngsl"
+},
+{
+"en": "worry",
+"az": "narahat olmaq",
+"level": "ngsl"
+},
+{
+"en": "summer",
+"az": "yay",
+"level": "ngsl"
+},
+{
+"en": "drink",
+"az": "içmək; içki",
+"level": "ngsl"
+},
+{
+"en": "opinion",
+"az": "fikir, rəy",
+"level": "ngsl"
+},
+{
+"en": "park",
+"az": "park",
+"level": "ngsl"
+},
+{
+"en": "represent",
+"az": "təmsil etmək",
+"level": "ngsl"
+},
+{
+"en": "key",
+"az": "açar; əsas",
+"level": "ngsl"
+},
+{
+"en": "inside",
+"az": "içində",
+"level": "ngsl"
+},
+{
+"en": "manager",
+"az": "menecer",
+"level": "ngsl"
+},
+{
+"en": "international",
+"az": "beynəlxalq",
+"level": "ngsl"
+},
+{
+"en": "contain",
+"az": "ehtiva etmək",
+"level": "ngsl"
+},
+{
+"en": "notice",
+"az": "fərq etmək",
+"level": "ngsl"
+},
+{
+"en": "wonder",
+"az": "maraqlanmaq; möcüzə",
+"level": "ngsl"
+},
+{
+"en": "nature",
+"az": "təbiət",
+"level": "ngsl"
+},
+{
+"en": "structure",
+"az": "struktur, quruluş",
+"level": "ngsl"
+},
+{
+"en": "section",
+"az": "bölmə",
+"level": "ngsl"
+},
+{
+"en": "myself",
+"az": "özüm",
+"level": "ngsl"
+},
+{
+"en": "exactly",
+"az": "dəqiq",
+"level": "ngsl"
+},
+{
+"en": "plant",
+"az": "bitki; zavod",
+"level": "ngsl"
+},
+{
+"en": "paint",
+"az": "boya; rəngləmək",
+"level": "ngsl"
+},
+{
+"en": "worker",
+"az": "işçi, fəhlə",
+"level": "ngsl"
+},
+{
+"en": "press",
+"az": "mətbuat; basmaq",
+"level": "ngsl"
+},
+{
+"en": "whatever",
+"az": "nə olursa olsun",
+"level": "ngsl"
+},
+{
+"en": "necessary",
+"az": "lazımlı, zəruri",
+"level": "ngsl"
+},
+{
+"en": "region",
+"az": "region, bölgə",
+"level": "ngsl"
+},
+{
+"en": "growth",
+"az": "artım",
+"level": "ngsl"
+},
+{
+"en": "evening",
+"az": "axşam",
+"level": "ngsl"
+},
+{
+"en": "influence",
+"az": "təsir",
+"level": "ngsl"
+},
+{
+"en": "respect",
+"az": "hörmət",
+"level": "ngsl"
+},
+{
+"en": "various",
+"az": "müxtəlif",
+"level": "ngsl"
+},
+{
+"en": "catch",
+"az": "tutmaq",
+"level": "ngsl"
+},
+{
+"en": "thus",
+"az": "beləliklə",
+"level": "ngsl"
+},
+{
+"en": "skill",
+"az": "bacarıq",
+"level": "ngsl"
+},
+{
+"en": "attempt",
+"az": "cəhd",
+"level": "ngsl"
+},
+{
+"en": "son",
+"az": "oğul",
+"level": "ngsl"
+},
+{
+"en": "simple",
+"az": "sadə",
+"level": "ngsl"
+},
+{
+"en": "medium",
+"az": "orta; vasitə",
+"level": "ngsl"
+},
+{
+"en": "average",
+"az": "orta",
+"level": "ngsl"
+},
+{
+"en": "stock",
+"az": "ehtiyat; səhm",
+"level": "ngsl"
+},
+{
+"en": "management",
+"az": "idarəetmə",
+"level": "ngsl"
+},
+{
+"en": "character",
+"az": "xarakter; personaj",
+"level": "ngsl"
+},
+{
+"en": "bed",
+"az": "çarpayı",
+"level": "ngsl"
+},
+{
+"en": "hit",
+"az": "vurmaq",
+"level": "ngsl"
+},
+{
+"en": "establish",
+"az": "qurmaq, təsis etmək",
+"level": "ngsl"
+},
+{
+"en": "indeed",
+"az": "həqiqətən",
+"level": "ngsl"
+},
+{
+"en": "final",
+"az": "son, final",
+"level": "ngsl"
+},
+{
+"en": "economy",
+"az": "iqtisadiyyat",
+"level": "ngsl"
+},
+{
+"en": "fit",
+"az": "uyğun gəlmək; formada",
+"level": "ngsl"
+},
+{
+"en": "guy",
+"az": "oğlan, adam",
+"level": "ngsl"
+},
+{
+"en": "function",
+"az": "funksiya",
+"level": "ngsl"
+},
+{
+"en": "yesterday",
+"az": "dünən",
+"level": "ngsl"
+},
+{
+"en": "image",
+"az": "şəkil, obraz",
+"level": "ngsl"
+},
+{
+"en": "size",
+"az": "ölçü",
+"level": "ngsl"
+},
+{
+"en": "behavior",
+"az": "davranış",
+"level": "ngsl"
+},
+{
+"en": "addition",
+"az": "əlavə",
+"level": "ngsl"
+},
+{
+"en": "determine",
+"az": "müəyyən etmək",
+"level": "ngsl"
+},
+{
+"en": "station",
+"az": "stansiya",
+"level": "ngsl"
+},
+{
+"en": "population",
+"az": "əhali",
+"level": "ngsl"
+},
+{
+"en": "fail",
+"az": "uğursuz olmaq",
+"level": "ngsl"
+},
+{
+"en": "environment",
+"az": "ətraf mühit",
+"level": "ngsl"
+},
+{
+"en": "production",
+"az": "istehsal",
+"level": "ngsl"
+},
+{
+"en": "contract",
+"az": "müqavilə",
+"level": "ngsl"
+},
+{
+"en": "player",
+"az": "oyunçu",
+"level": "ngsl"
+},
+{
+"en": "comment",
+"az": "şərh",
+"level": "ngsl"
+},
+{
+"en": "enter",
+"az": "daxil olmaq",
+"level": "ngsl"
+},
+{
+"en": "occur",
+"az": "baş vermək",
+"level": "ngsl"
+},
+{
+"en": "alone",
+"az": "tək",
+"level": "ngsl"
+},
+{
+"en": "significant",
+"az": "əhəmiyyətli",
+"level": "ngsl"
+},
+{
+"en": "drug",
+"az": "dərman; narkotik",
+"level": "ngsl"
+},
+{
+"en": "wall",
+"az": "divar",
+"level": "ngsl"
+},
+{
+"en": "series",
+"az": "seriya",
+"level": "ngsl"
+},
+{
+"en": "direct",
+"az": "birbaşa; yönəltmək",
+"level": "ngsl"
+},
+{
+"en": "success",
+"az": "uğur",
+"level": "ngsl"
+},
+{
+"en": "tomorrow",
+"az": "sabah",
+"level": "ngsl"
+},
+{
+"en": "director",
+"az": "direktor; rejissor",
+"level": "ngsl"
+},
+{
+"en": "clearly",
+"az": "aydın şəkildə",
+"level": "ngsl"
+},
+{
+"en": "lack",
+"az": "çatışmazlıq",
+"level": "ngsl"
+},
+{
+"en": "review",
+"az": "icmal; təkrar baxmaq",
+"level": "ngsl"
+},
+{
+"en": "depend",
+"az": "asılı olmaq",
+"level": "ngsl"
+},
+{
+"en": "race",
+"az": "yarış; irq",
+"level": "ngsl"
+},
+{
+"en": "recognize",
+"az": "tanımaq",
+"level": "ngsl"
+},
+{
+"en": "window",
+"az": "pəncərə",
+"level": "ngsl"
+},
+{
+"en": "purpose",
+"az": "məqsəd",
+"level": "ngsl"
+},
+{
+"en": "department",
+"az": "şöbə",
+"level": "ngsl"
+},
+{
+"en": "gain",
+"az": "qazanmaq",
+"level": "ngsl"
+},
+{
+"en": "tree",
+"az": "ağac",
+"level": "ngsl"
+},
+{
+"en": "college",
+"az": "kollec",
+"level": "ngsl"
+},
+{
+"en": "argue",
+"az": "mübahisə etmək",
+"level": "ngsl"
+},
+{
+"en": "board",
+"az": "taxta; şura",
+"level": "ngsl"
+},
+{
+"en": "holiday",
+"az": "bayram, tətil",
+"level": "ngsl"
+},
+{
+"en": "mark",
+"az": "işarə; qiymət",
+"level": "ngsl"
+},
+{
+"en": "church",
+"az": "kilsə",
+"level": "ngsl"
+},
+{
+"en": "machine",
+"az": "maşın, aparat",
+"level": "ngsl"
+},
+{
+"en": "achieve",
+"az": "nail olmaq",
+"level": "ngsl"
+},
+{
+"en": "item",
+"az": "əşya, maddə",
+"level": "ngsl"
+},
+{
+"en": "prove",
+"az": "sübut etmək",
+"level": "ngsl"
+},
+{
+"en": "cent",
+"az": "sent",
+"level": "ngsl"
+},
+{
+"en": "season",
+"az": "fəsil; mövsüm",
+"level": "ngsl"
+},
+{
+"en": "floor",
+"az": "döşəmə; mərtəbə",
+"level": "ngsl"
+},
+{
+"en": "stuff",
+"az": "şeylər",
+"level": "ngsl"
+},
+{
+"en": "wide",
+"az": "geniş",
+"level": "ngsl"
+},
+{
+"en": "anyone",
+"az": "hər kəs, heç kim",
+"level": "ngsl"
+},
+{
+"en": "method",
+"az": "üsul",
+"level": "ngsl"
+},
+{
+"en": "analysis",
+"az": "təhlil",
+"level": "ngsl"
+},
+{
+"en": "election",
+"az": "seçki",
+"level": "ngsl"
+},
+{
+"en": "military",
+"az": "hərbi",
+"level": "ngsl"
+},
+{
+"en": "hotel",
+"az": "otel",
+"level": "ngsl"
+},
+{
+"en": "club",
+"az": "klub",
+"level": "ngsl"
+},
+{
+"en": "below",
+"az": "aşağıda",
+"level": "ngsl"
+},
+{
+"en": "movie",
+"az": "film",
+"level": "ngsl"
+},
+{
+"en": "doctor",
+"az": "həkim",
+"level": "ngsl"
+},
+{
+"en": "discussion",
+"az": "müzakirə",
+"level": "ngsl"
+},
+{
+"en": "sorry",
+"az": "üzr istəyirəm; təəssüf",
+"level": "ngsl"
+},
+{
+"en": "challenge",
+"az": "çətinlik; çağırış",
+"level": "ngsl"
+},
+{
+"en": "nation",
+"az": "millət",
+"level": "ngsl"
+},
+{
+"en": "nearly",
+"az": "təxminən, az qala",
+"level": "ngsl"
+},
+{
+"en": "statement",
+"az": "bəyanat",
+"level": "ngsl"
+},
+{
+"en": "link",
+"az": "əlaqə; keçid",
+"level": "ngsl"
+},
+{
+"en": "despite",
+"az": "baxmayaraq",
+"level": "ngsl"
+},
+{
+"en": "introduce",
+"az": "təqdim etmək, tanış etmək",
+"level": "ngsl"
+},
+{
+"en": "advantage",
+"az": "üstünlük",
+"level": "ngsl"
+},
+{
+"en": "ready",
+"az": "hazır",
+"level": "ngsl"
+},
+{
+"en": "marry",
+"az": "evlənmək",
+"level": "ngsl"
+},
+{
+"en": "strike",
+"az": "vurmaq; tətil",
+"level": "ngsl"
+},
+{
+"en": "mile",
+"az": "mil",
+"level": "ngsl"
+},
+{
+"en": "seek",
+"az": "axtarmaq",
+"level": "ngsl"
+},
+{
+"en": "ability",
+"az": "bacarıq",
+"level": "ngsl"
+},
+{
+"en": "unit",
+"az": "vahid; bölmə",
+"level": "ngsl"
+},
+{
+"en": "card",
+"az": "kart",
+"level": "ngsl"
+},
+{
+"en": "hospital",
+"az": "xəstəxana",
+"level": "ngsl"
+},
+{
+"en": "quickly",
+"az": "tez, cəld",
+"level": "ngsl"
+},
+{
+"en": "interview",
+"az": "müsahibə",
+"level": "ngsl"
+},
+{
+"en": "agreement",
+"az": "razılaşma, müqavilə",
+"level": "ngsl"
+},
+{
+"en": "release",
+"az": "buraxmaq",
+"level": "ngsl"
+},
+{
+"en": "tax",
+"az": "vergi",
+"level": "ngsl"
+},
+{
+"en": "solution",
+"az": "həll",
+"level": "ngsl"
+},
+{
+"en": "capital",
+"az": "paytaxt; kapital",
+"level": "ngsl"
+},
+{
+"en": "popular",
+"az": "populyar",
+"level": "ngsl"
+},
+{
+"en": "specific",
+"az": "konkret",
+"level": "ngsl"
+},
+{
+"en": "beautiful",
+"az": "gözəl",
+"level": "ngsl"
+},
+{
+"en": "fear",
+"az": "qorxu",
+"level": "ngsl"
+},
+{
+"en": "aim",
+"az": "məqsəd",
+"level": "ngsl"
+},
+{
+"en": "television",
+"az": "televizor",
+"level": "ngsl"
+},
+{
+"en": "serious",
+"az": "ciddi",
+"level": "ngsl"
+},
+{
+"en": "target",
+"az": "hədəf",
+"level": "ngsl"
+},
+{
+"en": "degree",
+"az": "dərəcə; diplom",
+"level": "ngsl"
+},
+{
+"en": "pull",
+"az": "dartmaq",
+"level": "ngsl"
+},
+{
+"en": "red",
+"az": "qırmızı",
+"level": "ngsl"
+},
+{
+"en": "husband",
+"az": "ər",
+"level": "ngsl"
+},
+{
+"en": "access",
+"az": "giriş, əlçatanlıq",
+"level": "ngsl"
+},
+{
+"en": "movement",
+"az": "hərəkət",
+"level": "ngsl"
+},
+{
+"en": "treat",
+"az": "davranmaq; müalicə etmək",
+"level": "ngsl"
+},
+{
+"en": "identify",
+"az": "müəyyən etmək",
+"level": "ngsl"
+},
+{
+"en": "loss",
+"az": "itki",
+"level": "ngsl"
+},
+{
+"en": "shall",
+"az": "-acaq (təklif/gələcək)",
+"level": "ngsl"
+},
+{
+"en": "modern",
+"az": "müasir",
+"level": "ngsl"
+},
+{
+"en": "pressure",
+"az": "təzyiq",
+"level": "ngsl"
+},
+{
+"en": "bus",
+"az": "avtobus",
+"level": "ngsl"
+},
+{
+"en": "treatment",
+"az": "müalicə",
+"level": "ngsl"
+},
+{
+"en": "conference",
+"az": "konfrans",
+"level": "ngsl"
+},
+{
+"en": "yourself",
+"az": "özün",
+"level": "ngsl"
+},
+{
+"en": "supply",
+"az": "təchiz etmək; təchizat",
+"level": "ngsl"
+},
+{
+"en": "village",
+"az": "kənd",
+"level": "ngsl"
+},
+{
+"en": "worth",
+"az": "dəyər; dəyərində",
+"level": "ngsl"
+},
+{
+"en": "natural",
+"az": "təbii",
+"level": "ngsl"
+},
+{
+"en": "express",
+"az": "ifadə etmək",
+"level": "ngsl"
+},
+{
+"en": "indicate",
+"az": "göstərmək",
+"level": "ngsl"
+},
+{
+"en": "attend",
+"az": "iştirak etmək",
+"level": "ngsl"
+},
+{
+"en": "brother",
+"az": "qardaş",
+"level": "ngsl"
+},
+{
+"en": "investment",
+"az": "investisiya",
+"level": "ngsl"
+},
+{
+"en": "score",
+"az": "xal, hesab",
+"level": "ngsl"
+},
+{
+"en": "organize",
+"az": "təşkil etmək",
+"level": "ngsl"
+},
+{
+"en": "trip",
+"az": "səfər",
+"level": "ngsl"
+},
+{
+"en": "beyond",
+"az": "o tərəfində, hüdudlarından kənar",
+"level": "ngsl"
+},
+{
+"en": "sleep",
+"az": "yatmaq",
+"level": "ngsl"
+},
+{
+"en": "fish",
+"az": "balıq",
+"level": "ngsl"
+},
+{
+"en": "promise",
+"az": "vəd etmək",
+"level": "ngsl"
+},
+{
+"en": "potential",
+"az": "potensial",
+"level": "ngsl"
+},
+{
+"en": "energy",
+"az": "enerji",
+"level": "ngsl"
+},
+{
+"en": "trouble",
+"az": "çətinlik, problem",
+"level": "ngsl"
+},
+{
+"en": "relation",
+"az": "əlaqə",
+"level": "ngsl"
+},
+{
+"en": "touch",
+"az": "toxunmaq",
+"level": "ngsl"
+},
+{
+"en": "file",
+"az": "fayl; qovluq",
+"level": "ngsl"
+},
+{
+"en": "middle",
+"az": "orta",
+"level": "ngsl"
+},
+{
+"en": "bar",
+"az": "bar; çubuq",
+"level": "ngsl"
+},
+{
+"en": "suffer",
+"az": "əziyyət çəkmək",
+"level": "ngsl"
+},
+{
+"en": "strategy",
+"az": "strategiya",
+"level": "ngsl"
+},
+{
+"en": "deep",
+"az": "dərin",
+"level": "ngsl"
+},
+{
+"en": "except",
+"az": "istisna olmaqla",
+"level": "ngsl"
+},
+{
+"en": "clean",
+"az": "təmiz; təmizləmək",
+"level": "ngsl"
+},
+{
+"en": "tend",
+"az": "meyilli olmaq",
+"level": "ngsl"
+},
+{
+"en": "advance",
+"az": "irəliləmək; irəliləyiş",
+"level": "ngsl"
+},
+{
+"en": "fill",
+"az": "doldurmaq",
+"level": "ngsl"
+},
+{
+"en": "star",
+"az": "ulduz",
+"level": "ngsl"
+},
+{
+"en": "network",
+"az": "şəbəkə",
+"level": "ngsl"
+},
+{
+"en": "generally",
+"az": "ümumiyyətlə",
+"level": "ngsl"
+},
+{
+"en": "operation",
+"az": "əməliyyat",
+"level": "ngsl"
+},
+{
+"en": "match",
+"az": "matç; uyğun gəlmək",
+"level": "ngsl"
+},
+{
+"en": "avoid",
+"az": "qaçmaq, yayınmaq",
+"level": "ngsl"
+},
+{
+"en": "seat",
+"az": "oturacaq, yer",
+"level": "ngsl"
+},
+{
+"en": "throw",
+"az": "atmaq",
+"level": "ngsl"
+},
+{
+"en": "task",
+"az": "tapşırıq",
+"level": "ngsl"
+},
+{
+"en": "normal",
+"az": "normal",
+"level": "ngsl"
+},
+{
+"en": "goal",
+"az": "məqsəd; qol",
+"level": "ngsl"
+},
+{
+"en": "associate",
+"az": "əlaqələndirmək",
+"level": "ngsl"
+},
+{
+"en": "blue",
+"az": "mavi",
+"level": "ngsl"
+},
+{
+"en": "positive",
+"az": "müsbət",
+"level": "ngsl"
+},
+{
+"en": "option",
+"az": "seçim",
+"level": "ngsl"
+},
+{
+"en": "box",
+"az": "qutu",
+"level": "ngsl"
+},
+{
+"en": "huge",
+"az": "nəhəng",
+"level": "ngsl"
+},
+{
+"en": "message",
+"az": "mesaj",
+"level": "ngsl"
+},
+{
+"en": "instance",
+"az": "misal, hal",
+"level": "ngsl"
+},
+{
+"en": "style",
+"az": "üslub",
+"level": "ngsl"
+},
+{
+"en": "refer",
+"az": "istinad etmək",
+"level": "ngsl"
+},
+{
+"en": "cold",
+"az": "soyuq",
+"level": "ngsl"
+},
+{
+"en": "push",
+"az": "itələmək",
+"level": "ngsl"
+},
+{
+"en": "quarter",
+"az": "dörddəbir; rüb",
+"level": "ngsl"
+},
+{
+"en": "assume",
+"az": "fərz etmək",
+"level": "ngsl"
+},
+{
+"en": "baby",
+"az": "körpə",
+"level": "ngsl"
+},
+{
+"en": "successful",
+"az": "uğurlu",
+"level": "ngsl"
+},
+{
+"en": "sing",
+"az": "oxumaq (mahnı)",
+"level": "ngsl"
+},
+{
+"en": "doubt",
+"az": "şübhə",
+"level": "ngsl"
+},
+{
+"en": "competition",
+"az": "yarış, rəqabət",
+"level": "ngsl"
+},
+{
+"en": "theory",
+"az": "nəzəriyyə",
+"level": "ngsl"
+},
+{
+"en": "propose",
+"az": "təklif etmək",
+"level": "ngsl"
+},
+{
+"en": "reference",
+"az": "istinad",
+"level": "ngsl"
+},
+{
+"en": "argument",
+"az": "mübahisə; arqument",
+"level": "ngsl"
+},
+{
+"en": "adult",
+"az": "yetkin, böyük",
+"level": "ngsl"
+},
+{
+"en": "fly",
+"az": "uçmaq; milçək",
+"level": "ngsl"
+},
+{
+"en": "document",
+"az": "sənəd",
+"level": "ngsl"
+},
+{
+"en": "pattern",
+"az": "nümunə, naxış",
+"level": "ngsl"
+},
+{
+"en": "application",
+"az": "ərizə; tətbiq",
+"level": "ngsl"
+},
+{
+"en": "hot",
+"az": "isti",
+"level": "ngsl"
+},
+{
+"en": "obviously",
+"az": "aydındır ki",
+"level": "ngsl"
+},
+{
+"en": "unclear",
+"az": "qeyri-aydın",
+"level": "ngsl"
+},
+{
+"en": "bill",
+"az": "hesab (ödəniş)",
+"level": "ngsl"
+},
+{
+"en": "search",
+"az": "axtarış",
+"level": "ngsl"
+},
+{
+"en": "separate",
+"az": "ayrı; ayırmaq",
+"level": "ngsl"
+},
+{
+"en": "central",
+"az": "mərkəzi",
+"level": "ngsl"
+},
+{
+"en": "career",
+"az": "karyera",
+"level": "ngsl"
+},
+{
+"en": "anyway",
+"az": "hər halda",
+"level": "ngsl"
+},
+{
+"en": "speech",
+"az": "nitq",
+"level": "ngsl"
+},
+{
+"en": "dog",
+"az": "it",
+"level": "ngsl"
+},
+{
+"en": "officer",
+"az": "zabit, məmur",
+"level": "ngsl"
+},
+{
+"en": "throughout",
+"az": "boyunca, ərzində",
+"level": "ngsl"
+},
+{
+"en": "oil",
+"az": "yağ; neft",
+"level": "ngsl"
+},
+{
+"en": "dress",
+"az": "paltar; geyinmək",
+"level": "ngsl"
+},
+{
+"en": "profit",
+"az": "mənfəət",
+"level": "ngsl"
+},
+{
+"en": "guess",
+"az": "təxmin etmək",
+"level": "ngsl"
+},
+{
+"en": "fun",
+"az": "əyləncə",
+"level": "ngsl"
+},
+{
+"en": "protect",
+"az": "qorumaq",
+"level": "ngsl"
+},
+{
+"en": "resource",
+"az": "resurs, ehtiyat",
+"level": "ngsl"
+},
+{
+"en": "science",
+"az": "elm",
+"level": "ngsl"
+},
+{
+"en": "disease",
+"az": "xəstəlik",
+"level": "ngsl"
+},
+{
+"en": "balance",
+"az": "balans",
+"level": "ngsl"
+},
+{
+"en": "damage",
+"az": "zərər",
+"level": "ngsl"
+},
+{
+"en": "basis",
+"az": "əsas",
+"level": "ngsl"
+},
+{
+"en": "author",
+"az": "müəllif",
+"level": "ngsl"
+},
+{
+"en": "basic",
+"az": "əsas, sadə",
+"level": "ngsl"
+},
+{
+"en": "encourage",
+"az": "həvəsləndirmək",
+"level": "ngsl"
+},
+{
+"en": "hair",
+"az": "saç",
+"level": "ngsl"
+},
+{
+"en": "male",
+"az": "kişi",
+"level": "ngsl"
+},
+{
+"en": "operate",
+"az": "işlətmək; əməliyyat etmək",
+"level": "ngsl"
+},
+{
+"en": "reflect",
+"az": "əks etdirmək",
+"level": "ngsl"
+},
+{
+"en": "exercise",
+"az": "məşq",
+"level": "ngsl"
+},
+{
+"en": "useful",
+"az": "faydalı",
+"level": "ngsl"
+},
+{
+"en": "restaurant",
+"az": "restoran",
+"level": "ngsl"
+},
+{
+"en": "income",
+"az": "gəlir",
+"level": "ngsl"
+},
+{
+"en": "property",
+"az": "əmlak; xüsusiyyət",
+"level": "ngsl"
+},
+{
+"en": "previous",
+"az": "əvvəlki",
+"level": "ngsl"
+},
+{
+"en": "dark",
+"az": "qaranlıq",
+"level": "ngsl"
+},
+{
+"en": "imagine",
+"az": "təsəvvür etmək",
+"level": "ngsl"
+},
+{
+"en": "okay",
+"az": "oldu, yaxşı",
+"level": "ngsl"
+},
+{
+"en": "earn",
+"az": "qazanmaq (pul)",
+"level": "ngsl"
+},
+{
+"en": "daughter",
+"az": "qız (övlad)",
+"level": "ngsl"
+},
+{
+"en": "post",
+"az": "poçt; paylaşmaq",
+"level": "ngsl"
+},
+{
+"en": "newspaper",
+"az": "qəzet",
+"level": "ngsl"
+},
+{
+"en": "define",
+"az": "təyin etmək",
+"level": "ngsl"
+},
+{
+"en": "conclusion",
+"az": "nəticə",
+"level": "ngsl"
+},
+{
+"en": "clock",
+"az": "saat (divar/stol)",
+"level": "ngsl"
+},
+{
+"en": "everybody",
+"az": "hamı",
+"level": "ngsl"
+},
+{
+"en": "weekend",
+"az": "həftə sonu",
+"level": "ngsl"
+},
+{
+"en": "perform",
+"az": "ifa etmək, yerinə yetirmək",
+"level": "ngsl"
+},
+{
+"en": "professional",
+"az": "peşəkar",
+"level": "ngsl"
+},
+{
+"en": "mine",
+"az": "mənimki",
+"level": "ngsl"
+},
+{
+"en": "debate",
+"az": "debat, müzakirə",
+"level": "ngsl"
+},
+{
+"en": "memory",
+"az": "yaddaş, xatirə",
+"level": "ngsl"
+},
+{
+"en": "green",
+"az": "yaşıl",
+"level": "ngsl"
+},
+{
+"en": "song",
+"az": "mahnı",
+"level": "ngsl"
+},
+{
+"en": "object",
+"az": "obyekt, əşya",
+"level": "ngsl"
+},
+{
+"en": "maintain",
+"az": "saxlamaq, qorumaq",
+"level": "ngsl"
+},
+{
+"en": "credit",
+"az": "kredit",
+"level": "ngsl"
+},
+{
+"en": "ring",
+"az": "üzük; zəng çalmaq",
+"level": "ngsl"
+},
+{
+"en": "discover",
+"az": "kəşf etmək",
+"level": "ngsl"
+},
+{
+"en": "dead",
+"az": "ölü",
+"level": "ngsl"
+},
+{
+"en": "afternoon",
+"az": "günorta, günortadan sonra",
+"level": "ngsl"
+},
+{
+"en": "prefer",
+"az": "üstün tutmaq",
+"level": "ngsl"
+},
+{
+"en": "extend",
+"az": "uzatmaq",
+"level": "ngsl"
+},
+{
+"en": "possibility",
+"az": "imkan",
+"level": "ngsl"
+},
+{
+"en": "direction",
+"az": "istiqamət",
+"level": "ngsl"
+},
+{
+"en": "facility",
+"az": "obyekt, imkan",
+"level": "ngsl"
+},
+{
+"en": "variety",
+"az": "müxtəliflik",
+"level": "ngsl"
+},
+{
+"en": "daily",
+"az": "gündəlik",
+"level": "ngsl"
+},
+{
+"en": "clothes",
+"az": "paltar",
+"level": "ngsl"
+},
+{
+"en": "screen",
+"az": "ekran",
+"level": "ngsl"
+},
+{
+"en": "track",
+"az": "iz; izləmək",
+"level": "ngsl"
+},
+{
+"en": "dance",
+"az": "rəqs",
+"level": "ngsl"
+},
+{
+"en": "completely",
+"az": "tamamilə",
+"level": "ngsl"
+},
+{
+"en": "female",
+"az": "qadın",
+"level": "ngsl"
+},
+{
+"en": "responsibility",
+"az": "məsuliyyət",
+"level": "ngsl"
+},
+{
+"en": "original",
+"az": "orijinal",
+"level": "ngsl"
+},
+{
+"en": "sister",
+"az": "bacı",
+"level": "ngsl"
+},
+{
+"en": "rock",
+"az": "qaya",
+"level": "ngsl"
+},
+{
+"en": "dream",
+"az": "yuxu, arzu",
+"level": "ngsl"
+},
+{
+"en": "nor",
+"az": "nə də",
+"level": "ngsl"
+},
+{
+"en": "university",
+"az": "universitet",
+"level": "ngsl"
+},
+{
+"en": "easily",
+"az": "asanlıqla",
+"level": "ngsl"
+},
+{
+"en": "agency",
+"az": "agentlik",
+"level": "ngsl"
+},
+{
+"en": "dollar",
+"az": "dollar",
+"level": "ngsl"
+},
+{
+"en": "garden",
+"az": "bağ",
+"level": "ngsl"
+},
+{
+"en": "fix",
+"az": "düzəltmək",
+"level": "ngsl"
+},
+{
+"en": "ahead",
+"az": "irəlidə, qabaqda",
+"level": "ngsl"
+},
+{
+"en": "cross",
+"az": "keçmək; xaç",
+"level": "ngsl"
+},
+{
+"en": "yeah",
+"az": "hə",
+"level": "ngsl"
+},
+{
+"en": "candidate",
+"az": "namizəd",
+"level": "ngsl"
+},
+{
+"en": "weight",
+"az": "çəki",
+"level": "ngsl"
+},
+{
+"en": "legal",
+"az": "qanuni, hüquqi",
+"level": "ngsl"
+},
+{
+"en": "proposal",
+"az": "təklif",
+"level": "ngsl"
+},
+{
+"en": "version",
+"az": "versiya",
+"level": "ngsl"
+},
+{
+"en": "conversation",
+"az": "söhbət",
+"level": "ngsl"
+},
+{
+"en": "somebody",
+"az": "kimsə",
+"level": "ngsl"
+},
+{
+"en": "pound",
+"az": "funt",
+"level": "ngsl"
+},
+{
+"en": "magazine",
+"az": "jurnal",
+"level": "ngsl"
+},
+{
+"en": "shape",
+"az": "forma",
+"level": "ngsl"
+},
+{
+"en": "sea",
+"az": "dəniz",
+"level": "ngsl"
+},
+{
+"en": "immediately",
+"az": "dərhal",
+"level": "ngsl"
+},
+{
+"en": "welcome",
+"az": "xoş gəlmisiniz; qarşılamaq",
+"level": "ngsl"
+},
+{
+"en": "smile",
+"az": "gülümsəmək",
+"level": "ngsl"
+},
+{
+"en": "communication",
+"az": "ünsiyyət",
+"level": "ngsl"
+},
+{
+"en": "agent",
+"az": "agent",
+"level": "ngsl"
+},
+{
+"en": "traditional",
+"az": "ənənəvi",
+"level": "ngsl"
+},
+{
+"en": "replace",
+"az": "əvəz etmək",
+"level": "ngsl"
+},
+{
+"en": "judge",
+"az": "hakim; mühakimə etmək",
+"level": "ngsl"
+},
+{
+"en": "herself",
+"az": "özü (qadın)",
+"level": "ngsl"
+},
+{
+"en": "suddenly",
+"az": "birdən",
+"level": "ngsl"
+},
+{
+"en": "generation",
+"az": "nəsil",
+"level": "ngsl"
+},
+{
+"en": "estimate",
+"az": "təxmin etmək",
+"level": "ngsl"
+},
+{
+"en": "favorite",
+"az": "sevimli",
+"level": "ngsl"
+},
+{
+"en": "difficulty",
+"az": "çətinlik",
+"level": "ngsl"
+},
+{
+"en": "purchase",
+"az": "alış; satın almaq",
+"level": "ngsl"
+},
+{
+"en": "shoot",
+"az": "atəş açmaq; çəkiliş etmək",
+"level": "ngsl"
+},
+{
+"en": "announce",
+"az": "elan etmək",
+"level": "ngsl"
+},
+{
+"en": "unless",
+"az": "əgər ... deyilsə",
+"level": "ngsl"
+},
+{
+"en": "independent",
+"az": "müstəqil",
+"level": "ngsl"
+},
+{
+"en": "recommend",
+"az": "tövsiyə etmək",
+"level": "ngsl"
+},
+{
+"en": "survey",
+"az": "sorğu",
+"level": "ngsl"
+},
+{
+"en": "majority",
+"az": "çoxluq",
+"level": "ngsl"
+},
+{
+"en": "stick",
+"az": "çubuq; yapışdırmaq",
+"level": "ngsl"
+},
+{
+"en": "request",
+"az": "xahiş, sorğu",
+"level": "ngsl"
+},
+{
+"en": "rich",
+"az": "varlı",
+"level": "ngsl"
+},
+{
+"en": "wind",
+"az": "külək",
+"level": "ngsl"
+},
+{
+"en": "none",
+"az": "heç biri",
+"level": "ngsl"
+},
+{
+"en": "exchange",
+"az": "mübadilə",
+"level": "ngsl"
+},
+{
+"en": "budget",
+"az": "büdcə",
+"level": "ngsl"
+},
+{
+"en": "famous",
+"az": "məşhur",
+"level": "ngsl"
+},
+{
+"en": "blood",
+"az": "qan",
+"level": "ngsl"
+},
+{
+"en": "appropriate",
+"az": "uyğun",
+"level": "ngsl"
+},
+{
+"en": "block",
+"az": "blok; bağlamaq",
+"level": "ngsl"
+},
+{
+"en": "warm",
+"az": "isti, ilıq",
+"level": "ngsl"
+},
+{
+"en": "count",
+"az": "saymaq",
+"level": "ngsl"
+},
+{
+"en": "scene",
+"az": "səhnə",
+"level": "ngsl"
+},
+{
+"en": "writer",
+"az": "yazıçı",
+"level": "ngsl"
+},
+{
+"en": "content",
+"az": "məzmun",
+"level": "ngsl"
+},
+{
+"en": "prevent",
+"az": "qarşısını almaq",
+"level": "ngsl"
+},
+{
+"en": "safe",
+"az": "təhlükəsiz",
+"level": "ngsl"
+},
+{
+"en": "invite",
+"az": "dəvət etmək",
+"level": "ngsl"
+},
+{
+"en": "mix",
+"az": "qarışdırmaq",
+"level": "ngsl"
+},
+{
+"en": "element",
+"az": "element",
+"level": "ngsl"
+},
+{
+"en": "effective",
+"az": "effektiv",
+"level": "ngsl"
+},
+{
+"en": "correct",
+"az": "düzgün",
+"level": "ngsl"
+},
+{
+"en": "medical",
+"az": "tibbi",
+"level": "ngsl"
+},
+{
+"en": "admit",
+"az": "etiraf etmək",
+"level": "ngsl"
+},
+{
+"en": "beat",
+"az": "döymək; məğlub etmək",
+"level": "ngsl"
+},
+{
+"en": "telephone",
+"az": "telefon",
+"level": "ngsl"
+},
+{
+"en": "copy",
+"az": "surət; köçürmək",
+"level": "ngsl"
+},
+{
+"en": "committee",
+"az": "komitə",
+"level": "ngsl"
+},
+{
+"en": "aware",
+"az": "xəbərdar",
+"level": "ngsl"
+},
+{
+"en": "advice",
+"az": "məsləhət",
+"level": "ngsl"
+},
+{
+"en": "handle",
+"az": "öhdəsindən gəlmək; dəstək",
+"level": "ngsl"
+},
+{
+"en": "glass",
+"az": "şüşə; stəkan",
+"level": "ngsl"
+},
+{
+"en": "trial",
+"az": "sınaq; məhkəmə prosesi",
+"level": "ngsl"
+},
+{
+"en": "stress",
+"az": "stress",
+"level": "ngsl"
+},
+{
+"en": "radio",
+"az": "radio",
+"level": "ngsl"
+},
+{
+"en": "administration",
+"az": "rəhbərlik, idarə",
+"level": "ngsl"
+},
+{
+"en": "complex",
+"az": "mürəkkəb",
+"level": "ngsl"
+},
+{
+"en": "text",
+"az": "mətn",
+"level": "ngsl"
+},
+{
+"en": "context",
+"az": "kontekst",
+"level": "ngsl"
+},
+{
+"en": "ride",
+"az": "minmək",
+"level": "ngsl"
+},
+{
+"en": "directly",
+"az": "birbaşa",
+"level": "ngsl"
+},
+{
+"en": "heavy",
+"az": "ağır",
+"level": "ngsl"
+},
+{
+"en": "remove",
+"az": "çıxarmaq, silmək",
+"level": "ngsl"
+},
+{
+"en": "conduct",
+"az": "aparmaq, keçirmək",
+"level": "ngsl"
+},
+{
+"en": "equipment",
+"az": "avadanlıq",
+"level": "ngsl"
+},
+{
+"en": "otherwise",
+"az": "əks halda",
+"level": "ngsl"
+},
+{
+"en": "title",
+"az": "başlıq; ad",
+"level": "ngsl"
+},
+{
+"en": "extra",
+"az": "əlavə, artıq",
+"level": "ngsl"
+},
+{
+"en": "executive",
+"az": "icraçı, rəhbər",
+"level": "ngsl"
+},
+{
+"en": "chair",
+"az": "stul",
+"level": "ngsl"
+},
+{
+"en": "expensive",
+"az": "bahalı",
+"level": "ngsl"
+},
+{
+"en": "sample",
+"az": "nümunə",
+"level": "ngsl"
+},
+{
+"en": "sex",
+"az": "cins",
+"level": "ngsl"
+},
+{
+"en": "deliver",
+"az": "çatdırmaq",
+"level": "ngsl"
+},
+{
+"en": "video",
+"az": "video",
+"level": "ngsl"
+},
+{
+"en": "connection",
+"az": "əlaqə",
+"level": "ngsl"
+},
+{
+"en": "primary",
+"az": "əsas; ibtidai",
+"level": "ngsl"
+},
+{
+"en": "weather",
+"az": "hava (şəraiti)",
+"level": "ngsl"
+},
+{
+"en": "collect",
+"az": "toplamaq",
+"level": "ngsl"
+},
+{
+"en": "inform",
+"az": "məlumat vermək",
+"level": "ngsl"
+},
+{
+"en": "principle",
+"az": "prinsip",
+"level": "ngsl"
+},
+{
+"en": "straight",
+"az": "düz",
+"level": "ngsl"
+},
+{
+"en": "appeal",
+"az": "müraciət; cəlb etmək",
+"level": "ngsl"
+},
+{
+"en": "highly",
+"az": "yüksək dərəcədə",
+"level": "ngsl"
+},
+{
+"en": "trust",
+"az": "güvənmək",
+"level": "ngsl"
+},
+{
+"en": "wonderful",
+"az": "əla, möhtəşəm",
+"level": "ngsl"
+},
+{
+"en": "flat",
+"az": "düz; mənzil",
+"level": "ngsl"
+},
+{
+"en": "absolutely",
+"az": "tamamilə, mütləq",
+"level": "ngsl"
+},
+{
+"en": "flow",
+"az": "axın",
+"level": "ngsl"
+},
+{
+"en": "fair",
+"az": "ədalətli",
+"level": "ngsl"
+},
+{
+"en": "additional",
+"az": "əlavə",
+"level": "ngsl"
+},
+{
+"en": "responsible",
+"az": "məsul",
+"level": "ngsl"
+},
+{
+"en": "farm",
+"az": "ferma",
+"level": "ngsl"
+},
+{
+"en": "collection",
+"az": "kolleksiya",
+"level": "ngsl"
+},
+{
+"en": "hang",
+"az": "asmaq",
+"level": "ngsl"
+},
+{
+"en": "negative",
+"az": "mənfi",
+"level": "ngsl"
+},
+{
+"en": "band",
+"az": "musiqi qrupu; lent",
+"level": "ngsl"
+},
+{
+"en": "relative",
+"az": "qohum; nisbi",
+"level": "ngsl"
+},
+{
+"en": "tour",
+"az": "tur, gəzinti",
+"level": "ngsl"
+},
+{
+"en": "alternative",
+"az": "alternativ",
+"level": "ngsl"
+},
+{
+"en": "software",
+"az": "proqram təminatı",
+"level": "ngsl"
+},
+{
+"en": "pair",
+"az": "cüt",
+"level": "ngsl"
+},
+{
+"en": "ship",
+"az": "gəmi",
+"level": "ngsl"
+},
+{
+"en": "attitude",
+"az": "münasibət",
+"level": "ngsl"
+},
+{
+"en": "cheap",
+"az": "ucuz",
+"level": "ngsl"
+},
+{
+"en": "double",
+"az": "ikiqat",
+"level": "ngsl"
+},
+{
+"en": "leg",
+"az": "ayaq",
+"level": "ngsl"
+},
+{
+"en": "observe",
+"az": "müşahidə etmək",
+"level": "ngsl"
+},
+{
+"en": "sentence",
+"az": "cümlə; hökm",
+"level": "ngsl"
+},
+{
+"en": "print",
+"az": "çap etmək",
+"level": "ngsl"
+},
+{
+"en": "progress",
+"az": "irəliləyiş",
+"level": "ngsl"
+},
+{
+"en": "truth",
+"az": "həqiqət",
+"level": "ngsl"
+},
+{
+"en": "nobody",
+"az": "heç kim",
+"level": "ngsl"
+},
+{
+"en": "examine",
+"az": "yoxlamaq, araşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "lay",
+"az": "qoymaq, sərmək",
+"level": "ngsl"
+},
+{
+"en": "speed",
+"az": "sürət",
+"level": "ngsl"
+},
+{
+"en": "politics",
+"az": "siyasət",
+"level": "ngsl"
+},
+{
+"en": "reply",
+"az": "cavab vermək",
+"level": "ngsl"
+},
+{
+"en": "display",
+"az": "nümayiş etdirmək",
+"level": "ngsl"
+},
+{
+"en": "transfer",
+"az": "köçürmək",
+"level": "ngsl"
+},
+{
+"en": "perfect",
+"az": "mükəmməl",
+"level": "ngsl"
+},
+{
+"en": "slightly",
+"az": "bir az",
+"level": "ngsl"
+},
+{
+"en": "overall",
+"az": "ümumilikdə",
+"level": "ngsl"
+},
+{
+"en": "intend",
+"az": "niyyət etmək",
+"level": "ngsl"
+},
+{
+"en": "user",
+"az": "istifadəçi",
+"level": "ngsl"
+},
+{
+"en": "respond",
+"az": "cavab vermək",
+"level": "ngsl"
+},
+{
+"en": "dinner",
+"az": "şam yeməyi",
+"level": "ngsl"
+},
+{
+"en": "slow",
+"az": "yavaş",
+"level": "ngsl"
+},
+{
+"en": "regular",
+"az": "müntəzəm",
+"level": "ngsl"
+},
+{
+"en": "physical",
+"az": "fiziki",
+"level": "ngsl"
+},
+{
+"en": "apart",
+"az": "ayrı",
+"level": "ngsl"
+},
+{
+"en": "suit",
+"az": "kostyum; uyğun gəlmək",
+"level": "ngsl"
+},
+{
+"en": "federal",
+"az": "federal",
+"level": "ngsl"
+},
+{
+"en": "reveal",
+"az": "üzə çıxarmaq",
+"level": "ngsl"
+},
+{
+"en": "percentage",
+"az": "faiz",
+"level": "ngsl"
+},
+{
+"en": "peace",
+"az": "sülh",
+"level": "ngsl"
+},
+{
+"en": "status",
+"az": "status",
+"level": "ngsl"
+},
+{
+"en": "crime",
+"az": "cinayət",
+"level": "ngsl"
+},
+{
+"en": "decline",
+"az": "azalmaq; rədd etmək",
+"level": "ngsl"
+},
+{
+"en": "decade",
+"az": "onillik",
+"level": "ngsl"
+},
+{
+"en": "launch",
+"az": "başlatmaq",
+"level": "ngsl"
+},
+{
+"en": "warn",
+"az": "xəbərdar etmək",
+"level": "ngsl"
+},
+{
+"en": "consumer",
+"az": "istehlakçı",
+"level": "ngsl"
+},
+{
+"en": "favor",
+"az": "lütf, xeyir",
+"level": "ngsl"
+},
+{
+"en": "dry",
+"az": "quru",
+"level": "ngsl"
+},
+{
+"en": "partner",
+"az": "tərəfdaş",
+"level": "ngsl"
+},
+{
+"en": "institution",
+"az": "qurum",
+"level": "ngsl"
+},
+{
+"en": "spot",
+"az": "yer; ləkə",
+"level": "ngsl"
+},
+{
+"en": "horse",
+"az": "at",
+"level": "ngsl"
+},
+{
+"en": "eventually",
+"az": "sonunda",
+"level": "ngsl"
+},
+{
+"en": "heat",
+"az": "istilik",
+"level": "ngsl"
+},
+{
+"en": "excite",
+"az": "həyəcanlandırmaq",
+"level": "ngsl"
+},
+{
+"en": "reader",
+"az": "oxucu",
+"level": "ngsl"
+},
+{
+"en": "importance",
+"az": "əhəmiyyət",
+"level": "ngsl"
+},
+{
+"en": "distance",
+"az": "məsafə",
+"level": "ngsl"
+},
+{
+"en": "guide",
+"az": "bələdçi",
+"level": "ngsl"
+},
+{
+"en": "grant",
+"az": "qrant; vermək",
+"level": "ngsl"
+},
+{
+"en": "taxi",
+"az": "taksi",
+"level": "ngsl"
+},
+{
+"en": "feed",
+"az": "yedizdirmək",
+"level": "ngsl"
+},
+{
+"en": "pain",
+"az": "ağrı",
+"level": "ngsl"
+},
+{
+"en": "sector",
+"az": "sektor",
+"level": "ngsl"
+},
+{
+"en": "mistake",
+"az": "səhv",
+"level": "ngsl"
+},
+{
+"en": "ensure",
+"az": "təmin etmək",
+"level": "ngsl"
+},
+{
+"en": "satisfy",
+"az": "razı salmaq",
+"level": "ngsl"
+},
+{
+"en": "chief",
+"az": "baş, rəis",
+"level": "ngsl"
+},
+{
+"en": "cool",
+"az": "sərin; əla",
+"level": "ngsl"
+},
+{
+"en": "expert",
+"az": "mütəxəssis",
+"level": "ngsl"
+},
+{
+"en": "wave",
+"az": "dalğa",
+"level": "ngsl"
+},
+{
+"en": "south",
+"az": "cənub",
+"level": "ngsl"
+},
+{
+"en": "labor",
+"az": "əmək",
+"level": "ngsl"
+},
+{
+"en": "surface",
+"az": "səth",
+"level": "ngsl"
+},
+{
+"en": "library",
+"az": "kitabxana",
+"level": "ngsl"
+},
+{
+"en": "excellent",
+"az": "əla",
+"level": "ngsl"
+},
+{
+"en": "edge",
+"az": "kənar",
+"level": "ngsl"
+},
+{
+"en": "camp",
+"az": "düşərgə",
+"level": "ngsl"
+},
+{
+"en": "audience",
+"az": "tamaşaçılar",
+"level": "ngsl"
+},
+{
+"en": "lift",
+"az": "qaldırmaq",
+"level": "ngsl"
+},
+{
+"en": "procedure",
+"az": "prosedur",
+"level": "ngsl"
+},
+{
+"en": "email",
+"az": "e-poçt",
+"level": "ngsl"
+},
+{
+"en": "global",
+"az": "qlobal",
+"level": "ngsl"
+},
+{
+"en": "struggle",
+"az": "mübarizə",
+"level": "ngsl"
+},
+{
+"en": "advertise",
+"az": "reklam etmək",
+"level": "ngsl"
+},
+{
+"en": "select",
+"az": "seçmək",
+"level": "ngsl"
+},
+{
+"en": "surround",
+"az": "əhatə etmək",
+"level": "ngsl"
+},
+{
+"en": "extent",
+"az": "dərəcə, həcm",
+"level": "ngsl"
+},
+{
+"en": "river",
+"az": "çay",
+"level": "ngsl"
+},
+{
+"en": "annual",
+"az": "illik",
+"level": "ngsl"
+},
+{
+"en": "fully",
+"az": "tamamilə",
+"level": "ngsl"
+},
+{
+"en": "contrast",
+"az": "təzad",
+"level": "ngsl"
+},
+{
+"en": "roll",
+"az": "yuvarlamaq",
+"level": "ngsl"
+},
+{
+"en": "reality",
+"az": "reallıq",
+"level": "ngsl"
+},
+{
+"en": "photograph",
+"az": "fotoşəkil",
+"level": "ngsl"
+},
+{
+"en": "artist",
+"az": "rəssam, sənətçi",
+"level": "ngsl"
+},
+{
+"en": "conflict",
+"az": "münaqişə",
+"level": "ngsl"
+},
+{
+"en": "entire",
+"az": "bütün",
+"level": "ngsl"
+},
+{
+"en": "presence",
+"az": "iştirak, mövcudluq",
+"level": "ngsl"
+},
+{
+"en": "crowd",
+"az": "izdiham",
+"level": "ngsl"
+},
+{
+"en": "corner",
+"az": "künc",
+"level": "ngsl"
+},
+{
+"en": "gas",
+"az": "qaz; benzin",
+"level": "ngsl"
+},
+{
+"en": "shift",
+"az": "növbə; dəyişmək",
+"level": "ngsl"
+},
+{
+"en": "net",
+"az": "tor; xalis",
+"level": "ngsl"
+},
+{
+"en": "category",
+"az": "kateqoriya",
+"level": "ngsl"
+},
+{
+"en": "secretary",
+"az": "katib",
+"level": "ngsl"
+},
+{
+"en": "defense",
+"az": "müdafiə",
+"level": "ngsl"
+},
+{
+"en": "quick",
+"az": "sürətli",
+"level": "ngsl"
+},
+{
+"en": "cook",
+"az": "bişirmək; aşpaz",
+"level": "ngsl"
+},
+{
+"en": "spread",
+"az": "yaymaq, yayılmaq",
+"level": "ngsl"
+},
+{
+"en": "nuclear",
+"az": "nüvə",
+"level": "ngsl"
+},
+{
+"en": "scale",
+"az": "miqyas; tərəzi",
+"level": "ngsl"
+},
+{
+"en": "driver",
+"az": "sürücü",
+"level": "ngsl"
+},
+{
+"en": "ball",
+"az": "top",
+"level": "ngsl"
+},
+{
+"en": "cry",
+"az": "ağlamaq; qışqırmaq",
+"level": "ngsl"
+},
+{
+"en": "introduction",
+"az": "giriş; tanışlıq",
+"level": "ngsl"
+},
+{
+"en": "requirement",
+"az": "tələb",
+"level": "ngsl"
+},
+{
+"en": "north",
+"az": "şimal",
+"level": "ngsl"
+},
+{
+"en": "confirm",
+"az": "təsdiqləmək",
+"level": "ngsl"
+},
+{
+"en": "senior",
+"az": "böyük, yaşlı; baş",
+"level": "ngsl"
+},
+{
+"en": "photo",
+"az": "foto",
+"level": "ngsl"
+},
+{
+"en": "refuse",
+"az": "imtina etmək",
+"level": "ngsl"
+},
+{
+"en": "transport",
+"az": "nəqliyyat",
+"level": "ngsl"
+},
+{
+"en": "emerge",
+"az": "ortaya çıxmaq",
+"level": "ngsl"
+},
+{
+"en": "map",
+"az": "xəritə",
+"level": "ngsl"
+},
+{
+"en": "concept",
+"az": "anlayış",
+"level": "ngsl"
+},
+{
+"en": "island",
+"az": "ada",
+"level": "ngsl"
+},
+{
+"en": "reform",
+"az": "islahat",
+"level": "ngsl"
+},
+{
+"en": "neither",
+"az": "heç biri",
+"level": "ngsl"
+},
+{
+"en": "football",
+"az": "futbol",
+"level": "ngsl"
+},
+{
+"en": "survive",
+"az": "sağ qalmaq",
+"level": "ngsl"
+},
+{
+"en": "flight",
+"az": "uçuş",
+"level": "ngsl"
+},
+{
+"en": "left",
+"az": "sol",
+"level": "ngsl"
+},
+{
+"en": "solve",
+"az": "həll etmək",
+"level": "ngsl"
+},
+{
+"en": "neighbor",
+"az": "qonşu",
+"level": "ngsl"
+},
+{
+"en": "background",
+"az": "arxa plan; keçmiş",
+"level": "ngsl"
+},
+{
+"en": "technique",
+"az": "texnika, üsul",
+"level": "ngsl"
+},
+{
+"en": "traffic",
+"az": "nəqliyyat axını, tıxac",
+"level": "ngsl"
+},
+{
+"en": "improvement",
+"az": "təkmilləşmə",
+"level": "ngsl"
+},
+{
+"en": "tool",
+"az": "alət",
+"level": "ngsl"
+},
+{
+"en": "consequence",
+"az": "nəticə",
+"level": "ngsl"
+},
+{
+"en": "circumstance",
+"az": "şərait",
+"level": "ngsl"
+},
+{
+"en": "smoke",
+"az": "tüstü; siqaret çəkmək",
+"level": "ngsl"
+},
+{
+"en": "reaction",
+"az": "reaksiya",
+"level": "ngsl"
+},
+{
+"en": "rain",
+"az": "yağış",
+"level": "ngsl"
+},
+{
+"en": "busy",
+"az": "məşğul",
+"level": "ngsl"
+},
+{
+"en": "lesson",
+"az": "dərs",
+"level": "ngsl"
+},
+{
+"en": "brain",
+"az": "beyin",
+"level": "ngsl"
+},
+{
+"en": "mass",
+"az": "kütlə",
+"level": "ngsl"
+},
+{
+"en": "funny",
+"az": "gülməli",
+"level": "ngsl"
+},
+{
+"en": "contribute",
+"az": "töhfə vermək",
+"level": "ngsl"
+},
+{
+"en": "failure",
+"az": "uğursuzluq",
+"level": "ngsl"
+},
+{
+"en": "schedule",
+"az": "cədvəl",
+"level": "ngsl"
+},
+{
+"en": "speaker",
+"az": "danışan; dinamik",
+"level": "ngsl"
+},
+{
+"en": "bottom",
+"az": "dib, alt",
+"level": "ngsl"
+},
+{
+"en": "adopt",
+"az": "qəbul etmək; övladlığa götürmək",
+"level": "ngsl"
+},
+{
+"en": "combine",
+"az": "birləşdirmək",
+"level": "ngsl"
+},
+{
+"en": "mountain",
+"az": "dağ",
+"level": "ngsl"
+},
+{
+"en": "waste",
+"az": "israf; tullantı",
+"level": "ngsl"
+},
+{
+"en": "hide",
+"az": "gizlətmək",
+"level": "ngsl"
+},
+{
+"en": "marriage",
+"az": "evlilik",
+"level": "ngsl"
+},
+{
+"en": "ticket",
+"az": "bilet",
+"level": "ngsl"
+},
+{
+"en": "meal",
+"az": "yemək (öğün)",
+"level": "ngsl"
+},
+{
+"en": "colleague",
+"az": "həmkar",
+"level": "ngsl"
+},
+{
+"en": "bag",
+"az": "çanta, torba",
+"level": "ngsl"
+},
+{
+"en": "repeat",
+"az": "təkrarlamaq",
+"level": "ngsl"
+},
+{
+"en": "equal",
+"az": "bərabər",
+"level": "ngsl"
+},
+{
+"en": "expression",
+"az": "ifadə",
+"level": "ngsl"
+},
+{
+"en": "plus",
+"az": "üstəgəl, artı",
+"level": "ngsl"
+},
+{
+"en": "extremely",
+"az": "son dərəcə",
+"level": "ngsl"
+},
+{
+"en": "owner",
+"az": "sahib",
+"level": "ngsl"
+},
+{
+"en": "plane",
+"az": "təyyarə",
+"level": "ngsl"
+},
+{
+"en": "commercial",
+"az": "kommersiya; reklam",
+"level": "ngsl"
+},
+{
+"en": "lady",
+"az": "xanım",
+"level": "ngsl"
+},
+{
+"en": "duty",
+"az": "vəzifə, borc",
+"level": "ngsl"
+},
+{
+"en": "strength",
+"az": "güc",
+"level": "ngsl"
+},
+{
+"en": "connect",
+"az": "birləşdirmək",
+"level": "ngsl"
+},
+{
+"en": "cultural",
+"az": "mədəni",
+"level": "ngsl"
+},
+{
+"en": "arrange",
+"az": "təşkil etmək, düzmək",
+"level": "ngsl"
+},
+{
+"en": "scheme",
+"az": "sxem, plan",
+"level": "ngsl"
+},
+{
+"en": "payment",
+"az": "ödəniş",
+"level": "ngsl"
+},
+{
+"en": "unfortunately",
+"az": "təəssüf ki",
+"level": "ngsl"
+},
+{
+"en": "brief",
+"az": "qısa",
+"level": "ngsl"
+},
+{
+"en": "bird",
+"az": "quş",
+"level": "ngsl"
+},
+{
+"en": "demonstrate",
+"az": "nümayiş etdirmək",
+"level": "ngsl"
+},
+{
+"en": "contribution",
+"az": "töhfə",
+"level": "ngsl"
+},
+{
+"en": "appreciate",
+"az": "qiymətləndirmək, minnətdar olmaq",
+"level": "ngsl"
+},
+{
+"en": "chapter",
+"az": "fəsil",
+"level": "ngsl"
+},
+{
+"en": "secret",
+"az": "sirr",
+"level": "ngsl"
+},
+{
+"en": "apparently",
+"az": "görünür",
+"level": "ngsl"
+},
+{
+"en": "novel",
+"az": "roman",
+"level": "ngsl"
+},
+{
+"en": "union",
+"az": "birlik; həmkarlar ittifaqı",
+"level": "ngsl"
+},
+{
+"en": "burn",
+"az": "yanmaq, yandırmaq",
+"level": "ngsl"
+},
+{
+"en": "trend",
+"az": "trend, meyil",
+"level": "ngsl"
+},
+{
+"en": "initial",
+"az": "ilkin",
+"level": "ngsl"
+},
+{
+"en": "pleasure",
+"az": "zövq, məmnunluq",
+"level": "ngsl"
+},
+{
+"en": "suggestion",
+"az": "təklif",
+"level": "ngsl"
+},
+{
+"en": "critical",
+"az": "kritik; tənqidi",
+"level": "ngsl"
+},
+{
+"en": "gather",
+"az": "toplamaq",
+"level": "ngsl"
+},
+{
+"en": "mostly",
+"az": "əsasən",
+"level": "ngsl"
+},
+{
+"en": "earth",
+"az": "yer kürəsi",
+"level": "ngsl"
+},
+{
+"en": "pop",
+"az": "pop; partlamaq",
+"level": "ngsl"
+},
+{
+"en": "essential",
+"az": "vacib, əsas",
+"level": "ngsl"
+},
+{
+"en": "desire",
+"az": "arzu",
+"level": "ngsl"
+},
+{
+"en": "promote",
+"az": "təbliğ etmək; vəzifəni artırmaq",
+"level": "ngsl"
+},
+{
+"en": "currently",
+"az": "hal-hazırda",
+"level": "ngsl"
+},
+{
+"en": "employ",
+"az": "işə götürmək",
+"level": "ngsl"
+},
+{
+"en": "path",
+"az": "cığır, yol",
+"level": "ngsl"
+},
+{
+"en": "topic",
+"az": "mövzu",
+"level": "ngsl"
+},
+{
+"en": "beach",
+"az": "çimərlik",
+"level": "ngsl"
+},
+{
+"en": "attract",
+"az": "cəlb etmək",
+"level": "ngsl"
+},
+{
+"en": "engage",
+"az": "məşğul olmaq, cəlb etmək",
+"level": "ngsl"
+},
+{
+"en": "powerful",
+"az": "güclü",
+"level": "ngsl"
+},
+{
+"en": "flower",
+"az": "gül, çiçək",
+"level": "ngsl"
+},
+{
+"en": "crisis",
+"az": "böhran",
+"level": "ngsl"
+},
+{
+"en": "settle",
+"az": "yerləşmək; həll etmək",
+"level": "ngsl"
+},
+{
+"en": "boat",
+"az": "qayıq",
+"level": "ngsl"
+},
+{
+"en": "aid",
+"az": "yardım",
+"level": "ngsl"
+},
+{
+"en": "fan",
+"az": "azarkeş; ventilyator",
+"level": "ngsl"
+},
+{
+"en": "kitchen",
+"az": "mətbəx",
+"level": "ngsl"
+},
+{
+"en": "twice",
+"az": "iki dəfə",
+"level": "ngsl"
+},
+{
+"en": "fresh",
+"az": "təzə",
+"level": "ngsl"
+},
+{
+"en": "delay",
+"az": "gecikmə",
+"level": "ngsl"
+},
+{
+"en": "safety",
+"az": "təhlükəsizlik",
+"level": "ngsl"
+},
+{
+"en": "engineer",
+"az": "mühəndis",
+"level": "ngsl"
+},
+{
+"en": "quiet",
+"az": "sakit",
+"level": "ngsl"
+},
+{
+"en": "insurance",
+"az": "sığorta",
+"level": "ngsl"
+},
+{
+"en": "nurse",
+"az": "tibb bacısı",
+"level": "ngsl"
+},
+{
+"en": "divide",
+"az": "bölmək",
+"level": "ngsl"
+},
+{
+"en": "length",
+"az": "uzunluq",
+"level": "ngsl"
+},
+{
+"en": "investigation",
+"az": "araşdırma",
+"level": "ngsl"
+},
+{
+"en": "package",
+"az": "paket, bağlama",
+"level": "ngsl"
+},
+{
+"en": "somewhere",
+"az": "harasa, haradasa",
+"level": "ngsl"
+},
+{
+"en": "expand",
+"az": "genişləndirmək",
+"level": "ngsl"
+},
+{
+"en": "commit",
+"az": "törətmək; öhdəlik götürmək",
+"level": "ngsl"
+},
+{
+"en": "obvious",
+"az": "aydın, açıq-aşkar",
+"level": "ngsl"
+},
+{
+"en": "jump",
+"az": "tullanmaq",
+"level": "ngsl"
+},
+{
+"en": "weapon",
+"az": "silah",
+"level": "ngsl"
+},
+{
+"en": "relatively",
+"az": "nisbətən",
+"level": "ngsl"
+},
+{
+"en": "host",
+"az": "ev sahibi; aparıcı",
+"level": "ngsl"
+},
+{
+"en": "winter",
+"az": "qış",
+"level": "ngsl"
+},
+{
+"en": "district",
+"az": "rayon",
+"level": "ngsl"
+},
+{
+"en": "broad",
+"az": "geniş",
+"level": "ngsl"
+},
+{
+"en": "tire",
+"az": "təkər; yormaq",
+"level": "ngsl"
+},
+{
+"en": "spring",
+"az": "yaz; bulaq",
+"level": "ngsl"
+},
+{
+"en": "spirit",
+"az": "ruh",
+"level": "ngsl"
+},
+{
+"en": "lunch",
+"az": "nahar",
+"level": "ngsl"
+},
+{
+"en": "actual",
+"az": "həqiqi",
+"level": "ngsl"
+},
+{
+"en": "pool",
+"az": "hovuz",
+"level": "ngsl"
+},
+{
+"en": "battle",
+"az": "döyüş",
+"level": "ngsl"
+},
+{
+"en": "tradition",
+"az": "ənənə",
+"level": "ngsl"
+},
+{
+"en": "cash",
+"az": "nağd pul",
+"level": "ngsl"
+},
+{
+"en": "hardly",
+"az": "çətinliklə, demək olar ki heç",
+"level": "ngsl"
+},
+{
+"en": "award",
+"az": "mükafat",
+"level": "ngsl"
+},
+{
+"en": "coach",
+"az": "məşqçi",
+"level": "ngsl"
+},
+{
+"en": "experiment",
+"az": "təcrübə, eksperiment",
+"level": "ngsl"
+},
+{
+"en": "consideration",
+"az": "nəzərə alma",
+"level": "ngsl"
+},
+{
+"en": "strange",
+"az": "qəribə",
+"level": "ngsl"
+},
+{
+"en": "code",
+"az": "kod",
+"level": "ngsl"
+},
+{
+"en": "possibly",
+"az": "bəlkə, mümkün",
+"level": "ngsl"
+},
+{
+"en": "threat",
+"az": "təhdid",
+"level": "ngsl"
+},
+{
+"en": "accident",
+"az": "qəza",
+"level": "ngsl"
+},
+{
+"en": "impossible",
+"az": "qeyri-mümkün",
+"level": "ngsl"
+},
+{
+"en": "revenue",
+"az": "gəlir",
+"level": "ngsl"
+},
+{
+"en": "enable",
+"az": "imkan vermək",
+"level": "ngsl"
+},
+{
+"en": "afraid",
+"az": "qorxmuş",
+"level": "ngsl"
+},
+{
+"en": "active",
+"az": "aktiv",
+"level": "ngsl"
+},
+{
+"en": "conclude",
+"az": "nəticəyə gəlmək",
+"level": "ngsl"
+},
+{
+"en": "religious",
+"az": "dini",
+"level": "ngsl"
+},
+{
+"en": "cancer",
+"az": "xərçəng",
+"level": "ngsl"
+},
+{
+"en": "convince",
+"az": "inandırmaq",
+"level": "ngsl"
+},
+{
+"en": "vary",
+"az": "dəyişmək",
+"level": "ngsl"
+},
+{
+"en": "environmental",
+"az": "ekoloji",
+"level": "ngsl"
+},
+{
+"en": "sun",
+"az": "günəş",
+"level": "ngsl"
+},
+{
+"en": "healthy",
+"az": "sağlam",
+"level": "ngsl"
+},
+{
+"en": "blow",
+"az": "üfürmək; zərbə",
+"level": "ngsl"
+},
+{
+"en": "volume",
+"az": "həcm; səs səviyyəsi",
+"level": "ngsl"
+},
+{
+"en": "location",
+"az": "yer, məkan",
+"level": "ngsl"
+},
+{
+"en": "invest",
+"az": "investisiya qoymaq",
+"level": "ngsl"
+},
+{
+"en": "proceed",
+"az": "davam etmək",
+"level": "ngsl"
+},
+{
+"en": "wash",
+"az": "yumaq",
+"level": "ngsl"
+},
+{
+"en": "actor",
+"az": "aktyor",
+"level": "ngsl"
+},
+{
+"en": "glad",
+"az": "şad, məmnun",
+"level": "ngsl"
+},
+{
+"en": "tape",
+"az": "lent",
+"level": "ngsl"
+},
+{
+"en": "whereas",
+"az": "halbuki",
+"level": "ngsl"
+},
+{
+"en": "opposite",
+"az": "əks",
+"level": "ngsl"
+},
+{
+"en": "stone",
+"az": "daş",
+"level": "ngsl"
+},
+{
+"en": "sum",
+"az": "məbləğ",
+"level": "ngsl"
+},
+{
+"en": "murder",
+"az": "qətl",
+"level": "ngsl"
+},
+{
+"en": "monitor",
+"az": "monitor; izləmək",
+"level": "ngsl"
+},
+{
+"en": "soldier",
+"az": "əsgər",
+"level": "ngsl"
+},
+{
+"en": "finance",
+"az": "maliyyə",
+"level": "ngsl"
+},
+{
+"en": "hate",
+"az": "nifrət etmək",
+"level": "ngsl"
+},
+{
+"en": "egg",
+"az": "yumurta",
+"level": "ngsl"
+},
+{
+"en": "concert",
+"az": "konsert",
+"level": "ngsl"
+},
+{
+"en": "shock",
+"az": "şok",
+"level": "ngsl"
+},
+{
+"en": "comfortable",
+"az": "rahat",
+"level": "ngsl"
+},
+{
+"en": "usual",
+"az": "adi",
+"level": "ngsl"
+},
+{
+"en": "carefully",
+"az": "diqqətlə",
+"level": "ngsl"
+},
+{
+"en": "pack",
+"az": "yığmaq; paket",
+"level": "ngsl"
+},
+{
+"en": "recall",
+"az": "xatırlamaq",
+"level": "ngsl"
+},
+{
+"en": "wine",
+"az": "şərab",
+"level": "ngsl"
+},
+{
+"en": "camera",
+"az": "kamera",
+"level": "ngsl"
+},
+{
+"en": "swim",
+"az": "üzmək",
+"level": "ngsl"
+},
+{
+"en": "manufacture",
+"az": "istehsal etmək",
+"level": "ngsl"
+},
+{
+"en": "theater",
+"az": "teatr",
+"level": "ngsl"
+},
+{
+"en": "cycle",
+"az": "dövr; velosiped sürmək",
+"level": "ngsl"
+},
+{
+"en": "coffee",
+"az": "qəhvə",
+"level": "ngsl"
+},
+{
+"en": "totally",
+"az": "tamamilə",
+"level": "ngsl"
+},
+{
+"en": "museum",
+"az": "muzey",
+"level": "ngsl"
+},
+{
+"en": "visitor",
+"az": "ziyarətçi",
+"level": "ngsl"
+},
+{
+"en": "freedom",
+"az": "azadlıq",
+"level": "ngsl"
+},
+{
+"en": "construction",
+"az": "tikinti",
+"level": "ngsl"
+},
+{
+"en": "dear",
+"az": "əziz",
+"level": "ngsl"
+},
+{
+"en": "objective",
+"az": "məqsəd; obyektiv",
+"level": "ngsl"
+},
+{
+"en": "moreover",
+"az": "üstəlik",
+"level": "ngsl"
+},
+{
+"en": "onto",
+"az": "üzərinə",
+"level": "ngsl"
+},
+{
+"en": "historical",
+"az": "tarixi",
+"level": "ngsl"
+},
+{
+"en": "oppose",
+"az": "qarşı çıxmaq",
+"level": "ngsl"
+},
+{
+"en": "branch",
+"az": "budaq; filial",
+"level": "ngsl"
+},
+{
+"en": "vehicle",
+"az": "nəqliyyat vasitəsi",
+"level": "ngsl"
+},
+{
+"en": "scientist",
+"az": "alim",
+"level": "ngsl"
+},
+{
+"en": "route",
+"az": "marşrut",
+"level": "ngsl"
+},
+{
+"en": "bind",
+"az": "bağlamaq",
+"level": "ngsl"
+},
+{
+"en": "belong",
+"az": "aid olmaq",
+"level": "ngsl"
+},
+{
+"en": "taste",
+"az": "dad",
+"level": "ngsl"
+},
+{
+"en": "tonight",
+"az": "bu gecə",
+"level": "ngsl"
+},
+{
+"en": "fashion",
+"az": "moda",
+"level": "ngsl"
+},
+{
+"en": "danger",
+"az": "təhlükə",
+"level": "ngsl"
+},
+{
+"en": "bomb",
+"az": "bomba",
+"level": "ngsl"
+},
+{
+"en": "army",
+"az": "ordu",
+"level": "ngsl"
+},
+{
+"en": "dangerous",
+"az": "təhlükəli",
+"level": "ngsl"
+},
+{
+"en": "decrease",
+"az": "azalmaq",
+"level": "ngsl"
+},
+{
+"en": "hurt",
+"az": "incitmək, ağrımaq",
+"level": "ngsl"
+},
+{
+"en": "council",
+"az": "şura",
+"level": "ngsl"
+},
+{
+"en": "editor",
+"az": "redaktor",
+"level": "ngsl"
+},
+{
+"en": "normally",
+"az": "adətən",
+"level": "ngsl"
+},
+{
+"en": "sight",
+"az": "görmə; mənzərə",
+"level": "ngsl"
+},
+{
+"en": "generate",
+"az": "yaratmaq, istehsal etmək",
+"level": "ngsl"
+},
+{
+"en": "gift",
+"az": "hədiyyə",
+"level": "ngsl"
+},
+{
+"en": "delivery",
+"az": "çatdırılma",
+"level": "ngsl"
+},
+{
+"en": "deny",
+"az": "inkar etmək",
+"level": "ngsl"
+},
+{
+"en": "guest",
+"az": "qonaq",
+"level": "ngsl"
+},
+{
+"en": "anybody",
+"az": "hər kəs, heç kim",
+"level": "ngsl"
+},
+{
+"en": "bedroom",
+"az": "yataq otağı",
+"level": "ngsl"
+},
+{
+"en": "quote",
+"az": "sitat",
+"level": "ngsl"
+},
+{
+"en": "climb",
+"az": "dırmaşmaq",
+"level": "ngsl"
+},
+{
+"en": "basically",
+"az": "əsasən",
+"level": "ngsl"
+},
+{
+"en": "violence",
+"az": "zorakılıq",
+"level": "ngsl"
+},
+{
+"en": "minister",
+"az": "nazir",
+"level": "ngsl"
+},
+{
+"en": "mainly",
+"az": "əsasən",
+"level": "ngsl"
+},
+{
+"en": "mouth",
+"az": "ağız",
+"level": "ngsl"
+},
+{
+"en": "noise",
+"az": "səs-küy",
+"level": "ngsl"
+},
+{
+"en": "manner",
+"az": "tərz, üsul",
+"level": "ngsl"
+},
+{
+"en": "gun",
+"az": "silah, tüfəng",
+"level": "ngsl"
+},
+{
+"en": "square",
+"az": "meydan; kvadrat",
+"level": "ngsl"
+},
+{
+"en": "occasion",
+"az": "münasibət, hal",
+"level": "ngsl"
+},
+{
+"en": "familiar",
+"az": "tanış",
+"level": "ngsl"
+},
+{
+"en": "ignore",
+"az": "məhəl qoymamaq",
+"level": "ngsl"
+},
+{
+"en": "destroy",
+"az": "məhv etmək",
+"level": "ngsl"
+},
+{
+"en": "affair",
+"az": "iş, məsələ",
+"level": "ngsl"
+},
+{
+"en": "civil",
+"az": "mülki",
+"level": "ngsl"
+},
+{
+"en": "locate",
+"az": "yerləşdirmək, tapmaq",
+"level": "ngsl"
+},
+{
+"en": "citizen",
+"az": "vətəndaş",
+"level": "ngsl"
+},
+{
+"en": "temperature",
+"az": "temperatur",
+"level": "ngsl"
+},
+{
+"en": "gold",
+"az": "qızıl",
+"level": "ngsl"
+},
+{
+"en": "domestic",
+"az": "daxili; ev",
+"level": "ngsl"
+},
+{
+"en": "load",
+"az": "yük",
+"level": "ngsl"
+},
+{
+"en": "belief",
+"az": "inam",
+"level": "ngsl"
+},
+{
+"en": "troop",
+"az": "qoşun",
+"level": "ngsl"
+},
+{
+"en": "technical",
+"az": "texniki",
+"level": "ngsl"
+},
+{
+"en": "remind",
+"az": "xatırlatmaq",
+"level": "ngsl"
+},
+{
+"en": "arrangement",
+"az": "tənzimləmə, razılaşma",
+"level": "ngsl"
+},
+{
+"en": "skin",
+"az": "dəri",
+"level": "ngsl"
+},
+{
+"en": "prison",
+"az": "həbsxana",
+"level": "ngsl"
+},
+{
+"en": "switch",
+"az": "açar; dəyişmək",
+"level": "ngsl"
+},
+{
+"en": "acquire",
+"az": "əldə etmək",
+"level": "ngsl"
+},
+{
+"en": "corporate",
+"az": "korporativ",
+"level": "ngsl"
+},
+{
+"en": "fairly",
+"az": "kifayət qədər; ədalətlə",
+"level": "ngsl"
+},
+{
+"en": "wood",
+"az": "ağac (material); meşə",
+"level": "ngsl"
+},
+{
+"en": "participate",
+"az": "iştirak etmək",
+"level": "ngsl"
+},
+{
+"en": "tough",
+"az": "çətin; möhkəm",
+"level": "ngsl"
+},
+{
+"en": "tear",
+"az": "cırmaq; göz yaşı",
+"level": "ngsl"
+},
+{
+"en": "representative",
+"az": "nümayəndə",
+"level": "ngsl"
+},
+{
+"en": "capacity",
+"az": "tutum; qabiliyyət",
+"level": "ngsl"
+},
+{
+"en": "border",
+"az": "sərhəd",
+"level": "ngsl"
+},
+{
+"en": "shake",
+"az": "silkələmək",
+"level": "ngsl"
+},
+{
+"en": "assessment",
+"az": "qiymətləndirmə",
+"level": "ngsl"
+},
+{
+"en": "shoe",
+"az": "ayaqqabı",
+"level": "ngsl"
+},
+{
+"en": "ought",
+"az": "-malıdır",
+"level": "ngsl"
+},
+{
+"en": "ad",
+"az": "reklam",
+"level": "ngsl"
+},
+{
+"en": "fee",
+"az": "haqq, ödəniş",
+"level": "ngsl"
+},
+{
+"en": "hall",
+"az": "zal; dəhliz",
+"level": "ngsl"
+},
+{
+"en": "regulation",
+"az": "qayda, tənzimləmə",
+"level": "ngsl"
+},
+{
+"en": "escape",
+"az": "qaçmaq",
+"level": "ngsl"
+},
+{
+"en": "studio",
+"az": "studiya",
+"level": "ngsl"
+},
+{
+"en": "proper",
+"az": "düzgün, lazımi",
+"level": "ngsl"
+},
+{
+"en": "relax",
+"az": "dincəlmək",
+"level": "ngsl"
+},
+{
+"en": "tourist",
+"az": "turist",
+"level": "ngsl"
+},
+{
+"en": "component",
+"az": "komponent",
+"level": "ngsl"
+},
+{
+"en": "afford",
+"az": "imkanı olmaq (pulca)",
+"level": "ngsl"
+},
+{
+"en": "lawyer",
+"az": "vəkil",
+"level": "ngsl"
+},
+{
+"en": "suspect",
+"az": "şübhələnmək; şübhəli",
+"level": "ngsl"
+},
+{
+"en": "cup",
+"az": "fincan",
+"level": "ngsl"
+},
+{
+"en": "description",
+"az": "təsvir",
+"level": "ngsl"
+},
+{
+"en": "confidence",
+"az": "inam, özünə güvən",
+"level": "ngsl"
+},
+{
+"en": "industrial",
+"az": "sənaye",
+"level": "ngsl"
+},
+{
+"en": "complain",
+"az": "şikayət etmək",
+"level": "ngsl"
+},
+{
+"en": "perspective",
+"az": "perspektiv, baxış",
+"level": "ngsl"
+},
+{
+"en": "error",
+"az": "xəta",
+"level": "ngsl"
+},
+{
+"en": "arrest",
+"az": "həbs etmək",
+"level": "ngsl"
+},
+{
+"en": "assess",
+"az": "qiymətləndirmək",
+"level": "ngsl"
+},
+{
+"en": "register",
+"az": "qeydiyyatdan keçmək",
+"level": "ngsl"
+},
+{
+"en": "asset",
+"az": "aktiv, sərvət",
+"level": "ngsl"
+},
+{
+"en": "signal",
+"az": "siqnal",
+"level": "ngsl"
+},
+{
+"en": "finger",
+"az": "barmaq",
+"level": "ngsl"
+},
+{
+"en": "relevant",
+"az": "müvafiq, aidiyyəti olan",
+"level": "ngsl"
+},
+{
+"en": "explore",
+"az": "kəşf etmək",
+"level": "ngsl"
+},
+{
+"en": "leadership",
+"az": "liderlik",
+"level": "ngsl"
+},
+{
+"en": "commitment",
+"az": "öhdəlik",
+"level": "ngsl"
+},
+{
+"en": "wake",
+"az": "oyanmaq",
+"level": "ngsl"
+},
+{
+"en": "necessarily",
+"az": "mütləq",
+"level": "ngsl"
+},
+{
+"en": "bright",
+"az": "parlaq",
+"level": "ngsl"
+},
+{
+"en": "frame",
+"az": "çərçivə",
+"level": "ngsl"
+},
+{
+"en": "slowly",
+"az": "yavaş-yavaş",
+"level": "ngsl"
+},
+{
+"en": "bond",
+"az": "bağ; istiqraz",
+"level": "ngsl"
+},
+{
+"en": "hire",
+"az": "işə götürmək",
+"level": "ngsl"
+},
+{
+"en": "hole",
+"az": "deşik",
+"level": "ngsl"
+},
+{
+"en": "tie",
+"az": "bağlamaq; qalstuk",
+"level": "ngsl"
+},
+{
+"en": "internal",
+"az": "daxili",
+"level": "ngsl"
+},
+{
+"en": "chain",
+"az": "zəncir",
+"level": "ngsl"
+},
+{
+"en": "literature",
+"az": "ədəbiyyat",
+"level": "ngsl"
+},
+{
+"en": "victim",
+"az": "qurban",
+"level": "ngsl"
+},
+{
+"en": "threaten",
+"az": "hədələmək",
+"level": "ngsl"
+},
+{
+"en": "division",
+"az": "bölmə; bölgü",
+"level": "ngsl"
+},
+{
+"en": "secure",
+"az": "təhlükəsiz; təmin etmək",
+"level": "ngsl"
+},
+{
+"en": "amaze",
+"az": "heyran etmək",
+"level": "ngsl"
+},
+{
+"en": "device",
+"az": "cihaz",
+"level": "ngsl"
+},
+{
+"en": "birth",
+"az": "doğum",
+"level": "ngsl"
+},
+{
+"en": "forest",
+"az": "meşə",
+"level": "ngsl"
+},
+{
+"en": "label",
+"az": "etiket",
+"level": "ngsl"
+},
+{
+"en": "root",
+"az": "kök",
+"level": "ngsl"
+},
+{
+"en": "factory",
+"az": "fabrik",
+"level": "ngsl"
+},
+{
+"en": "expense",
+"az": "xərc",
+"level": "ngsl"
+},
+{
+"en": "channel",
+"az": "kanal",
+"level": "ngsl"
+},
+{
+"en": "investigate",
+"az": "araşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "recommendation",
+"az": "tövsiyə",
+"level": "ngsl"
+},
+{
+"en": "rank",
+"az": "rütbə, sıra",
+"level": "ngsl"
+},
+{
+"en": "typical",
+"az": "tipik",
+"level": "ngsl"
+},
+{
+"en": "west",
+"az": "qərb",
+"level": "ngsl"
+},
+{
+"en": "friendly",
+"az": "mehriban",
+"level": "ngsl"
+},
+{
+"en": "resident",
+"az": "sakin",
+"level": "ngsl"
+},
+{
+"en": "provision",
+"az": "təminat",
+"level": "ngsl"
+},
+{
+"en": "concentrate",
+"az": "diqqəti cəmləmək",
+"level": "ngsl"
+},
+{
+"en": "plenty",
+"az": "bol",
+"level": "ngsl"
+},
+{
+"en": "export",
+"az": "ixrac",
+"level": "ngsl"
+},
+{
+"en": "entirely",
+"az": "tamamilə",
+"level": "ngsl"
+},
+{
+"en": "strongly",
+"az": "güclü şəkildə",
+"level": "ngsl"
+},
+{
+"en": "bridge",
+"az": "körpü",
+"level": "ngsl"
+},
+{
+"en": "consist",
+"az": "ibarət olmaq",
+"level": "ngsl"
+},
+{
+"en": "graduate",
+"az": "məzun; bitirmək",
+"level": "ngsl"
+},
+{
+"en": "brand",
+"az": "brend",
+"level": "ngsl"
+},
+{
+"en": "moral",
+"az": "əxlaqi",
+"level": "ngsl"
+},
+{
+"en": "insist",
+"az": "israr etmək",
+"level": "ngsl"
+},
+{
+"en": "combination",
+"az": "birləşmə",
+"level": "ngsl"
+},
+{
+"en": "abuse",
+"az": "sui-istifadə; zorakılıq",
+"level": "ngsl"
+},
+{
+"en": "ice",
+"az": "buz",
+"level": "ngsl"
+},
+{
+"en": "principal",
+"az": "əsas; direktor",
+"level": "ngsl"
+},
+{
+"en": "master",
+"az": "usta",
+"level": "ngsl"
+},
+{
+"en": "definitely",
+"az": "mütləq, şübhəsiz",
+"level": "ngsl"
+},
+{
+"en": "session",
+"az": "sessiya, iclas",
+"level": "ngsl"
+},
+{
+"en": "grade",
+"az": "qiymət; sinif",
+"level": "ngsl"
+},
+{
+"en": "nevertheless",
+"az": "buna baxmayaraq",
+"level": "ngsl"
+},
+{
+"en": "predict",
+"az": "proqnozlaşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "previously",
+"az": "əvvəllər",
+"level": "ngsl"
+},
+{
+"en": "protection",
+"az": "qoruma",
+"level": "ngsl"
+},
+{
+"en": "largely",
+"az": "əsasən",
+"level": "ngsl"
+},
+{
+"en": "wed",
+"az": "evlənmək",
+"level": "ngsl"
+},
+{
+"en": "rent",
+"az": "kirayə",
+"level": "ngsl"
+},
+{
+"en": "shot",
+"az": "atəş; kadr",
+"level": "ngsl"
+},
+{
+"en": "appearance",
+"az": "görünüş",
+"level": "ngsl"
+},
+{
+"en": "reasonable",
+"az": "ağlabatan",
+"level": "ngsl"
+},
+{
+"en": "guarantee",
+"az": "zəmanət",
+"level": "ngsl"
+},
+{
+"en": "till",
+"az": "-a qədər",
+"level": "ngsl"
+},
+{
+"en": "theme",
+"az": "mövzu",
+"level": "ngsl"
+},
+{
+"en": "judgment",
+"az": "mühakimə, qərar",
+"level": "ngsl"
+},
+{
+"en": "odd",
+"az": "qəribə; tək (ədəd)",
+"level": "ngsl"
+},
+{
+"en": "approve",
+"az": "təsdiq etmək",
+"level": "ngsl"
+},
+{
+"en": "loan",
+"az": "borc, kredit",
+"level": "ngsl"
+},
+{
+"en": "definition",
+"az": "tərif",
+"level": "ngsl"
+},
+{
+"en": "elect",
+"az": "seçmək",
+"level": "ngsl"
+},
+{
+"en": "atmosphere",
+"az": "atmosfer",
+"level": "ngsl"
+},
+{
+"en": "farmer",
+"az": "fermer",
+"level": "ngsl"
+},
+{
+"en": "comparison",
+"az": "müqayisə",
+"level": "ngsl"
+},
+{
+"en": "characteristic",
+"az": "xüsusiyyət",
+"level": "ngsl"
+},
+{
+"en": "license",
+"az": "lisenziya, vəsiqə",
+"level": "ngsl"
+},
+{
+"en": "rely",
+"az": "etibar etmək",
+"level": "ngsl"
+},
+{
+"en": "narrow",
+"az": "dar",
+"level": "ngsl"
+},
+{
+"en": "succeed",
+"az": "uğur qazanmaq",
+"level": "ngsl"
+},
+{
+"en": "identity",
+"az": "kimlik",
+"level": "ngsl"
+},
+{
+"en": "desk",
+"az": "yazı masası",
+"level": "ngsl"
+},
+{
+"en": "permit",
+"az": "icazə vermək",
+"level": "ngsl"
+},
+{
+"en": "seriously",
+"az": "ciddi şəkildə",
+"level": "ngsl"
+},
+{
+"en": "wild",
+"az": "vəhşi",
+"level": "ngsl"
+},
+{
+"en": "empty",
+"az": "boş",
+"level": "ngsl"
+},
+{
+"en": "commission",
+"az": "komissiya",
+"level": "ngsl"
+},
+{
+"en": "unique",
+"az": "unikal",
+"level": "ngsl"
+},
+{
+"en": "association",
+"az": "birlik, assosiasiya",
+"level": "ngsl"
+},
+{
+"en": "instrument",
+"az": "alət",
+"level": "ngsl"
+},
+{
+"en": "investor",
+"az": "investor",
+"level": "ngsl"
+},
+{
+"en": "practical",
+"az": "praktik",
+"level": "ngsl"
+},
+{
+"en": "tea",
+"az": "çay",
+"level": "ngsl"
+},
+{
+"en": "lovely",
+"az": "gözəl, sevimli",
+"level": "ngsl"
+},
+{
+"en": "soft",
+"az": "yumşaq",
+"level": "ngsl"
+},
+{
+"en": "row",
+"az": "sıra",
+"level": "ngsl"
+},
+{
+"en": "youth",
+"az": "gənclik",
+"level": "ngsl"
+},
+{
+"en": "lock",
+"az": "kilid; kilidləmək",
+"level": "ngsl"
+},
+{
+"en": "fuel",
+"az": "yanacaq",
+"level": "ngsl"
+},
+{
+"en": "expectation",
+"az": "gözlənti",
+"level": "ngsl"
+},
+{
+"en": "employment",
+"az": "məşğulluq",
+"level": "ngsl"
+},
+{
+"en": "celebrate",
+"az": "qeyd etmək (bayram)",
+"level": "ngsl"
+},
+{
+"en": "sexual",
+"az": "cinsi",
+"level": "ngsl"
+},
+{
+"en": "shoulder",
+"az": "çiyin",
+"level": "ngsl"
+},
+{
+"en": "breath",
+"az": "nəfəs",
+"level": "ngsl"
+},
+{
+"en": "increasingly",
+"az": "getdikcə",
+"level": "ngsl"
+},
+{
+"en": "import",
+"az": "idxal",
+"level": "ngsl"
+},
+{
+"en": "bottle",
+"az": "şüşə, butulka",
+"level": "ngsl"
+},
+{
+"en": "ourselves",
+"az": "özümüz",
+"level": "ngsl"
+},
+{
+"en": "sheet",
+"az": "vərəq; çarşab",
+"level": "ngsl"
+},
+{
+"en": "engine",
+"az": "mühərrik",
+"level": "ngsl"
+},
+{
+"en": "cast",
+"az": "atmaq; aktyor heyəti",
+"level": "ngsl"
+},
+{
+"en": "notion",
+"az": "anlayış",
+"level": "ngsl"
+},
+{
+"en": "conservative",
+"az": "mühafizəkar",
+"level": "ngsl"
+},
+{
+"en": "journey",
+"az": "səyahət",
+"level": "ngsl"
+},
+{
+"en": "opposition",
+"az": "müxalifət",
+"level": "ngsl"
+},
+{
+"en": "relief",
+"az": "rahatlama",
+"level": "ngsl"
+},
+{
+"en": "debt",
+"az": "borc",
+"level": "ngsl"
+},
+{
+"en": "honor",
+"az": "şərəf",
+"level": "ngsl"
+},
+{
+"en": "outcome",
+"az": "nəticə",
+"level": "ngsl"
+},
+{
+"en": "blame",
+"az": "günahlandırmaq",
+"level": "ngsl"
+},
+{
+"en": "explanation",
+"az": "izahat",
+"level": "ngsl"
+},
+{
+"en": "arise",
+"az": "yaranmaq",
+"level": "ngsl"
+},
+{
+"en": "musical",
+"az": "musiqili",
+"level": "ngsl"
+},
+{
+"en": "recover",
+"az": "sağalmaq; bərpa etmək",
+"level": "ngsl"
+},
+{
+"en": "dad",
+"az": "ata, baba",
+"level": "ngsl"
+},
+{
+"en": "stretch",
+"az": "uzatmaq, dartmaq",
+"level": "ngsl"
+},
+{
+"en": "declare",
+"az": "bəyan etmək",
+"level": "ngsl"
+},
+{
+"en": "retire",
+"az": "təqaüdə çıxmaq",
+"level": "ngsl"
+},
+{
+"en": "tiny",
+"az": "balaca",
+"level": "ngsl"
+},
+{
+"en": "careful",
+"az": "diqqətli",
+"level": "ngsl"
+},
+{
+"en": "suitable",
+"az": "uyğun",
+"level": "ngsl"
+},
+{
+"en": "native",
+"az": "yerli; ana (dil)",
+"level": "ngsl"
+},
+{
+"en": "fruit",
+"az": "meyvə",
+"level": "ngsl"
+},
+{
+"en": "analyze",
+"az": "təhlil etmək",
+"level": "ngsl"
+},
+{
+"en": "witness",
+"az": "şahid",
+"level": "ngsl"
+},
+{
+"en": "mail",
+"az": "poçt",
+"level": "ngsl"
+},
+{
+"en": "terrible",
+"az": "dəhşətli",
+"level": "ngsl"
+},
+{
+"en": "researcher",
+"az": "tədqiqatçı",
+"level": "ngsl"
+},
+{
+"en": "ordinary",
+"az": "adi",
+"level": "ngsl"
+},
+{
+"en": "selection",
+"az": "seçim",
+"level": "ngsl"
+},
+{
+"en": "anywhere",
+"az": "hər yerdə, heç yerdə",
+"level": "ngsl"
+},
+{
+"en": "mental",
+"az": "zehni, psixi",
+"level": "ngsl"
+},
+{
+"en": "participant",
+"az": "iştirakçı",
+"level": "ngsl"
+},
+{
+"en": "vision",
+"az": "görmə; vizyon",
+"level": "ngsl"
+},
+{
+"en": "personality",
+"az": "şəxsiyyət",
+"level": "ngsl"
+},
+{
+"en": "specifically",
+"az": "xüsusilə",
+"level": "ngsl"
+},
+{
+"en": "fat",
+"az": "yağ; kök",
+"level": "ngsl"
+},
+{
+"en": "entry",
+"az": "giriş",
+"level": "ngsl"
+},
+{
+"en": "fellow",
+"az": "yoldaş, həmkar",
+"level": "ngsl"
+},
+{
+"en": "chemical",
+"az": "kimyəvi",
+"level": "ngsl"
+},
+{
+"en": "capture",
+"az": "ələ keçirmək",
+"level": "ngsl"
+},
+{
+"en": "tip",
+"az": "ucu; məsləhət; bəxşiş",
+"level": "ngsl"
+},
+{
+"en": "discount",
+"az": "endirim",
+"level": "ngsl"
+},
+{
+"en": "peak",
+"az": "zirvə",
+"level": "ngsl"
+},
+{
+"en": "chairman",
+"az": "sədr",
+"level": "ngsl"
+},
+{
+"en": "proportion",
+"az": "nisbət",
+"level": "ngsl"
+},
+{
+"en": "ear",
+"az": "qulaq",
+"level": "ngsl"
+},
+{
+"en": "disappear",
+"az": "yox olmaq",
+"level": "ngsl"
+},
+{
+"en": "shout",
+"az": "qışqırmaq",
+"level": "ngsl"
+},
+{
+"en": "yard",
+"az": "həyət",
+"level": "ngsl"
+},
+{
+"en": "constant",
+"az": "daimi",
+"level": "ngsl"
+},
+{
+"en": "significantly",
+"az": "xeyli",
+"level": "ngsl"
+},
+{
+"en": "hill",
+"az": "təpə",
+"level": "ngsl"
+},
+{
+"en": "considerable",
+"az": "xeyli",
+"level": "ngsl"
+},
+{
+"en": "instruction",
+"az": "təlimat",
+"level": "ngsl"
+},
+{
+"en": "intelligence",
+"az": "zəka; kəşfiyyat",
+"level": "ngsl"
+},
+{
+"en": "ideal",
+"az": "ideal",
+"level": "ngsl"
+},
+{
+"en": "folk",
+"az": "xalq",
+"level": "ngsl"
+},
+{
+"en": "surely",
+"az": "şübhəsiz",
+"level": "ngsl"
+},
+{
+"en": "guard",
+"az": "mühafizəçi",
+"level": "ngsl"
+},
+{
+"en": "cat",
+"az": "pişik",
+"level": "ngsl"
+},
+{
+"en": "somewhat",
+"az": "bir qədər",
+"level": "ngsl"
+},
+{
+"en": "kiss",
+"az": "öpmək",
+"level": "ngsl"
+},
+{
+"en": "presentation",
+"az": "təqdimat",
+"level": "ngsl"
+},
+{
+"en": "joint",
+"az": "birgə; oynaq",
+"level": "ngsl"
+},
+{
+"en": "compete",
+"az": "yarışmaq",
+"level": "ngsl"
+},
+{
+"en": "poll",
+"az": "sorğu",
+"level": "ngsl"
+},
+{
+"en": "weak",
+"az": "zəif",
+"level": "ngsl"
+},
+{
+"en": "faith",
+"az": "iman, inam",
+"level": "ngsl"
+},
+{
+"en": "reduction",
+"az": "azalma",
+"level": "ngsl"
+},
+{
+"en": "reserve",
+"az": "ehtiyat; rezerv etmək",
+"level": "ngsl"
+},
+{
+"en": "complaint",
+"az": "şikayət",
+"level": "ngsl"
+},
+{
+"en": "bore",
+"az": "darıxdırmaq",
+"level": "ngsl"
+},
+{
+"en": "mission",
+"az": "missiya",
+"level": "ngsl"
+},
+{
+"en": "somehow",
+"az": "birtəhər",
+"level": "ngsl"
+},
+{
+"en": "tone",
+"az": "ton",
+"level": "ngsl"
+},
+{
+"en": "neighborhood",
+"az": "məhəllə",
+"level": "ngsl"
+},
+{
+"en": "passenger",
+"az": "sərnişin",
+"level": "ngsl"
+},
+{
+"en": "justice",
+"az": "ədalət",
+"level": "ngsl"
+},
+{
+"en": "phase",
+"az": "mərhələ",
+"level": "ngsl"
+},
+{
+"en": "thin",
+"az": "nazik, arıq",
+"level": "ngsl"
+},
+{
+"en": "rush",
+"az": "tələsmək",
+"level": "ngsl"
+},
+{
+"en": "formal",
+"az": "rəsmi",
+"level": "ngsl"
+},
+{
+"en": "religion",
+"az": "din",
+"level": "ngsl"
+},
+{
+"en": "employer",
+"az": "işəgötürən",
+"level": "ngsl"
+},
+{
+"en": "reject",
+"az": "rədd etmək",
+"level": "ngsl"
+},
+{
+"en": "latter",
+"az": "sonuncu (ikisindən)",
+"level": "ngsl"
+},
+{
+"en": "plate",
+"az": "boşqab",
+"level": "ngsl"
+},
+{
+"en": "ban",
+"az": "qadağa",
+"level": "ngsl"
+},
+{
+"en": "steal",
+"az": "oğurlamaq",
+"level": "ngsl"
+},
+{
+"en": "protest",
+"az": "etiraz",
+"level": "ngsl"
+},
+{
+"en": "index",
+"az": "indeks",
+"level": "ngsl"
+},
+{
+"en": "sad",
+"az": "kədərli",
+"level": "ngsl"
+},
+{
+"en": "frequently",
+"az": "tez-tez",
+"level": "ngsl"
+},
+{
+"en": "circle",
+"az": "dairə",
+"level": "ngsl"
+},
+{
+"en": "helpful",
+"az": "faydalı, köməkçi",
+"level": "ngsl"
+},
+{
+"en": "command",
+"az": "əmr",
+"level": "ngsl"
+},
+{
+"en": "attractive",
+"az": "cazibədar",
+"level": "ngsl"
+},
+{
+"en": "sick",
+"az": "xəstə",
+"level": "ngsl"
+},
+{
+"en": "impression",
+"az": "təəssürat",
+"level": "ngsl"
+},
+{
+"en": "unable",
+"az": "bacarmayan",
+"level": "ngsl"
+},
+{
+"en": "joke",
+"az": "zarafat",
+"level": "ngsl"
+},
+{
+"en": "sky",
+"az": "göy",
+"level": "ngsl"
+},
+{
+"en": "column",
+"az": "sütun",
+"level": "ngsl"
+},
+{
+"en": "electronic",
+"az": "elektron",
+"level": "ngsl"
+},
+{
+"en": "impose",
+"az": "tətbiq etmək, məcbur etmək",
+"level": "ngsl"
+},
+{
+"en": "criminal",
+"az": "cinayətkar",
+"level": "ngsl"
+},
+{
+"en": "besides",
+"az": "bundan başqa",
+"level": "ngsl"
+},
+{
+"en": "properly",
+"az": "düzgün",
+"level": "ngsl"
+},
+{
+"en": "ancient",
+"az": "qədim",
+"level": "ngsl"
+},
+{
+"en": "coast",
+"az": "sahil",
+"level": "ngsl"
+},
+{
+"en": "ill",
+"az": "xəstə",
+"level": "ngsl"
+},
+{
+"en": "kick",
+"az": "təpik vurmaq",
+"level": "ngsl"
+},
+{
+"en": "closely",
+"az": "yaxından",
+"level": "ngsl"
+},
+{
+"en": "multiple",
+"az": "çoxsaylı",
+"level": "ngsl"
+},
+{
+"en": "yield",
+"az": "məhsul; güzəştə getmək",
+"level": "ngsl"
+},
+{
+"en": "via",
+"az": "vasitəsilə",
+"level": "ngsl"
+},
+{
+"en": "legislation",
+"az": "qanunvericilik",
+"level": "ngsl"
+},
+{
+"en": "county",
+"az": "qraflıq, rayon",
+"level": "ngsl"
+},
+{
+"en": "unlike",
+"az": "fərqli olaraq",
+"level": "ngsl"
+},
+{
+"en": "mobile",
+"az": "mobil",
+"level": "ngsl"
+},
+{
+"en": "assistant",
+"az": "köməkçi",
+"level": "ngsl"
+},
+{
+"en": "implement",
+"az": "həyata keçirmək",
+"level": "ngsl"
+},
+{
+"en": "chart",
+"az": "qrafik, cədvəl",
+"level": "ngsl"
+},
+{
+"en": "attach",
+"az": "əlavə etmək, bərkitmək",
+"level": "ngsl"
+},
+{
+"en": "hell",
+"az": "cəhənnəm",
+"level": "ngsl"
+},
+{
+"en": "everywhere",
+"az": "hər yerdə",
+"level": "ngsl"
+},
+{
+"en": "advise",
+"az": "məsləhət vermək",
+"level": "ngsl"
+},
+{
+"en": "household",
+"az": "ev təsərrüfatı",
+"level": "ngsl"
+},
+{
+"en": "acknowledge",
+"az": "etiraf etmək",
+"level": "ngsl"
+},
+{
+"en": "reward",
+"az": "mükafat",
+"level": "ngsl"
+},
+{
+"en": "east",
+"az": "şərq",
+"level": "ngsl"
+},
+{
+"en": "hat",
+"az": "papaq, şlyapa",
+"level": "ngsl"
+},
+{
+"en": "academic",
+"az": "akademik",
+"level": "ngsl"
+},
+{
+"en": "voter",
+"az": "seçici",
+"level": "ngsl"
+},
+{
+"en": "meanwhile",
+"az": "bu arada",
+"level": "ngsl"
+},
+{
+"en": "furthermore",
+"az": "bundan əlavə",
+"level": "ngsl"
+},
+{
+"en": "accuse",
+"az": "ittiham etmək",
+"level": "ngsl"
+},
+{
+"en": "scientific",
+"az": "elmi",
+"level": "ngsl"
+},
+{
+"en": "wage",
+"az": "maaş, əmək haqqı",
+"level": "ngsl"
+},
+{
+"en": "absence",
+"az": "yoxluq; iştirak etməmə",
+"level": "ngsl"
+},
+{
+"en": "construct",
+"az": "tikmək, qurmaq",
+"level": "ngsl"
+},
+{
+"en": "remark",
+"az": "qeyd, irad",
+"level": "ngsl"
+},
+{
+"en": "medicine",
+"az": "dərman; tibb",
+"level": "ngsl"
+},
+{
+"en": "professor",
+"az": "professor",
+"level": "ngsl"
+},
+{
+"en": "rare",
+"az": "nadir",
+"level": "ngsl"
+},
+{
+"en": "intention",
+"az": "niyyət",
+"level": "ngsl"
+},
+{
+"en": "dozen",
+"az": "düjün (12)",
+"level": "ngsl"
+},
+{
+"en": "settlement",
+"az": "qəsəbə; razılaşma",
+"level": "ngsl"
+},
+{
+"en": "gap",
+"az": "boşluq, fərq",
+"level": "ngsl"
+},
+{
+"en": "widely",
+"az": "geniş şəkildə",
+"level": "ngsl"
+},
+{
+"en": "minimum",
+"az": "minimum",
+"level": "ngsl"
+},
+{
+"en": "northern",
+"az": "şimal",
+"level": "ngsl"
+},
+{
+"en": "estate",
+"az": "mülk",
+"level": "ngsl"
+},
+{
+"en": "equally",
+"az": "bərabər şəkildə",
+"level": "ngsl"
+},
+{
+"en": "expose",
+"az": "ifşa etmək",
+"level": "ngsl"
+},
+{
+"en": "alive",
+"az": "diri, sağ",
+"level": "ngsl"
+},
+{
+"en": "shut",
+"az": "bağlamaq",
+"level": "ngsl"
+},
+{
+"en": "victory",
+"az": "qələbə",
+"level": "ngsl"
+},
+{
+"en": "resolve",
+"az": "həll etmək",
+"level": "ngsl"
+},
+{
+"en": "critic",
+"az": "tənqidçi",
+"level": "ngsl"
+},
+{
+"en": "variable",
+"az": "dəyişən",
+"level": "ngsl"
+},
+{
+"en": "enormous",
+"az": "nəhəng",
+"level": "ngsl"
+},
+{
+"en": "sweet",
+"az": "şirin",
+"level": "ngsl"
+},
+{
+"en": "permanent",
+"az": "daimi",
+"level": "ngsl"
+},
+{
+"en": "emotion",
+"az": "emosiya, hiss",
+"level": "ngsl"
+},
+{
+"en": "pursue",
+"az": "ardınca getmək",
+"level": "ngsl"
+},
+{
+"en": "tall",
+"az": "hündür (boy)",
+"level": "ngsl"
+},
+{
+"en": "urge",
+"az": "təkid etmək; istək",
+"level": "ngsl"
+},
+{
+"en": "enemy",
+"az": "düşmən",
+"level": "ngsl"
+},
+{
+"en": "appoint",
+"az": "təyin etmək",
+"level": "ngsl"
+},
+{
+"en": "milk",
+"az": "süd",
+"level": "ngsl"
+},
+{
+"en": "talent",
+"az": "istedad",
+"level": "ngsl"
+},
+{
+"en": "smell",
+"az": "iy; iyləmək",
+"level": "ngsl"
+},
+{
+"en": "prior",
+"az": "əvvəlki",
+"level": "ngsl"
+},
+{
+"en": "priority",
+"az": "prioritet",
+"level": "ngsl"
+},
+{
+"en": "online",
+"az": "onlayn",
+"level": "ngsl"
+},
+{
+"en": "phrase",
+"az": "ifadə",
+"level": "ngsl"
+},
+{
+"en": "pilot",
+"az": "pilot",
+"level": "ngsl"
+},
+{
+"en": "stable",
+"az": "sabit",
+"level": "ngsl"
+},
+{
+"en": "merely",
+"az": "sadəcə",
+"level": "ngsl"
+},
+{
+"en": "resolution",
+"az": "qərar; həll",
+"level": "ngsl"
+},
+{
+"en": "communicate",
+"az": "ünsiyyət qurmaq",
+"level": "ngsl"
+},
+{
+"en": "injury",
+"az": "zədə",
+"level": "ngsl"
+},
+{
+"en": "vast",
+"az": "geniş, nəhəng",
+"level": "ngsl"
+},
+{
+"en": "exhibition",
+"az": "sərgi",
+"level": "ngsl"
+},
+{
+"en": "producer",
+"az": "istehsalçı; prodüser",
+"level": "ngsl"
+},
+{
+"en": "regional",
+"az": "regional",
+"level": "ngsl"
+},
+{
+"en": "immediate",
+"az": "dərhal, təcili",
+"level": "ngsl"
+},
+{
+"en": "incident",
+"az": "hadisə",
+"level": "ngsl"
+},
+{
+"en": "childhood",
+"az": "uşaqlıq",
+"level": "ngsl"
+},
+{
+"en": "draft",
+"az": "qaralama",
+"level": "ngsl"
+},
+{
+"en": "slip",
+"az": "sürüşmək",
+"level": "ngsl"
+},
+{
+"en": "accompany",
+"az": "müşayiət etmək",
+"level": "ngsl"
+},
+{
+"en": "politician",
+"az": "siyasətçi",
+"level": "ngsl"
+},
+{
+"en": "angry",
+"az": "əsəbi, qəzəbli",
+"level": "ngsl"
+},
+{
+"en": "knock",
+"az": "döymək (qapı)",
+"level": "ngsl"
+},
+{
+"en": "seed",
+"az": "toxum",
+"level": "ngsl"
+},
+{
+"en": "salary",
+"az": "maaş",
+"level": "ngsl"
+},
+{
+"en": "illustrate",
+"az": "təsvir etmək",
+"level": "ngsl"
+},
+{
+"en": "imply",
+"az": "eyham etmək",
+"level": "ngsl"
+},
+{
+"en": "breakfast",
+"az": "səhər yeməyi",
+"level": "ngsl"
+},
+{
+"en": "temporary",
+"az": "müvəqqəti",
+"level": "ngsl"
+},
+{
+"en": "liberal",
+"az": "liberal",
+"level": "ngsl"
+},
+{
+"en": "lake",
+"az": "göl",
+"level": "ngsl"
+},
+{
+"en": "qualify",
+"az": "uyğun gəlmək; ixtisas almaq",
+"level": "ngsl"
+},
+{
+"en": "competitive",
+"az": "rəqabətli",
+"level": "ngsl"
+},
+{
+"en": "truly",
+"az": "həqiqətən",
+"level": "ngsl"
+},
+{
+"en": "hi",
+"az": "salam",
+"level": "ngsl"
+},
+{
+"en": "yellow",
+"az": "sarı",
+"level": "ngsl"
+},
+{
+"en": "habit",
+"az": "vərdiş",
+"level": "ngsl"
+},
+{
+"en": "disk",
+"az": "disk",
+"level": "ngsl"
+},
+{
+"en": "core",
+"az": "nüvə, əsas",
+"level": "ngsl"
+},
+{
+"en": "emotional",
+"az": "emosional",
+"level": "ngsl"
+},
+{
+"en": "aircraft",
+"az": "təyyarə",
+"level": "ngsl"
+},
+{
+"en": "self",
+"az": "özü, şəxsiyyət",
+"level": "ngsl"
+},
+{
+"en": "metal",
+"az": "metal",
+"level": "ngsl"
+},
+{
+"en": "existence",
+"az": "mövcudluq",
+"level": "ngsl"
+},
+{
+"en": "bone",
+"az": "sümük",
+"level": "ngsl"
+},
+{
+"en": "panel",
+"az": "panel",
+"level": "ngsl"
+},
+{
+"en": "prime",
+"az": "əsas, baş",
+"level": "ngsl"
+},
+{
+"en": "appointment",
+"az": "görüş vaxtı; təyinat",
+"level": "ngsl"
+},
+{
+"en": "emphasize",
+"az": "vurğulamaq",
+"level": "ngsl"
+},
+{
+"en": "maximum",
+"az": "maksimum",
+"level": "ngsl"
+},
+{
+"en": "effectively",
+"az": "effektiv şəkildə",
+"level": "ngsl"
+},
+{
+"en": "elsewhere",
+"az": "başqa yerdə",
+"level": "ngsl"
+},
+{
+"en": "bother",
+"az": "narahat etmək",
+"level": "ngsl"
+},
+{
+"en": "initiative",
+"az": "təşəbbüs",
+"level": "ngsl"
+},
+{
+"en": "sharp",
+"az": "iti",
+"level": "ngsl"
+},
+{
+"en": "diet",
+"az": "pəhriz",
+"level": "ngsl"
+},
+{
+"en": "motion",
+"az": "hərəkət",
+"level": "ngsl"
+},
+{
+"en": "gray",
+"az": "boz",
+"level": "ngsl"
+},
+{
+"en": "plastic",
+"az": "plastik",
+"level": "ngsl"
+},
+{
+"en": "complicate",
+"az": "mürəkkəbləşdirmək",
+"level": "ngsl"
+},
+{
+"en": "discipline",
+"az": "intizam",
+"level": "ngsl"
+},
+{
+"en": "disappoint",
+"az": "məyus etmək",
+"level": "ngsl"
+},
+{
+"en": "boss",
+"az": "müdir",
+"level": "ngsl"
+},
+{
+"en": "assumption",
+"az": "fərziyyə",
+"level": "ngsl"
+},
+{
+"en": "freeze",
+"az": "donmaq",
+"level": "ngsl"
+},
+{
+"en": "extreme",
+"az": "həddindən artıq",
+"level": "ngsl"
+},
+{
+"en": "passage",
+"az": "keçid; parça",
+"level": "ngsl"
+},
+{
+"en": "reputation",
+"az": "nüfuz, reputasiya",
+"level": "ngsl"
+},
+{
+"en": "forth",
+"az": "irəli",
+"level": "ngsl"
+},
+{
+"en": "negotiation",
+"az": "danışıqlar",
+"level": "ngsl"
+},
+{
+"en": "mechanism",
+"az": "mexanizm",
+"level": "ngsl"
+},
+{
+"en": "coat",
+"az": "palto",
+"level": "ngsl"
+},
+{
+"en": "democracy",
+"az": "demokratiya",
+"level": "ngsl"
+},
+{
+"en": "pocket",
+"az": "cib",
+"level": "ngsl"
+},
+{
+"en": "lucky",
+"az": "şanslı",
+"level": "ngsl"
+},
+{
+"en": "crash",
+"az": "qəza; çökmək",
+"level": "ngsl"
+},
+{
+"en": "observation",
+"az": "müşahidə",
+"level": "ngsl"
+},
+{
+"en": "meat",
+"az": "ət",
+"level": "ngsl"
+},
+{
+"en": "concentration",
+"az": "diqqət; konsentrasiya",
+"level": "ngsl"
+},
+{
+"en": "implication",
+"az": "nəticə, təsir",
+"level": "ngsl"
+},
+{
+"en": "deserve",
+"az": "layiq olmaq",
+"level": "ngsl"
+},
+{
+"en": "unusual",
+"az": "qeyri-adi",
+"level": "ngsl"
+},
+{
+"en": "defend",
+"az": "müdafiə etmək",
+"level": "ngsl"
+},
+{
+"en": "classic",
+"az": "klassik",
+"level": "ngsl"
+},
+{
+"en": "king",
+"az": "kral",
+"level": "ngsl"
+},
+{
+"en": "interaction",
+"az": "qarşılıqlı əlaqə",
+"level": "ngsl"
+},
+{
+"en": "repair",
+"az": "təmir etmək",
+"level": "ngsl"
+},
+{
+"en": "collapse",
+"az": "çökmək",
+"level": "ngsl"
+},
+{
+"en": "borrow",
+"az": "borc almaq",
+"level": "ngsl"
+},
+{
+"en": "fundamental",
+"az": "əsaslı, fundamental",
+"level": "ngsl"
+},
+{
+"en": "dish",
+"az": "yemək; qab",
+"level": "ngsl"
+},
+{
+"en": "abroad",
+"az": "xaricdə",
+"level": "ngsl"
+},
+{
+"en": "soul",
+"az": "ruh",
+"level": "ngsl"
+},
+{
+"en": "capable",
+"az": "bacarıqlı",
+"level": "ngsl"
+},
+{
+"en": "defeat",
+"az": "məğlub etmək",
+"level": "ngsl"
+},
+{
+"en": "presidential",
+"az": "prezident (sifət)",
+"level": "ngsl"
+},
+{
+"en": "perfectly",
+"az": "mükəmməl şəkildə",
+"level": "ngsl"
+},
+{
+"en": "enhance",
+"az": "artırmaq, gücləndirmək",
+"level": "ngsl"
+},
+{
+"en": "proud",
+"az": "qürurlu",
+"level": "ngsl"
+},
+{
+"en": "emergency",
+"az": "təcili hal",
+"level": "ngsl"
+},
+{
+"en": "educational",
+"az": "təhsil (sifət)",
+"level": "ngsl"
+},
+{
+"en": "distinguish",
+"az": "fərqləndirmək",
+"level": "ngsl"
+},
+{
+"en": "substantial",
+"az": "əhəmiyyətli",
+"level": "ngsl"
+},
+{
+"en": "nearby",
+"az": "yaxınlıqda",
+"level": "ngsl"
+},
+{
+"en": "manufacturer",
+"az": "istehsalçı",
+"level": "ngsl"
+},
+{
+"en": "slide",
+"az": "sürüşmək; slayd",
+"level": "ngsl"
+},
+{
+"en": "valuable",
+"az": "dəyərli",
+"level": "ngsl"
+},
+{
+"en": "personally",
+"az": "şəxsən",
+"level": "ngsl"
+},
+{
+"en": "breast",
+"az": "sinə",
+"level": "ngsl"
+},
+{
+"en": "cope",
+"az": "öhdəsindən gəlmək",
+"level": "ngsl"
+},
+{
+"en": "approximately",
+"az": "təxminən",
+"level": "ngsl"
+},
+{
+"en": "accommodation",
+"az": "yaşayış yeri",
+"level": "ngsl"
+},
+{
+"en": "highlight",
+"az": "vurğulamaq",
+"level": "ngsl"
+},
+{
+"en": "reporter",
+"az": "müxbir",
+"level": "ngsl"
+},
+{
+"en": "climate",
+"az": "iqlim",
+"level": "ngsl"
+},
+{
+"en": "shirt",
+"az": "köynək",
+"level": "ngsl"
+},
+{
+"en": "exception",
+"az": "istisna",
+"level": "ngsl"
+},
+{
+"en": "corporation",
+"az": "korporasiya",
+"level": "ngsl"
+},
+{
+"en": "chip",
+"az": "çip; çips",
+"level": "ngsl"
+},
+{
+"en": "winner",
+"az": "qalib",
+"level": "ngsl"
+},
+{
+"en": "encounter",
+"az": "rastlaşmaq",
+"level": "ngsl"
+},
+{
+"en": "brown",
+"az": "qəhvəyi",
+"level": "ngsl"
+},
+{
+"en": "breathe",
+"az": "nəfəs almaq",
+"level": "ngsl"
+},
+{
+"en": "excuse",
+"az": "bəhanə; bağışlamaq",
+"level": "ngsl"
+},
+{
+"en": "partly",
+"az": "qismən",
+"level": "ngsl"
+},
+{
+"en": "tennis",
+"az": "tennis",
+"level": "ngsl"
+},
+{
+"en": "urban",
+"az": "şəhər (sifət)",
+"level": "ngsl"
+},
+{
+"en": "confuse",
+"az": "çaşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "southern",
+"az": "cənub",
+"level": "ngsl"
+},
+{
+"en": "output",
+"az": "məhsul, nəticə",
+"level": "ngsl"
+},
+{
+"en": "beauty",
+"az": "gözəllik",
+"level": "ngsl"
+},
+{
+"en": "massive",
+"az": "nəhəng",
+"level": "ngsl"
+},
+{
+"en": "install",
+"az": "quraşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "calculate",
+"az": "hesablamaq",
+"level": "ngsl"
+},
+{
+"en": "mouse",
+"az": "siçan",
+"level": "ngsl"
+},
+{
+"en": "mathematics",
+"az": "riyaziyyat",
+"level": "ngsl"
+},
+{
+"en": "upper",
+"az": "yuxarı",
+"level": "ngsl"
+},
+{
+"en": "creation",
+"az": "yaradılış",
+"level": "ngsl"
+},
+{
+"en": "occupy",
+"az": "tutmaq, işğal etmək",
+"level": "ngsl"
+},
+{
+"en": "outline",
+"az": "xülasə; kontur",
+"level": "ngsl"
+},
+{
+"en": "sufficient",
+"az": "kifayət qədər",
+"level": "ngsl"
+},
+{
+"en": "update",
+"az": "yeniləmək",
+"level": "ngsl"
+},
+{
+"en": "luck",
+"az": "şans",
+"level": "ngsl"
+},
+{
+"en": "preserve",
+"az": "qorumaq",
+"level": "ngsl"
+},
+{
+"en": "split",
+"az": "bölmək",
+"level": "ngsl"
+},
+{
+"en": "swing",
+"az": "yellənmək",
+"level": "ngsl"
+},
+{
+"en": "illness",
+"az": "xəstəlik",
+"level": "ngsl"
+},
+{
+"en": "journalist",
+"az": "jurnalist",
+"level": "ngsl"
+},
+{
+"en": "sudden",
+"az": "qəfil",
+"level": "ngsl"
+},
+{
+"en": "advertisement",
+"az": "reklam",
+"level": "ngsl"
+},
+{
+"en": "consistent",
+"az": "ardıcıl",
+"level": "ngsl"
+},
+{
+"en": "originally",
+"az": "əvvəlcə, əslində",
+"level": "ngsl"
+},
+{
+"en": "aside",
+"az": "kənara",
+"level": "ngsl"
+},
+{
+"en": "comfort",
+"az": "rahatlıq",
+"level": "ngsl"
+},
+{
+"en": "secondly",
+"az": "ikincisi",
+"level": "ngsl"
+},
+{
+"en": "severe",
+"az": "ağır, sərt",
+"level": "ngsl"
+},
+{
+"en": "gene",
+"az": "gen",
+"level": "ngsl"
+},
+{
+"en": "prospect",
+"az": "perspektiv",
+"level": "ngsl"
+},
+{
+"en": "snow",
+"az": "qar",
+"level": "ngsl"
+},
+{
+"en": "plot",
+"az": "süjet; sahə",
+"level": "ngsl"
+},
+{
+"en": "neck",
+"az": "boyun",
+"level": "ngsl"
+},
+{
+"en": "criteria",
+"az": "meyarlar",
+"level": "ngsl"
+},
+{
+"en": "primarily",
+"az": "ilk növbədə",
+"level": "ngsl"
+},
+{
+"en": "integrate",
+"az": "inteqrasiya etmək",
+"level": "ngsl"
+},
+{
+"en": "criticism",
+"az": "tənqid",
+"level": "ngsl"
+},
+{
+"en": "convention",
+"az": "konvensiya; adət",
+"level": "ngsl"
+},
+{
+"en": "bet",
+"az": "mərc gəlmək",
+"level": "ngsl"
+},
+{
+"en": "retain",
+"az": "saxlamaq",
+"level": "ngsl"
+},
+{
+"en": "sequence",
+"az": "ardıcıllıq",
+"level": "ngsl"
+},
+{
+"en": "plain",
+"az": "sadə; düzənlik",
+"level": "ngsl"
+},
+{
+"en": "volunteer",
+"az": "könüllü",
+"level": "ngsl"
+},
+{
+"en": "rural",
+"az": "kənd (sifət)",
+"level": "ngsl"
+},
+{
+"en": "calm",
+"az": "sakit",
+"level": "ngsl"
+},
+{
+"en": "abandon",
+"az": "tərk etmək",
+"level": "ngsl"
+},
+{
+"en": "examination",
+"az": "müayinə; imtahan",
+"level": "ngsl"
+},
+{
+"en": "silence",
+"az": "sükut",
+"level": "ngsl"
+},
+{
+"en": "rapidly",
+"az": "sürətlə",
+"level": "ngsl"
+},
+{
+"en": "efficient",
+"az": "səmərəli",
+"level": "ngsl"
+},
+{
+"en": "revolution",
+"az": "inqilab",
+"level": "ngsl"
+},
+{
+"en": "delight",
+"az": "sevinc",
+"level": "ngsl"
+},
+{
+"en": "spell",
+"az": "hərfləmək; sehr",
+"level": "ngsl"
+},
+{
+"en": "premise",
+"az": "müddəa; bina",
+"level": "ngsl"
+},
+{
+"en": "lean",
+"az": "söykənmək; arıq",
+"level": "ngsl"
+},
+{
+"en": "dramatic",
+"az": "dramatik",
+"level": "ngsl"
+},
+{
+"en": "differ",
+"az": "fərqlənmək",
+"level": "ngsl"
+},
+{
+"en": "grateful",
+"az": "minnətdar",
+"level": "ngsl"
+},
+{
+"en": "protein",
+"az": "protein, zülal",
+"level": "ngsl"
+},
+{
+"en": "bike",
+"az": "velosiped",
+"level": "ngsl"
+},
+{
+"en": "distribute",
+"az": "paylamaq",
+"level": "ngsl"
+},
+{
+"en": "intellectual",
+"az": "intellektual",
+"level": "ngsl"
+},
+{
+"en": "derive",
+"az": "əldə etmək, törəmək",
+"level": "ngsl"
+},
+{
+"en": "crucial",
+"az": "həlledici",
+"level": "ngsl"
+},
+{
+"en": "unemployment",
+"az": "işsizlik",
+"level": "ngsl"
+},
+{
+"en": "wheel",
+"az": "təkər",
+"level": "ngsl"
+},
+{
+"en": "crop",
+"az": "məhsul (əkin)",
+"level": "ngsl"
+},
+{
+"en": "minority",
+"az": "azlıq",
+"level": "ngsl"
+},
+{
+"en": "origin",
+"az": "mənşə",
+"level": "ngsl"
+},
+{
+"en": "interpretation",
+"az": "şərh, yozum",
+"level": "ngsl"
+},
+{
+"en": "gentleman",
+"az": "centlmen",
+"level": "ngsl"
+},
+{
+"en": "drama",
+"az": "drama",
+"level": "ngsl"
+},
+{
+"en": "landscape",
+"az": "mənzərə",
+"level": "ngsl"
+},
+{
+"en": "educate",
+"az": "təhsil vermək",
+"level": "ngsl"
+},
+{
+"en": "toy",
+"az": "oyuncaq",
+"level": "ngsl"
+},
+{
+"en": "fault",
+"az": "günah, qüsur",
+"level": "ngsl"
+},
+{
+"en": "exhibit",
+"az": "sərgiləmək",
+"level": "ngsl"
+},
+{
+"en": "minor",
+"az": "kiçik, əhəmiyyətsiz",
+"level": "ngsl"
+},
+{
+"en": "hunt",
+"az": "ov etmək",
+"level": "ngsl"
+},
+{
+"en": "storm",
+"az": "fırtına",
+"level": "ngsl"
+},
+{
+"en": "thick",
+"az": "qalın",
+"level": "ngsl"
+},
+{
+"en": "achievement",
+"az": "nailiyyət",
+"level": "ngsl"
+},
+{
+"en": "negotiate",
+"az": "danışıq aparmaq",
+"level": "ngsl"
+},
+{
+"en": "dominate",
+"az": "üstünlük etmək",
+"level": "ngsl"
+},
+{
+"en": "supplier",
+"az": "təchizatçı",
+"level": "ngsl"
+},
+{
+"en": "prize",
+"az": "mükafat",
+"level": "ngsl"
+},
+{
+"en": "typically",
+"az": "adətən",
+"level": "ngsl"
+},
+{
+"en": "peer",
+"az": "həmyaşıd",
+"level": "ngsl"
+},
+{
+"en": "pension",
+"az": "pensiya",
+"level": "ngsl"
+},
+{
+"en": "wing",
+"az": "qanad",
+"level": "ngsl"
+},
+{
+"en": "acquisition",
+"az": "əldə etmə",
+"level": "ngsl"
+},
+{
+"en": "laughter",
+"az": "gülüş",
+"level": "ngsl"
+},
+{
+"en": "deeply",
+"az": "dərindən",
+"level": "ngsl"
+},
+{
+"en": "recognition",
+"az": "tanınma",
+"level": "ngsl"
+},
+{
+"en": "electricity",
+"az": "elektrik",
+"level": "ngsl"
+},
+{
+"en": "assistance",
+"az": "yardım",
+"level": "ngsl"
+},
+{
+"en": "roof",
+"az": "dam",
+"level": "ngsl"
+},
+{
+"en": "retirement",
+"az": "təqaüd",
+"level": "ngsl"
+},
+{
+"en": "respectively",
+"az": "müvafiq olaraq",
+"level": "ngsl"
+},
+{
+"en": "variation",
+"az": "variasiya, dəyişiklik",
+"level": "ngsl"
+},
+{
+"en": "ultimately",
+"az": "sonda",
+"level": "ngsl"
+},
+{
+"en": "proof",
+"az": "sübut",
+"level": "ngsl"
+},
+{
+"en": "soil",
+"az": "torpaq",
+"level": "ngsl"
+},
+{
+"en": "smart",
+"az": "ağıllı",
+"level": "ngsl"
+},
+{
+"en": "layer",
+"az": "təbəqə",
+"level": "ngsl"
+},
+{
+"en": "upset",
+"az": "pərişan; narahat etmək",
+"level": "ngsl"
+},
+{
+"en": "tooth",
+"az": "diş",
+"level": "ngsl"
+},
+{
+"en": "representation",
+"az": "təmsil",
+"level": "ngsl"
+},
+{
+"en": "preparation",
+"az": "hazırlıq",
+"level": "ngsl"
+},
+{
+"en": "dispute",
+"az": "mübahisə",
+"level": "ngsl"
+},
+{
+"en": "agenda",
+"az": "gündəlik (iclas)",
+"level": "ngsl"
+},
+{
+"en": "emphasis",
+"az": "vurğu",
+"level": "ngsl"
+},
+{
+"en": "edition",
+"az": "nəşr",
+"level": "ngsl"
+},
+{
+"en": "silver",
+"az": "gümüş",
+"level": "ngsl"
+},
+{
+"en": "entertainment",
+"az": "əyləncə",
+"level": "ngsl"
+},
+{
+"en": "honest",
+"az": "dürüst",
+"level": "ngsl"
+},
+{
+"en": "undertake",
+"az": "öhdəsinə götürmək",
+"level": "ngsl"
+},
+{
+"en": "retail",
+"az": "pərakəndə",
+"level": "ngsl"
+},
+{
+"en": "wire",
+"az": "məftil",
+"level": "ngsl"
+},
+{
+"en": "unlikely",
+"az": "çətin ki, ehtimalı az",
+"level": "ngsl"
+},
+{
+"en": "gay",
+"az": "gey; şən",
+"level": "ngsl"
+},
+{
+"en": "publication",
+"az": "nəşr",
+"level": "ngsl"
+},
+{
+"en": "slight",
+"az": "cüzi",
+"level": "ngsl"
+},
+{
+"en": "unknown",
+"az": "naməlum",
+"level": "ngsl"
+},
+{
+"en": "framework",
+"az": "çərçivə",
+"level": "ngsl"
+},
+{
+"en": "zone",
+"az": "zona",
+"level": "ngsl"
+},
+{
+"en": "restrict",
+"az": "məhdudlaşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "trace",
+"az": "iz",
+"level": "ngsl"
+},
+{
+"en": "inch",
+"az": "düym",
+"level": "ngsl"
+},
+{
+"en": "equivalent",
+"az": "ekvivalent",
+"level": "ngsl"
+},
+{
+"en": "solid",
+"az": "bərk, möhkəm",
+"level": "ngsl"
+},
+{
+"en": "enterprise",
+"az": "müəssisə",
+"level": "ngsl"
+},
+{
+"en": "elderly",
+"az": "yaşlı",
+"level": "ngsl"
+},
+{
+"en": "owe",
+"az": "borclu olmaq",
+"level": "ngsl"
+},
+{
+"en": "governor",
+"az": "qubernator",
+"level": "ngsl"
+},
+{
+"en": "uniform",
+"az": "forma; eyni",
+"level": "ngsl"
+},
+{
+"en": "port",
+"az": "liman",
+"level": "ngsl"
+},
+{
+"en": "pitch",
+"az": "meydança; ton",
+"level": "ngsl"
+},
+{
+"en": "arrival",
+"az": "gəliş",
+"level": "ngsl"
+},
+{
+"en": "contemporary",
+"az": "müasir",
+"level": "ngsl"
+},
+{
+"en": "gate",
+"az": "darvaza",
+"level": "ngsl"
+},
+{
+"en": "ease",
+"az": "asanlıq",
+"level": "ngsl"
+},
+{
+"en": "beer",
+"az": "pivə",
+"level": "ngsl"
+},
+{
+"en": "specialist",
+"az": "mütəxəssis",
+"level": "ngsl"
+},
+{
+"en": "assure",
+"az": "əmin etmək",
+"level": "ngsl"
+},
+{
+"en": "profile",
+"az": "profil",
+"level": "ngsl"
+},
+{
+"en": "mood",
+"az": "əhval",
+"level": "ngsl"
+},
+{
+"en": "episode",
+"az": "epizod, seriya",
+"level": "ngsl"
+},
+{
+"en": "crack",
+"az": "çat",
+"level": "ngsl"
+},
+{
+"en": "numerous",
+"az": "çoxsaylı",
+"level": "ngsl"
+},
+{
+"en": "submit",
+"az": "təqdim etmək",
+"level": "ngsl"
+},
+{
+"en": "symptom",
+"az": "simptom",
+"level": "ngsl"
+},
+{
+"en": "virtually",
+"az": "demək olar ki",
+"level": "ngsl"
+},
+{
+"en": "era",
+"az": "dövr",
+"level": "ngsl"
+},
+{
+"en": "coverage",
+"az": "əhatə; işıqlandırma",
+"level": "ngsl"
+},
+{
+"en": "tension",
+"az": "gərginlik",
+"level": "ngsl"
+},
+{
+"en": "cable",
+"az": "kabel",
+"level": "ngsl"
+},
+{
+"en": "sensitive",
+"az": "həssas",
+"level": "ngsl"
+},
+{
+"en": "nervous",
+"az": "əsəbi, həyəcanlı",
+"level": "ngsl"
+},
+{
+"en": "input",
+"az": "giriş, töhfə",
+"level": "ngsl"
+},
+{
+"en": "isolate",
+"az": "təcrid etmək",
+"level": "ngsl"
+},
+{
+"en": "prisoner",
+"az": "məhbus",
+"level": "ngsl"
+},
+{
+"en": "eliminate",
+"az": "aradan qaldırmaq",
+"level": "ngsl"
+},
+{
+"en": "tight",
+"az": "sıx, dar",
+"level": "ngsl"
+},
+{
+"en": "wet",
+"az": "yaş, islaq",
+"level": "ngsl"
+},
+{
+"en": "secondary",
+"az": "ikinci dərəcəli; orta (məktəb)",
+"level": "ngsl"
+},
+{
+"en": "welfare",
+"az": "rifah",
+"level": "ngsl"
+},
+{
+"en": "recruit",
+"az": "işə cəlb etmək",
+"level": "ngsl"
+},
+{
+"en": "exclude",
+"az": "istisna etmək",
+"level": "ngsl"
+},
+{
+"en": "string",
+"az": "ip; sətir",
+"level": "ngsl"
+},
+{
+"en": "cloud",
+"az": "bulud",
+"level": "ngsl"
+},
+{
+"en": "persuade",
+"az": "inandırmaq",
+"level": "ngsl"
+},
+{
+"en": "inspire",
+"az": "ilhamlandırmaq",
+"level": "ngsl"
+},
+{
+"en": "grand",
+"az": "böyük, möhtəşəm",
+"level": "ngsl"
+},
+{
+"en": "hence",
+"az": "buna görə",
+"level": "ngsl"
+},
+{
+"en": "crew",
+"az": "heyət",
+"level": "ngsl"
+},
+{
+"en": "phenomenon",
+"az": "hadisə, fenomen",
+"level": "ngsl"
+},
+{
+"en": "pupil",
+"az": "şagird",
+"level": "ngsl"
+},
+{
+"en": "false",
+"az": "yalan, yanlış",
+"level": "ngsl"
+},
+{
+"en": "assist",
+"az": "kömək etmək",
+"level": "ngsl"
+},
+{
+"en": "restore",
+"az": "bərpa etmək",
+"level": "ngsl"
+},
+{
+"en": "formula",
+"az": "düstur",
+"level": "ngsl"
+},
+{
+"en": "alter",
+"az": "dəyişdirmək",
+"level": "ngsl"
+},
+{
+"en": "perceive",
+"az": "qavramaq",
+"level": "ngsl"
+},
+{
+"en": "routine",
+"az": "gündəlik iş, rutin",
+"level": "ngsl"
+},
+{
+"en": "sink",
+"az": "batmaq; lavabo",
+"level": "ngsl"
+},
+{
+"en": "stare",
+"az": "gözünü zilləmək",
+"level": "ngsl"
+},
+{
+"en": "anymore",
+"az": "artıq (inkarda)",
+"level": "ngsl"
+},
+{
+"en": "hero",
+"az": "qəhrəman",
+"level": "ngsl"
+},
+{
+"en": "supporter",
+"az": "tərəfdar",
+"level": "ngsl"
+},
+{
+"en": "convert",
+"az": "çevirmək",
+"level": "ngsl"
+},
+{
+"en": "steady",
+"az": "sabit",
+"level": "ngsl"
+},
+{
+"en": "meter",
+"az": "metr; sayğac",
+"level": "ngsl"
+},
+{
+"en": "truck",
+"az": "yük maşını",
+"level": "ngsl"
+},
+{
+"en": "nose",
+"az": "burun",
+"level": "ngsl"
+},
+{
+"en": "beside",
+"az": "yanında",
+"level": "ngsl"
+},
+{
+"en": "sail",
+"az": "üzmək (gəmi); yelkən",
+"level": "ngsl"
+},
+{
+"en": "disaster",
+"az": "fəlakət",
+"level": "ngsl"
+},
+{
+"en": "pace",
+"az": "temp",
+"level": "ngsl"
+},
+{
+"en": "heavily",
+"az": "ağır şəkildə, çox",
+"level": "ngsl"
+},
+{
+"en": "devote",
+"az": "həsr etmək",
+"level": "ngsl"
+},
+{
+"en": "terrorist",
+"az": "terrorçu",
+"level": "ngsl"
+},
+{
+"en": "justify",
+"az": "haqq qazandırmaq",
+"level": "ngsl"
+},
+{
+"en": "vital",
+"az": "həyati",
+"level": "ngsl"
+},
+{
+"en": "fascinate",
+"az": "valeh etmək",
+"level": "ngsl"
+},
+{
+"en": "external",
+"az": "xarici",
+"level": "ngsl"
+},
+{
+"en": "spare",
+"az": "ehtiyat; ayırmaq (vaxt)",
+"level": "ngsl"
+},
+{
+"en": "whenever",
+"az": "nə vaxt ki",
+"level": "ngsl"
+},
+{
+"en": "depression",
+"az": "depressiya",
+"level": "ngsl"
+},
+{
+"en": "guilty",
+"az": "günahkar",
+"level": "ngsl"
+},
+{
+"en": "underlie",
+"az": "əsasında durmaq",
+"level": "ngsl"
+},
+{
+"en": "mom",
+"az": "ana",
+"level": "ngsl"
+},
+{
+"en": "distinction",
+"az": "fərq",
+"level": "ngsl"
+},
+{
+"en": "satisfaction",
+"az": "məmnunluq",
+"level": "ngsl"
+},
+{
+"en": "incorporate",
+"az": "daxil etmək",
+"level": "ngsl"
+},
+{
+"en": "pour",
+"az": "tökmək",
+"level": "ngsl"
+},
+{
+"en": "sweep",
+"az": "süpürmək",
+"level": "ngsl"
+},
+{
+"en": "obligation",
+"az": "öhdəlik",
+"level": "ngsl"
+},
+{
+"en": "sir",
+"az": "cənab",
+"level": "ngsl"
+},
+{
+"en": "evaluate",
+"az": "qiymətləndirmək",
+"level": "ngsl"
+},
+{
+"en": "anger",
+"az": "qəzəb",
+"level": "ngsl"
+},
+{
+"en": "pub",
+"az": "pab, meyxana",
+"level": "ngsl"
+},
+{
+"en": "perception",
+"az": "qavrayış",
+"level": "ngsl"
+},
+{
+"en": "naturally",
+"az": "təbii olaraq",
+"level": "ngsl"
+},
+{
+"en": "currency",
+"az": "valyuta",
+"level": "ngsl"
+},
+{
+"en": "database",
+"az": "verilənlər bazası",
+"level": "ngsl"
+},
+{
+"en": "initially",
+"az": "əvvəlcə",
+"level": "ngsl"
+},
+{
+"en": "territory",
+"az": "ərazi",
+"level": "ngsl"
+},
+{
+"en": "stream",
+"az": "axın; çay",
+"level": "ngsl"
+},
+{
+"en": "rarely",
+"az": "nadir hallarda",
+"level": "ngsl"
+},
+{
+"en": "height",
+"az": "hündürlük",
+"level": "ngsl"
+},
+{
+"en": "apparent",
+"az": "aşkar",
+"level": "ngsl"
+},
+{
+"en": "western",
+"az": "qərb",
+"level": "ngsl"
+},
+{
+"en": "expansion",
+"az": "genişlənmə",
+"level": "ngsl"
+},
+{
+"en": "constantly",
+"az": "daim",
+"level": "ngsl"
+},
+{
+"en": "muscle",
+"az": "əzələ",
+"level": "ngsl"
+},
+{
+"en": "scare",
+"az": "qorxutmaq",
+"level": "ngsl"
+},
+{
+"en": "badly",
+"az": "pis şəkildə",
+"level": "ngsl"
+},
+{
+"en": "everyday",
+"az": "gündəlik",
+"level": "ngsl"
+},
+{
+"en": "boundary",
+"az": "sərhəd",
+"level": "ngsl"
+},
+{
+"en": "ratio",
+"az": "nisbət",
+"level": "ngsl"
+},
+{
+"en": "essay",
+"az": "esse, inşa",
+"level": "ngsl"
+},
+{
+"en": "scream",
+"az": "qışqırmaq",
+"level": "ngsl"
+},
+{
+"en": "withdraw",
+"az": "geri çəkmək",
+"level": "ngsl"
+},
+{
+"en": "pollution",
+"az": "çirklənmə",
+"level": "ngsl"
+},
+{
+"en": "disorder",
+"az": "pozğunluq",
+"level": "ngsl"
+},
+{
+"en": "furniture",
+"az": "mebel",
+"level": "ngsl"
+},
+{
+"en": "symbol",
+"az": "simvol",
+"level": "ngsl"
+},
+{
+"en": "apartment",
+"az": "mənzil",
+"level": "ngsl"
+},
+{
+"en": "demonstration",
+"az": "nümayiş",
+"level": "ngsl"
+},
+{
+"en": "analyst",
+"az": "analitik",
+"level": "ngsl"
+},
+{
+"en": "platform",
+"az": "platforma",
+"level": "ngsl"
+},
+{
+"en": "steel",
+"az": "polad",
+"level": "ngsl"
+},
+{
+"en": "cake",
+"az": "tort",
+"level": "ngsl"
+},
+{
+"en": "transform",
+"az": "çevirmək, dəyişdirmək",
+"level": "ngsl"
+},
+{
+"en": "wound",
+"az": "yara",
+"level": "ngsl"
+},
+{
+"en": "restriction",
+"az": "məhdudiyyət",
+"level": "ngsl"
+},
+{
+"en": "foundation",
+"az": "təməl; fond",
+"level": "ngsl"
+},
+{
+"en": "designer",
+"az": "dizayner",
+"level": "ngsl"
+},
+{
+"en": "strain",
+"az": "gərginlik",
+"level": "ngsl"
+},
+{
+"en": "innovation",
+"az": "innovasiya",
+"level": "ngsl"
+},
+{
+"en": "album",
+"az": "albom",
+"level": "ngsl"
+},
+{
+"en": "singer",
+"az": "müğənni",
+"level": "ngsl"
+},
+{
+"en": "trail",
+"az": "cığır",
+"level": "ngsl"
+},
+{
+"en": "trap",
+"az": "tələ",
+"level": "ngsl"
+},
+{
+"en": "loose",
+"az": "boş, gevşək",
+"level": "ngsl"
+},
+{
+"en": "extension",
+"az": "uzatma, genişləndirmə",
+"level": "ngsl"
+},
+{
+"en": "wealth",
+"az": "sərvət",
+"level": "ngsl"
+},
+{
+"en": "gradually",
+"az": "tədricən",
+"level": "ngsl"
+},
+{
+"en": "tank",
+"az": "tank; çən",
+"level": "ngsl"
+},
+{
+"en": "evil",
+"az": "pis, şər",
+"level": "ngsl"
+},
+{
+"en": "remarkable",
+"az": "diqqətəlayiq",
+"level": "ngsl"
+},
+{
+"en": "tune",
+"az": "melodiya",
+"level": "ngsl"
+},
+{
+"en": "grass",
+"az": "ot",
+"level": "ngsl"
+},
+{
+"en": "invitation",
+"az": "dəvət",
+"level": "ngsl"
+},
+{
+"en": "transition",
+"az": "keçid",
+"level": "ngsl"
+},
+{
+"en": "frighten",
+"az": "qorxutmaq",
+"level": "ngsl"
+},
+{
+"en": "bid",
+"az": "təklif (qiymət)",
+"level": "ngsl"
+},
+{
+"en": "breed",
+"az": "cins; çoxalmaq",
+"level": "ngsl"
+},
+{
+"en": "extraordinary",
+"az": "fövqəladə",
+"level": "ngsl"
+},
+{
+"en": "brilliant",
+"az": "parlaq, dahiyanə",
+"level": "ngsl"
+},
+{
+"en": "adviser",
+"az": "məsləhətçi",
+"level": "ngsl"
+},
+{
+"en": "stem",
+"az": "gövdə; qaynaqlanmaq",
+"level": "ngsl"
+},
+{
+"en": "reverse",
+"az": "tərsinə çevirmək",
+"level": "ngsl"
+},
+{
+"en": "mode",
+"az": "rejim",
+"level": "ngsl"
+},
+{
+"en": "mirror",
+"az": "güzgü",
+"level": "ngsl"
+},
+{
+"en": "awful",
+"az": "dəhşətli, pis",
+"level": "ngsl"
+},
+{
+"en": "pose",
+"az": "poza; yaratmaq (təhlükə)",
+"level": "ngsl"
+},
+{
+"en": "adjust",
+"az": "tənzimləmək",
+"level": "ngsl"
+},
+{
+"en": "creative",
+"az": "yaradıcı",
+"level": "ngsl"
+},
+{
+"en": "nowadays",
+"az": "bu günlərdə",
+"level": "ngsl"
+},
+{
+"en": "poem",
+"az": "şeir",
+"level": "ngsl"
+},
+{
+"en": "agricultural",
+"az": "kənd təsərrüfatı",
+"level": "ngsl"
+},
+{
+"en": "competitor",
+"az": "rəqib",
+"level": "ngsl"
+},
+{
+"en": "alcohol",
+"az": "spirt, alkoqol",
+"level": "ngsl"
+},
+{
+"en": "festival",
+"az": "festival",
+"level": "ngsl"
+},
+{
+"en": "vegetable",
+"az": "tərəvəz",
+"level": "ngsl"
+},
+{
+"en": "van",
+"az": "furqon",
+"level": "ngsl"
+},
+{
+"en": "confident",
+"az": "özünə əmin",
+"level": "ngsl"
+},
+{
+"en": "planet",
+"az": "planet",
+"level": "ngsl"
+},
+{
+"en": "curve",
+"az": "əyri",
+"level": "ngsl"
+},
+{
+"en": "knee",
+"az": "diz",
+"level": "ngsl"
+},
+{
+"en": "overcome",
+"az": "öhdəsindən gəlmək",
+"level": "ngsl"
+},
+{
+"en": "web",
+"az": "veb; tor",
+"level": "ngsl"
+},
+{
+"en": "depth",
+"az": "dərinlik",
+"level": "ngsl"
+},
+{
+"en": "entrance",
+"az": "giriş",
+"level": "ngsl"
+},
+{
+"en": "log",
+"az": "jurnal; kötük",
+"level": "ngsl"
+},
+{
+"en": "giant",
+"az": "nəhəng",
+"level": "ngsl"
+},
+{
+"en": "god",
+"az": "tanrı",
+"level": "ngsl"
+},
+{
+"en": "portion",
+"az": "pay, hissə",
+"level": "ngsl"
+},
+{
+"en": "substance",
+"az": "maddə",
+"level": "ngsl"
+},
+{
+"en": "extensive",
+"az": "geniş",
+"level": "ngsl"
+},
+{
+"en": "interpret",
+"az": "şərh etmək; tərcümə etmək",
+"level": "ngsl"
+},
+{
+"en": "independence",
+"az": "müstəqillik",
+"level": "ngsl"
+},
+{
+"en": "sugar",
+"az": "şəkər",
+"level": "ngsl"
+},
+{
+"en": "inner",
+"az": "daxili",
+"level": "ngsl"
+},
+{
+"en": "harm",
+"az": "zərər",
+"level": "ngsl"
+},
+{
+"en": "consult",
+"az": "məsləhətləşmək",
+"level": "ngsl"
+},
+{
+"en": "pink",
+"az": "çəhrayı",
+"level": "ngsl"
+},
+{
+"en": "shadow",
+"az": "kölgə",
+"level": "ngsl"
+},
+{
+"en": "strip",
+"az": "zolaq",
+"level": "ngsl"
+},
+{
+"en": "smooth",
+"az": "hamar",
+"level": "ngsl"
+},
+{
+"en": "intervention",
+"az": "müdaxilə",
+"level": "ngsl"
+},
+{
+"en": "impress",
+"az": "təsir bağışlamaq",
+"level": "ngsl"
+},
+{
+"en": "exam",
+"az": "imtahan",
+"level": "ngsl"
+},
+{
+"en": "vice",
+"az": "müavin; pis vərdiş",
+"level": "ngsl"
+},
+{
+"en": "radical",
+"az": "radikal",
+"level": "ngsl"
+},
+{
+"en": "similarly",
+"az": "eynilə",
+"level": "ngsl"
+},
+{
+"en": "behave",
+"az": "davranmaq",
+"level": "ngsl"
+},
+{
+"en": "loud",
+"az": "ucadan, səs-küylü",
+"level": "ngsl"
+},
+{
+"en": "dimension",
+"az": "ölçü",
+"level": "ngsl"
+},
+{
+"en": "subsequent",
+"az": "sonrakı",
+"level": "ngsl"
+},
+{
+"en": "infection",
+"az": "infeksiya",
+"level": "ngsl"
+},
+{
+"en": "jacket",
+"az": "gödəkçə",
+"level": "ngsl"
+},
+{
+"en": "efficiency",
+"az": "səmərəlilik",
+"level": "ngsl"
+},
+{
+"en": "dirty",
+"az": "çirkli",
+"level": "ngsl"
+},
+{
+"en": "statistic",
+"az": "statistika",
+"level": "ngsl"
+},
+{
+"en": "regularly",
+"az": "müntəzəm olaraq",
+"level": "ngsl"
+},
+{
+"en": "resort",
+"az": "kurort",
+"level": "ngsl"
+},
+{
+"en": "iron",
+"az": "dəmir; ütü",
+"level": "ngsl"
+},
+{
+"en": "broadcast",
+"az": "yayımlamaq",
+"level": "ngsl"
+},
+{
+"en": "membership",
+"az": "üzvlük",
+"level": "ngsl"
+},
+{
+"en": "bread",
+"az": "çörək",
+"level": "ngsl"
+},
+{
+"en": "blind",
+"az": "kor",
+"level": "ngsl"
+},
+{
+"en": "pure",
+"az": "təmiz, saf",
+"level": "ngsl"
+},
+{
+"en": "bloody",
+"az": "qanlı; lənətə gəlmiş",
+"level": "ngsl"
+},
+{
+"en": "ally",
+"az": "müttəfiq",
+"level": "ngsl"
+},
+{
+"en": "quantity",
+"az": "kəmiyyət",
+"level": "ngsl"
+},
+{
+"en": "bend",
+"az": "əyilmək",
+"level": "ngsl"
+},
+{
+"en": "mature",
+"az": "yetkin",
+"level": "ngsl"
+},
+{
+"en": "briefly",
+"az": "qısaca",
+"level": "ngsl"
+},
+{
+"en": "alarm",
+"az": "həyəcan siqnalı",
+"level": "ngsl"
+},
+{
+"en": "disturb",
+"az": "narahat etmək",
+"level": "ngsl"
+},
+{
+"en": "sustain",
+"az": "davam etdirmək",
+"level": "ngsl"
+},
+{
+"en": "flood",
+"az": "daşqın",
+"level": "ngsl"
+},
+{
+"en": "poverty",
+"az": "yoxsulluq",
+"level": "ngsl"
+},
+{
+"en": "crazy",
+"az": "dəli",
+"level": "ngsl"
+},
+{
+"en": "cite",
+"az": "sitat gətirmək",
+"level": "ngsl"
+},
+{
+"en": "newly",
+"az": "yeni (təzəcə)",
+"level": "ngsl"
+},
+{
+"en": "parallel",
+"az": "paralel",
+"level": "ngsl"
+},
+{
+"en": "gender",
+"az": "cins (sosial)",
+"level": "ngsl"
+},
+{
+"en": "sponsor",
+"az": "sponsor",
+"level": "ngsl"
+},
+{
+"en": "boot",
+"az": "çəkmə",
+"level": "ngsl"
+},
+{
+"en": "accurate",
+"az": "dəqiq",
+"level": "ngsl"
+},
+{
+"en": "dealer",
+"az": "diler, satıcı",
+"level": "ngsl"
+},
+{
+"en": "button",
+"az": "düymə",
+"level": "ngsl"
+},
+{
+"en": "burden",
+"az": "yük",
+"level": "ngsl"
+},
+{
+"en": "desert",
+"az": "səhra",
+"level": "ngsl"
+},
+{
+"en": "mate",
+"az": "dost, yoldaş",
+"level": "ngsl"
+},
+{
+"en": "occasionally",
+"az": "arabir",
+"level": "ngsl"
+},
+{
+"en": "shareholder",
+"az": "səhmdar",
+"level": "ngsl"
+},
+{
+"en": "bowl",
+"az": "kasa",
+"level": "ngsl"
+},
+{
+"en": "discovery",
+"az": "kəşf",
+"level": "ngsl"
+},
+{
+"en": "resistance",
+"az": "müqavimət",
+"level": "ngsl"
+},
+{
+"en": "bath",
+"az": "vanna, hamam",
+"level": "ngsl"
+},
+{
+"en": "frequency",
+"az": "tezlik",
+"level": "ngsl"
+},
+{
+"en": "criticize",
+"az": "tənqid etmək",
+"level": "ngsl"
+},
+{
+"en": "tap",
+"az": "kran; yüngülcə vurmaq",
+"level": "ngsl"
+},
+{
+"en": "philosophy",
+"az": "fəlsəfə",
+"level": "ngsl"
+},
+{
+"en": "lip",
+"az": "dodaq",
+"level": "ngsl"
+},
+{
+"en": "attribute",
+"az": "xüsusiyyət; aid etmək",
+"level": "ngsl"
+},
+{
+"en": "apologize",
+"az": "üzr istəmək",
+"level": "ngsl"
+},
+{
+"en": "approval",
+"az": "təsdiq, razılıq",
+"level": "ngsl"
+},
+{
+"en": "grab",
+"az": "qapmaq",
+"level": "ngsl"
+},
+{
+"en": "entitle",
+"az": "hüquq vermək",
+"level": "ngsl"
+},
+{
+"en": "lend",
+"az": "borc vermək",
+"level": "ngsl"
+},
+{
+"en": "involvement",
+"az": "iştirak",
+"level": "ngsl"
+},
+{
+"en": "exposure",
+"az": "məruz qalma",
+"level": "ngsl"
+},
+{
+"en": "conventional",
+"az": "ənənəvi",
+"level": "ngsl"
+},
+{
+"en": "digital",
+"az": "rəqəmsal",
+"level": "ngsl"
+},
+{
+"en": "translate",
+"az": "tərcümə etmək",
+"level": "ngsl"
+},
+{
+"en": "edit",
+"az": "redaktə etmək",
+"level": "ngsl"
+},
+{
+"en": "formation",
+"az": "formalaşma",
+"level": "ngsl"
+},
+{
+"en": "deposit",
+"az": "depozit, əmanət",
+"level": "ngsl"
+},
+{
+"en": "pleasant",
+"az": "xoş",
+"level": "ngsl"
+},
+{
+"en": "overseas",
+"az": "xaricdə",
+"level": "ngsl"
+},
+{
+"en": "advocate",
+"az": "müdafiəçi; müdafiə etmək",
+"level": "ngsl"
+},
+{
+"en": "establishment",
+"az": "müəssisə; qurulma",
+"level": "ngsl"
+},
+{
+"en": "summary",
+"az": "xülasə",
+"level": "ngsl"
+},
+{
+"en": "rough",
+"az": "kobud, təxmini",
+"level": "ngsl"
+},
+{
+"en": "pen",
+"az": "qələm",
+"level": "ngsl"
+},
+{
+"en": "recovery",
+"az": "sağalma, bərpa",
+"level": "ngsl"
+},
+{
+"en": "seal",
+"az": "möhür; bağlamaq",
+"level": "ngsl"
+},
+{
+"en": "tube",
+"az": "boru",
+"level": "ngsl"
+},
+{
+"en": "tower",
+"az": "qüllə",
+"level": "ngsl"
+},
+{
+"en": "characterize",
+"az": "səciyyələndirmək",
+"level": "ngsl"
+},
+{
+"en": "specify",
+"az": "dəqiqləşdirmək",
+"level": "ngsl"
+},
+{
+"en": "exact",
+"az": "dəqiq",
+"level": "ngsl"
+},
+{
+"en": "spin",
+"az": "fırlanmaq",
+"level": "ngsl"
+},
+{
+"en": "operator",
+"az": "operator",
+"level": "ngsl"
+},
+{
+"en": "infant",
+"az": "körpə",
+"level": "ngsl"
+},
+{
+"en": "dig",
+"az": "qazmaq",
+"level": "ngsl"
+},
+{
+"en": "drag",
+"az": "sürükləmək",
+"level": "ngsl"
+},
+{
+"en": "mount",
+"az": "qalxmaq; quraşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "wrap",
+"az": "bükmək",
+"level": "ngsl"
+},
+{
+"en": "anticipate",
+"az": "gözləmək, qabaqcadan görmək",
+"level": "ngsl"
+},
+{
+"en": "dependent",
+"az": "asılı",
+"level": "ngsl"
+},
+{
+"en": "specialize",
+"az": "ixtisaslaşmaq",
+"level": "ngsl"
+},
+{
+"en": "angle",
+"az": "bucaq",
+"level": "ngsl"
+},
+{
+"en": "chicken",
+"az": "toyuq",
+"level": "ngsl"
+},
+{
+"en": "anxiety",
+"az": "narahatlıq",
+"level": "ngsl"
+},
+{
+"en": "virus",
+"az": "virus",
+"level": "ngsl"
+},
+{
+"en": "precisely",
+"az": "dəqiq",
+"level": "ngsl"
+},
+{
+"en": "rival",
+"az": "rəqib",
+"level": "ngsl"
+},
+{
+"en": "offense",
+"az": "cinayət; təhqir",
+"level": "ngsl"
+},
+{
+"en": "detect",
+"az": "aşkar etmək",
+"level": "ngsl"
+},
+{
+"en": "teenager",
+"az": "yeniyetmə",
+"level": "ngsl"
+},
+{
+"en": "admire",
+"az": "heyran olmaq",
+"level": "ngsl"
+},
+{
+"en": "moderate",
+"az": "mülayim, orta",
+"level": "ngsl"
+},
+{
+"en": "surgery",
+"az": "cərrahiyyə",
+"level": "ngsl"
+},
+{
+"en": "musician",
+"az": "musiqiçi",
+"level": "ngsl"
+},
+{
+"en": "significance",
+"az": "əhəmiyyət",
+"level": "ngsl"
+},
+{
+"en": "shower",
+"az": "duş",
+"level": "ngsl"
+},
+{
+"en": "illegal",
+"az": "qanunsuz",
+"level": "ngsl"
+},
+{
+"en": "charity",
+"az": "xeyriyyə",
+"level": "ngsl"
+},
+{
+"en": "universal",
+"az": "universal",
+"level": "ngsl"
+},
+{
+"en": "cigarette",
+"az": "siqaret",
+"level": "ngsl"
+},
+{
+"en": "constitute",
+"az": "təşkil etmək",
+"level": "ngsl"
+},
+{
+"en": "adequate",
+"az": "adekvat, kifayət",
+"level": "ngsl"
+},
+{
+"en": "consultant",
+"az": "məsləhətçi",
+"level": "ngsl"
+},
+{
+"en": "historian",
+"az": "tarixçi",
+"level": "ngsl"
+},
+{
+"en": "cousin",
+"az": "əmioğlu, xalaqızı (kuzen)",
+"level": "ngsl"
+},
+{
+"en": "visual",
+"az": "vizual",
+"level": "ngsl"
+},
+{
+"en": "stupid",
+"az": "axmaq",
+"level": "ngsl"
+},
+{
+"en": "keen",
+"az": "həvəsli",
+"level": "ngsl"
+},
+{
+"en": "ethnic",
+"az": "etnik",
+"level": "ngsl"
+},
+{
+"en": "twin",
+"az": "əkiz",
+"level": "ngsl"
+},
+{
+"en": "clinical",
+"az": "klinik",
+"level": "ngsl"
+},
+{
+"en": "eastern",
+"az": "şərq",
+"level": "ngsl"
+},
+{
+"en": "forecast",
+"az": "proqnoz",
+"level": "ngsl"
+},
+{
+"en": "segment",
+"az": "seqment, hissə",
+"level": "ngsl"
+},
+{
+"en": "custom",
+"az": "adət",
+"level": "ngsl"
+},
+{
+"en": "adapt",
+"az": "uyğunlaşmaq",
+"level": "ngsl"
+},
+{
+"en": "sand",
+"az": "qum",
+"level": "ngsl"
+},
+{
+"en": "cap",
+"az": "papaq, qapaq",
+"level": "ngsl"
+},
+{
+"en": "prompt",
+"az": "təhrik etmək; dərhal",
+"level": "ngsl"
+},
+{
+"en": "charm",
+"az": "cazibə",
+"level": "ngsl"
+},
+{
+"en": "react",
+"az": "reaksiya vermək",
+"level": "ngsl"
+},
+{
+"en": "lecture",
+"az": "mühazirə",
+"level": "ngsl"
+},
+{
+"en": "venture",
+"az": "təşəbbüs, risk",
+"level": "ngsl"
+},
+{
+"en": "compound",
+"az": "birləşmə",
+"level": "ngsl"
+},
+{
+"en": "rescue",
+"az": "xilas etmək",
+"level": "ngsl"
+},
+{
+"en": "mess",
+"az": "qarışıqlıq",
+"level": "ngsl"
+},
+{
+"en": "preference",
+"az": "üstünlük",
+"level": "ngsl"
+},
+{
+"en": "comprehensive",
+"az": "hərtərəfli",
+"level": "ngsl"
+},
+{
+"en": "incentive",
+"az": "stimul",
+"level": "ngsl"
+},
+{
+"en": "league",
+"az": "liqa",
+"level": "ngsl"
+},
+{
+"en": "dialog",
+"az": "dialoq",
+"level": "ngsl"
+},
+{
+"en": "cream",
+"az": "krem; qaymaq",
+"level": "ngsl"
+},
+{
+"en": "rapid",
+"az": "sürətli",
+"level": "ngsl"
+},
+{
+"en": "cancel",
+"az": "ləğv etmək",
+"level": "ngsl"
+},
+{
+"en": "regret",
+"az": "peşman olmaq",
+"level": "ngsl"
+},
+{
+"en": "dismiss",
+"az": "rədd etmək; işdən çıxarmaq",
+"level": "ngsl"
+},
+{
+"en": "margin",
+"az": "kənar; marja",
+"level": "ngsl"
+},
+{
+"en": "beneath",
+"az": "altında",
+"level": "ngsl"
+},
+{
+"en": "opponent",
+"az": "rəqib",
+"level": "ngsl"
+},
+{
+"en": "resist",
+"az": "müqavimət göstərmək",
+"level": "ngsl"
+},
+{
+"en": "capability",
+"az": "qabiliyyət",
+"level": "ngsl"
+},
+{
+"en": "absolute",
+"az": "mütləq",
+"level": "ngsl"
+},
+{
+"en": "correspond",
+"az": "uyğun gəlmək; yazışmaq",
+"level": "ngsl"
+},
+{
+"en": "stroke",
+"az": "insult; vuruş",
+"level": "ngsl"
+},
+{
+"en": "dare",
+"az": "cəsarət etmək",
+"level": "ngsl"
+},
+{
+"en": "barrier",
+"az": "maneə",
+"level": "ngsl"
+},
+{
+"en": "rid",
+"az": "xilas olmaq (get rid of)",
+"level": "ngsl"
+},
+{
+"en": "divorce",
+"az": "boşanma",
+"level": "ngsl"
+},
+{
+"en": "ruin",
+"az": "məhv etmək",
+"level": "ngsl"
+},
+{
+"en": "bury",
+"az": "basdırmaq",
+"level": "ngsl"
+},
+{
+"en": "counsel",
+"az": "məsləhət",
+"level": "ngsl"
+},
+{
+"en": "tendency",
+"az": "meyil",
+"level": "ngsl"
+},
+{
+"en": "frequent",
+"az": "tez-tez olan",
+"level": "ngsl"
+},
+{
+"en": "motor",
+"az": "mühərrik",
+"level": "ngsl"
+},
+{
+"en": "survival",
+"az": "sağ qalma",
+"level": "ngsl"
+},
+{
+"en": "counter",
+"az": "piştaxta; qarşı",
+"level": "ngsl"
+},
+{
+"en": "possess",
+"az": "sahib olmaq",
+"level": "ngsl"
+},
+{
+"en": "permission",
+"az": "icazə",
+"level": "ngsl"
+},
+{
+"en": "valley",
+"az": "vadi",
+"level": "ngsl"
+},
+{
+"en": "float",
+"az": "üzmək (səthdə)",
+"level": "ngsl"
+},
+{
+"en": "mad",
+"az": "dəli; əsəbi",
+"level": "ngsl"
+},
+{
+"en": "greatly",
+"az": "xeyli",
+"level": "ngsl"
+},
+{
+"en": "visible",
+"az": "görünən",
+"level": "ngsl"
+},
+{
+"en": "electric",
+"az": "elektrik",
+"level": "ngsl"
+},
+{
+"en": "impressive",
+"az": "təsirli",
+"level": "ngsl"
+},
+{
+"en": "evolution",
+"az": "təkamül",
+"level": "ngsl"
+},
+{
+"en": "awareness",
+"az": "məlumatlılıq",
+"level": "ngsl"
+},
+{
+"en": "violent",
+"az": "zorakı",
+"level": "ngsl"
+},
+{
+"en": "slave",
+"az": "qul",
+"level": "ngsl"
+},
+{
+"en": "wealthy",
+"az": "varlı",
+"level": "ngsl"
+},
+{
+"en": "architecture",
+"az": "memarlıq",
+"level": "ngsl"
+},
+{
+"en": "acceptable",
+"az": "məqbul",
+"level": "ngsl"
+},
+{
+"en": "journal",
+"az": "jurnal",
+"level": "ngsl"
+},
+{
+"en": "coal",
+"az": "kömür",
+"level": "ngsl"
+},
+{
+"en": "measurement",
+"az": "ölçmə",
+"level": "ngsl"
+},
+{
+"en": "random",
+"az": "təsadüfi",
+"level": "ngsl"
+},
+{
+"en": "successfully",
+"az": "uğurla",
+"level": "ngsl"
+},
+{
+"en": "depress",
+"az": "ruhdan salmaq",
+"level": "ngsl"
+},
+{
+"en": "illustration",
+"az": "illüstrasiya",
+"level": "ngsl"
+},
+{
+"en": "burst",
+"az": "partlamaq",
+"level": "ngsl"
+},
+{
+"en": "privilege",
+"az": "imtiyaz",
+"level": "ngsl"
+},
+{
+"en": "buyer",
+"az": "alıcı",
+"level": "ngsl"
+},
+{
+"en": "mutual",
+"az": "qarşılıqlı",
+"level": "ngsl"
+},
+{
+"en": "rail",
+"az": "dəmir yolu; məhəccər",
+"level": "ngsl"
+},
+{
+"en": "motivate",
+"az": "həvəsləndirmək",
+"level": "ngsl"
+},
+{
+"en": "laboratory",
+"az": "laboratoriya",
+"level": "ngsl"
+},
+{
+"en": "mortgage",
+"az": "ipoteka",
+"level": "ngsl"
+},
+{
+"en": "promotion",
+"az": "vəzifə artımı; təbliğat",
+"level": "ngsl"
+},
+{
+"en": "passion",
+"az": "ehtiras",
+"level": "ngsl"
+},
+{
+"en": "champion",
+"az": "çempion",
+"level": "ngsl"
+},
+{
+"en": "fulfill",
+"az": "yerinə yetirmək",
+"level": "ngsl"
+},
+{
+"en": "dust",
+"az": "toz",
+"level": "ngsl"
+},
+{
+"en": "dedicate",
+"az": "həsr etmək",
+"level": "ngsl"
+},
+{
+"en": "roughly",
+"az": "təxminən",
+"level": "ngsl"
+},
+{
+"en": "skirt",
+"az": "ətək",
+"level": "ngsl"
+},
+{
+"en": "province",
+"az": "əyalət",
+"level": "ngsl"
+},
+{
+"en": "march",
+"az": "yürüş",
+"level": "ngsl"
+},
+{
+"en": "evaluation",
+"az": "qiymətləndirmə",
+"level": "ngsl"
+},
+{
+"en": "compromise",
+"az": "kompromis",
+"level": "ngsl"
+},
+{
+"en": "accomplish",
+"az": "başa çatdırmaq",
+"level": "ngsl"
+},
+{
+"en": "weakness",
+"az": "zəiflik",
+"level": "ngsl"
+},
+{
+"en": "announcement",
+"az": "elan",
+"level": "ngsl"
+},
+{
+"en": "salt",
+"az": "duz",
+"level": "ngsl"
+},
+{
+"en": "glance",
+"az": "ötəri baxış",
+"level": "ngsl"
+},
+{
+"en": "opera",
+"az": "opera",
+"level": "ngsl"
+},
+{
+"en": "contest",
+"az": "müsabiqə",
+"level": "ngsl"
+},
+{
+"en": "brush",
+"az": "fırça",
+"level": "ngsl"
+},
+{
+"en": "embarrass",
+"az": "utandırmaq",
+"level": "ngsl"
+},
+{
+"en": "gallery",
+"az": "qalereya",
+"level": "ngsl"
+},
+{
+"en": "genetic",
+"az": "genetik",
+"level": "ngsl"
+},
+{
+"en": "aggressive",
+"az": "aqressiv",
+"level": "ngsl"
+},
+{
+"en": "chest",
+"az": "sinə; sandıq",
+"level": "ngsl"
+},
+{
+"en": "format",
+"az": "format",
+"level": "ngsl"
+},
+{
+"en": "literary",
+"az": "ədəbi",
+"level": "ngsl"
+},
+{
+"en": "govern",
+"az": "idarə etmək",
+"level": "ngsl"
+},
+{
+"en": "embrace",
+"az": "qucaqlamaq",
+"level": "ngsl"
+},
+{
+"en": "praise",
+"az": "tərifləmək",
+"level": "ngsl"
+},
+{
+"en": "silent",
+"az": "səssiz",
+"level": "ngsl"
+},
+{
+"en": "pump",
+"az": "nasos",
+"level": "ngsl"
+},
+{
+"en": "publisher",
+"az": "nəşriyyat",
+"level": "ngsl"
+},
+{
+"en": "celebration",
+"az": "bayram, qeyd etmə",
+"level": "ngsl"
+},
+{
+"en": "golf",
+"az": "qolf",
+"level": "ngsl"
+},
+{
+"en": "compensation",
+"az": "kompensasiya",
+"level": "ngsl"
+},
+{
+"en": "classical",
+"az": "klassik",
+"level": "ngsl"
+},
+{
+"en": "weigh",
+"az": "çəkmək (çəki)",
+"level": "ngsl"
+},
+{
+"en": "versus",
+"az": "qarşı",
+"level": "ngsl"
+},
+{
+"en": "deficit",
+"az": "kəsir",
+"level": "ngsl"
+},
+{
+"en": "modify",
+"az": "dəyişdirmək",
+"level": "ngsl"
+},
+{
+"en": "flash",
+"az": "parıltı",
+"level": "ngsl"
+},
+{
+"en": "friendship",
+"az": "dostluq",
+"level": "ngsl"
+},
+{
+"en": "profession",
+"az": "peşə",
+"level": "ngsl"
+},
+{
+"en": "literally",
+"az": "sözün əsl mənasında",
+"level": "ngsl"
+},
+{
+"en": "equation",
+"az": "tənlik",
+"level": "ngsl"
+},
+{
+"en": "gesture",
+"az": "jest",
+"level": "ngsl"
+},
+{
+"en": "entertain",
+"az": "əyləndirmək",
+"level": "ngsl"
+},
+{
+"en": "fantastic",
+"az": "fantastik",
+"level": "ngsl"
+},
+{
+"en": "assign",
+"az": "tapşırmaq, təyin etmək",
+"level": "ngsl"
+},
+{
+"en": "inflation",
+"az": "inflyasiya",
+"level": "ngsl"
+},
+{
+"en": "historic",
+"az": "tarixi",
+"level": "ngsl"
+},
+{
+"en": "injure",
+"az": "yaralamaq",
+"level": "ngsl"
+},
+{
+"en": "remote",
+"az": "uzaq",
+"level": "ngsl"
+},
+{
+"en": "therapy",
+"az": "terapiya",
+"level": "ngsl"
+},
+{
+"en": "orange",
+"az": "portağal; narıncı",
+"level": "ngsl"
+},
+{
+"en": "twist",
+"az": "burmaq",
+"level": "ngsl"
+},
+{
+"en": "personnel",
+"az": "heyət",
+"level": "ngsl"
+},
+{
+"en": "imagination",
+"az": "təxəyyül",
+"level": "ngsl"
+},
+{
+"en": "disagree",
+"az": "razı olmamaq",
+"level": "ngsl"
+},
+{
+"en": "throat",
+"az": "boğaz",
+"level": "ngsl"
+},
+{
+"en": "insight",
+"az": "dərin anlayış",
+"level": "ngsl"
+},
+{
+"en": "tackle",
+"az": "həll etməyə girişmək",
+"level": "ngsl"
+},
+{
+"en": "forever",
+"az": "həmişəlik",
+"level": "ngsl"
+},
+{
+"en": "exceed",
+"az": "aşmaq",
+"level": "ngsl"
+},
+{
+"en": "expenditure",
+"az": "xərc",
+"level": "ngsl"
+},
+{
+"en": "joy",
+"az": "sevinc",
+"level": "ngsl"
+},
+{
+"en": "pregnant",
+"az": "hamilə",
+"level": "ngsl"
+},
+{
+"en": "reliable",
+"az": "etibarlı",
+"level": "ngsl"
+},
+{
+"en": "gear",
+"az": "ötürücü; avadanlıq",
+"level": "ngsl"
+},
+{
+"en": "click",
+"az": "klikləmək",
+"level": "ngsl"
+},
+{
+"en": "poet",
+"az": "şair",
+"level": "ngsl"
+},
+{
+"en": "fortune",
+"az": "sərvət; tale",
+"level": "ngsl"
+},
+{
+"en": "ceremony",
+"az": "mərasim",
+"level": "ngsl"
+},
+{
+"en": "pile",
+"az": "topa, qalaq",
+"level": "ngsl"
+},
+{
+"en": "pig",
+"az": "donuz",
+"level": "ngsl"
+},
+{
+"en": "mixture",
+"az": "qarışıq",
+"level": "ngsl"
+},
+{
+"en": "automatically",
+"az": "avtomatik olaraq",
+"level": "ngsl"
+},
+{
+"en": "scholar",
+"az": "alim",
+"level": "ngsl"
+},
+{
+"en": "psychological",
+"az": "psixoloji",
+"level": "ngsl"
+},
+{
+"en": "dramatically",
+"az": "kəskin şəkildə",
+"level": "ngsl"
+},
+{
+"en": "stake",
+"az": "pay; risk",
+"level": "ngsl"
+},
+{
+"en": "creature",
+"az": "məxluq",
+"level": "ngsl"
+},
+{
+"en": "partnership",
+"az": "tərəfdaşlıq",
+"level": "ngsl"
+},
+{
+"en": "participation",
+"az": "iştirak",
+"level": "ngsl"
+},
+{
+"en": "clause",
+"az": "bənd; budaq cümlə",
+"level": "ngsl"
+},
+{
+"en": "penalty",
+"az": "cərimə",
+"level": "ngsl"
+},
+{
+"en": "chamber",
+"az": "palata; otaq",
+"level": "ngsl"
+},
+{
+"en": "fancy",
+"az": "dəbdəbəli; xoşlamaq",
+"level": "ngsl"
+},
+{
+"en": "poetry",
+"az": "poeziya",
+"level": "ngsl"
+},
+{
+"en": "chat",
+"az": "söhbət etmək",
+"level": "ngsl"
+},
+{
+"en": "clothing",
+"az": "geyim",
+"level": "ngsl"
+},
+{
+"en": "evolve",
+"az": "inkişaf etmək",
+"level": "ngsl"
+},
+{
+"en": "sake",
+"az": "xatir (for the sake of)",
+"level": "ngsl"
+},
+{
+"en": "shelf",
+"az": "rəf",
+"level": "ngsl"
+},
+{
+"en": "boost",
+"az": "artırmaq",
+"level": "ngsl"
+},
+{
+"en": "tail",
+"az": "quyruq",
+"level": "ngsl"
+},
+{
+"en": "possession",
+"az": "mülkiyyət",
+"level": "ngsl"
+},
+{
+"en": "abortion",
+"az": "abort",
+"level": "ngsl"
+},
+{
+"en": "curious",
+"az": "maraqlı (marağı olan)",
+"level": "ngsl"
+},
+{
+"en": "wooden",
+"az": "taxta (sifət)",
+"level": "ngsl"
+},
+{
+"en": "boom",
+"az": "sürətli artım; gurultu",
+"level": "ngsl"
+},
+{
+"en": "tale",
+"az": "nağıl",
+"level": "ngsl"
+},
+{
+"en": "democratic",
+"az": "demokratik",
+"level": "ngsl"
+},
+{
+"en": "maintenance",
+"az": "baxım, təmir",
+"level": "ngsl"
+},
+{
+"en": "consequently",
+"az": "nəticədə",
+"level": "ngsl"
+},
+{
+"en": "pot",
+"az": "qazan, dibçək",
+"level": "ngsl"
+},
+{
+"en": "cow",
+"az": "inək",
+"level": "ngsl"
+},
+{
+"en": "strengthen",
+"az": "gücləndirmək",
+"level": "ngsl"
+},
+{
+"en": "whilst",
+"az": "-ərkən",
+"level": "ngsl"
+},
+{
+"en": "constraint",
+"az": "məhdudiyyət",
+"level": "ngsl"
+},
+{
+"en": "fold",
+"az": "qatlamaq",
+"level": "ngsl"
+},
+{
+"en": "bin",
+"az": "zibil qabı",
+"level": "ngsl"
+},
+{
+"en": "undergo",
+"az": "keçmək (prosesdən)",
+"level": "ngsl"
+},
+{
+"en": "potentially",
+"az": "potensial olaraq",
+"level": "ngsl"
+},
+{
+"en": "scope",
+"az": "əhatə dairəsi",
+"level": "ngsl"
+},
+{
+"en": "pretend",
+"az": "özünü elə göstərmək",
+"level": "ngsl"
+},
+{
+"en": "diversity",
+"az": "müxtəliflik",
+"level": "ngsl"
+},
+{
+"en": "allege",
+"az": "iddia etmək",
+"level": "ngsl"
+},
+{
+"en": "pride",
+"az": "qürur",
+"level": "ngsl"
+},
+{
+"en": "intense",
+"az": "gərgin, intensiv",
+"level": "ngsl"
+},
+{
+"en": "inquiry",
+"az": "sorğu, araşdırma",
+"level": "ngsl"
+},
+{
+"en": "resign",
+"az": "istefa vermək",
+"level": "ngsl"
+},
+{
+"en": "craft",
+"az": "sənətkarlıq",
+"level": "ngsl"
+},
+{
+"en": "strict",
+"az": "ciddi, sərt",
+"level": "ngsl"
+},
+{
+"en": "concrete",
+"az": "beton; konkret",
+"level": "ngsl"
+},
+{
+"en": "shell",
+"az": "qabıq",
+"level": "ngsl"
+},
+{
+"en": "damn",
+"az": "lənət",
+"level": "ngsl"
+},
+{
+"en": "distinct",
+"az": "fərqli, aydın",
+"level": "ngsl"
+},
+{
+"en": "humor",
+"az": "yumor",
+"level": "ngsl"
+},
+{
+"en": "limitation",
+"az": "məhdudiyyət",
+"level": "ngsl"
+},
+{
+"en": "indication",
+"az": "əlamət",
+"level": "ngsl"
+},
+{
+"en": "stability",
+"az": "sabitlik",
+"level": "ngsl"
+},
+{
+"en": "wise",
+"az": "müdrik",
+"level": "ngsl"
+},
+{
+"en": "neglect",
+"az": "laqeyd yanaşmaq",
+"level": "ngsl"
+},
+{
+"en": "compose",
+"az": "bəstələmək, tərtib etmək",
+"level": "ngsl"
+},
+{
+"en": "jail",
+"az": "həbsxana",
+"level": "ngsl"
+},
+{
+"en": "shelter",
+"az": "sığınacaq",
+"level": "ngsl"
+},
+{
+"en": "mere",
+"az": "sadəcə",
+"level": "ngsl"
+},
+{
+"en": "carbon",
+"az": "karbon",
+"level": "ngsl"
+},
+{
+"en": "regulate",
+"az": "tənzimləmək",
+"level": "ngsl"
+},
+{
+"en": "cheese",
+"az": "pendir",
+"level": "ngsl"
+},
+{
+"en": "trigger",
+"az": "tətik; səbəb olmaq",
+"level": "ngsl"
+},
+{
+"en": "pipe",
+"az": "boru",
+"level": "ngsl"
+},
+{
+"en": "destruction",
+"az": "dağıntı",
+"level": "ngsl"
+},
+{
+"en": "guitar",
+"az": "gitara",
+"level": "ngsl"
+},
+{
+"en": "flag",
+"az": "bayraq",
+"level": "ngsl"
+},
+{
+"en": "piano",
+"az": "piano",
+"level": "ngsl"
+},
+{
+"en": "magic",
+"az": "sehr",
+"level": "ngsl"
+},
+{
+"en": "mystery",
+"az": "sirr",
+"level": "ngsl"
+},
+{
+"en": "ski",
+"az": "xizək",
+"level": "ngsl"
+},
+{
+"en": "whisper",
+"az": "pıçıldamaq",
+"level": "ngsl"
+},
+{
+"en": "rear",
+"az": "arxa",
+"level": "ngsl"
+},
+{
+"en": "menu",
+"az": "menyu",
+"level": "ngsl"
+},
+{
+"en": "species",
+"az": "növ (canlı)",
+"level": "ngsl"
+},
+{
+"en": "moon",
+"az": "ay (göy cismi)",
+"level": "ngsl"
+},
+{
+"en": "presumably",
+"az": "ehtimal ki",
+"level": "ngsl"
+},
+{
+"en": "bless",
+"az": "xeyir-dua vermək",
+"level": "ngsl"
+},
+{
+"en": "airline",
+"az": "aviaşirkət",
+"level": "ngsl"
+},
+{
+"en": "amendment",
+"az": "düzəliş",
+"level": "ngsl"
+},
+{
+"en": "grandmother",
+"az": "nənə",
+"level": "ngsl"
+},
+{
+"en": "jury",
+"az": "münsiflər heyəti",
+"level": "ngsl"
+},
+{
+"en": "cooperation",
+"az": "əməkdaşlıq",
+"level": "ngsl"
+},
+{
+"en": "civilian",
+"az": "mülki şəxs",
+"level": "ngsl"
+},
+{
+"en": "composition",
+"az": "tərkib; bəstə",
+"level": "ngsl"
+},
+{
+"en": "coin",
+"az": "sikkə",
+"level": "ngsl"
+},
+{
+"en": "regardless",
+"az": "asılı olmayaraq",
+"level": "ngsl"
+},
+{
+"en": "scan",
+"az": "skan etmək",
+"level": "ngsl"
+},
+{
+"en": "bunch",
+"az": "dəstə",
+"level": "ngsl"
+},
+{
+"en": "racial",
+"az": "irqi",
+"level": "ngsl"
+},
+{
+"en": "greet",
+"az": "salamlamaq",
+"level": "ngsl"
+},
+{
+"en": "hopefully",
+"az": "inşallah, ümid ki",
+"level": "ngsl"
+},
+{
+"en": "sanction",
+"az": "sanksiya",
+"level": "ngsl"
+},
+{
+"en": "trick",
+"az": "hiylə; fənd",
+"level": "ngsl"
+},
+{
+"en": "paragraph",
+"az": "abzas",
+"level": "ngsl"
+},
+{
+"en": "maker",
+"az": "istehsalçı",
+"level": "ngsl"
+},
+{
+"en": "chocolate",
+"az": "şokolad",
+"level": "ngsl"
+},
+{
+"en": "stimulate",
+"az": "stimullaşdırmaq",
+"level": "ngsl"
+},
+{
+"en": "belt",
+"az": "kəmər",
+"level": "ngsl"
+},
+{
+"en": "potato",
+"az": "kartof",
+"level": "ngsl"
+},
+{
+"en": "narrative",
+"az": "hekayə, rəvayət",
+"level": "ngsl"
+},
+{
+"en": "tissue",
+"az": "toxuma; salfet",
+"level": "ngsl"
+},
+{
+"en": "barely",
+"az": "güclə",
+"level": "ngsl"
+},
+{
+"en": "invent",
+"az": "icad etmək",
+"level": "ngsl"
+},
+{
+"en": "tourism",
+"az": "turizm",
+"level": "ngsl"
+},
+{
+"en": "pro",
+"az": "peşəkar; lehinə",
+"level": "ngsl"
+},
+{
+"en": "stair",
+"az": "pillə",
+"level": "ngsl"
+},
+{
+"en": "hesitate",
+"az": "tərəddüd etmək",
+"level": "ngsl"
+},
+{
+"en": "shine",
+"az": "parlamaq",
+"level": "ngsl"
+},
+{
+"en": "motivation",
+"az": "motivasiya",
+"level": "ngsl"
+},
+{
+"en": "romantic",
+"az": "romantik",
+"level": "ngsl"
+},
+{
+"en": "firmly",
+"az": "möhkəm",
+"level": "ngsl"
+},
+{
+"en": "interior",
+"az": "daxili; interyer",
+"level": "ngsl"
+},
+{
+"en": "stomach",
+"az": "mədə",
+"level": "ngsl"
+},
+{
+"en": "nowhere",
+"az": "heç yerdə",
+"level": "ngsl"
+},
+{
+"en": "pray",
+"az": "dua etmək",
+"level": "ngsl"
+},
+{
+"en": "championship",
+"az": "çempionat",
+"level": "ngsl"
+},
+{
+"en": "servant",
+"az": "xidmətçi",
+"level": "ngsl"
+},
+{
+"en": "immigrant",
+"az": "immiqrant",
+"level": "ngsl"
+},
+{
+"en": "excess",
+"az": "artıqlıq",
+"level": "ngsl"
+},
+{
+"en": "complexity",
+"az": "mürəkkəblik",
+"level": "ngsl"
+},
+{
+"en": "liability",
+"az": "məsuliyyət, öhdəlik",
+"level": "ngsl"
+},
+{
+"en": "surprisingly",
+"az": "təəccüblü şəkildə",
+"level": "ngsl"
+},
+{
+"en": "extract",
+"az": "çıxarmaq",
+"level": "ngsl"
+},
+{
+"en": "implementation",
+"az": "həyata keçirmə",
+"level": "ngsl"
+},
+{
+"en": "bias",
+"az": "qərəz",
+"level": "ngsl"
+},
+{
+"en": "differently",
+"az": "fərqli şəkildə",
+"level": "ngsl"
+},
+{
+"en": "catalog",
+"az": "kataloq",
+"level": "ngsl"
+},
+{
+"en": "continuous",
+"az": "fasiləsiz",
+"level": "ngsl"
+},
+{
+"en": "golden",
+"az": "qızılı",
+"level": "ngsl"
+},
+{
+"en": "stamp",
+"az": "marka; möhür",
+"level": "ngsl"
+},
+{
+"en": "guideline",
+"az": "təlimat",
+"level": "ngsl"
+},
+{
+"en": "envelope",
+"az": "zərf",
+"level": "ngsl"
+},
+{
+"en": "knife",
+"az": "bıçaq",
+"level": "ngsl"
+},
+{
+"en": "biological",
+"az": "bioloji",
+"level": "ngsl"
+},
+{
+"en": "consume",
+"az": "istehlak etmək",
+"level": "ngsl"
+},
+{
+"en": "luxury",
+"az": "dəbdəbə",
+"level": "ngsl"
+},
+{
+"en": "weekly",
+"az": "həftəlik",
+"level": "ngsl"
+},
+{
+"en": "wherever",
+"az": "harada olursa olsun",
+"level": "ngsl"
+},
+{
+"en": "bite",
+"az": "dişləmək",
+"level": "ngsl"
+},
+{
+"en": "printer",
+"az": "printer",
+"level": "ngsl"
+},
+{
+"en": "firstly",
+"az": "birincisi",
+"level": "ngsl"
+},
+{
+"en": "anxious",
+"az": "narahat",
+"level": "ngsl"
+},
+{
+"en": "adventure",
+"az": "macəra",
+"level": "ngsl"
+},
+{
+"en": "fence",
+"az": "hasar",
+"level": "ngsl"
+},
+{
+"en": "exhaust",
+"az": "yormaq; işlənmiş qaz",
+"level": "ngsl"
+},
+{
+"en": "attraction",
+"az": "cazibə",
+"level": "ngsl"
+},
+{
+"en": "ocean",
+"az": "okean",
+"level": "ngsl"
+},
+{
+"en": "quietly",
+"az": "sakitcə",
+"level": "ngsl"
+},
+{
+"en": "castle",
+"az": "qala",
+"level": "ngsl"
+},
+{
+"en": "veteran",
+"az": "veteran",
+"level": "ngsl"
+},
+{
+"en": "reflection",
+"az": "əks; düşüncə",
+"level": "ngsl"
+},
+{
+"en": "nerve",
+"az": "sinir",
+"level": "ngsl"
+},
+{
+"en": "determination",
+"az": "qətiyyət",
+"level": "ngsl"
+},
+{
+"en": "altogether",
+"az": "tamamilə",
+"level": "ngsl"
+},
+{
+"en": "fiction",
+"az": "bədii ədəbiyyat",
+"level": "ngsl"
+},
+{
+"en": "carpet",
+"az": "xalça",
+"level": "ngsl"
+},
+{
+"en": "cluster",
+"az": "topa, qrup",
+"level": "ngsl"
+},
+{
+"en": "confusion",
+"az": "çaşqınlıq",
+"level": "ngsl"
+},
+{
+"en": "hurry",
+"az": "tələsmək",
+"level": "ngsl"
+},
+{
+"en": "logic",
+"az": "məntiq",
+"level": "ngsl"
+},
+{
+"en": "controversial",
+"az": "mübahisəli",
+"level": "ngsl"
+},
+{
+"en": "raw",
+"az": "çiy, xam",
+"level": "ngsl"
+},
+{
+"en": "grammar",
+"az": "qrammatika",
+"level": "ngsl"
+},
+{
+"en": "revise",
+"az": "yenidən baxmaq",
+"level": "ngsl"
+},
+{
+"en": "hint",
+"az": "ipucu",
+"level": "ngsl"
+},
+{
+"en": "hook",
+"az": "qarmaq",
+"level": "ngsl"
+},
+{
+"en": "bell",
+"az": "zəng",
+"level": "ngsl"
+},
+{
+"en": "liquid",
+"az": "maye",
+"level": "ngsl"
+},
+{
+"en": "panic",
+"az": "panika",
+"level": "ngsl"
+},
+{
+"en": "uncle",
+"az": "əmi, dayı",
+"level": "ngsl"
+},
+{
+"en": "rice",
+"az": "düyü",
+"level": "ngsl"
+},
+{
+"en": "slope",
+"az": "yamac",
+"level": "ngsl"
+},
+{
+"en": "happiness",
+"az": "xoşbəxtlik",
+"level": "ngsl"
+},
+{
+"en": "genuine",
+"az": "həqiqi",
+"level": "ngsl"
+},
+{
+"en": "vessel",
+"az": "gəmi; qab",
+"level": "ngsl"
+},
+{
+"en": "verb",
+"az": "feil",
+"level": "ngsl"
+},
+{
+"en": "reckon",
+"az": "hesab etmək, düşünmək",
+"level": "ngsl"
+},
+{
+"en": "silly",
+"az": "axmaq, gülünc",
+"level": "ngsl"
+},
+{
+"en": "transportation",
+"az": "nəqliyyat",
+"level": "ngsl"
+},
+{
+"en": "harbor",
+"az": "liman",
+"level": "ngsl"
+},
+{
+"en": "comedy",
+"az": "komediya",
+"level": "ngsl"
+},
+{
+"en": "chase",
+"az": "qovmaq",
+"level": "ngsl"
+},
+{
+"en": "storage",
+"az": "anbar, saxlama",
+"level": "ngsl"
+},
+{
+"en": "universe",
+"az": "kainat",
+"level": "ngsl"
+},
+{
+"en": "horrible",
+"az": "dəhşətli",
+"level": "ngsl"
+},
+{
+"en": "sheep",
+"az": "qoyun",
+"level": "ngsl"
+},
+{
+"en": "lover",
+"az": "sevgili",
+"level": "ngsl"
+},
+{
+"en": "rat",
+"az": "siçovul",
+"level": "ngsl"
+},
+{
+"en": "portrait",
+"az": "portret",
+"level": "ngsl"
+},
+{
+"en": "innocent",
+"az": "günahsız",
+"level": "ngsl"
+},
+{
+"en": "substitute",
+"az": "əvəz etmək",
+"level": "ngsl"
+},
+{
+"en": "supplement",
+"az": "əlavə",
+"level": "ngsl"
+},
+{
+"en": "adjustment",
+"az": "tənzimləmə",
+"level": "ngsl"
+},
+{
+"en": "reasonably",
+"az": "kifayət qədər; ağılla",
+"level": "ngsl"
+},
+{
+"en": "filter",
+"az": "filtr",
+"level": "ngsl"
+},
+{
+"en": "flexible",
+"az": "çevik",
+"level": "ngsl"
+},
+{
+"en": "abstract",
+"az": "mücərrəd",
+"level": "ngsl"
+},
+{
+"en": "tent",
+"az": "çadır",
+"level": "ngsl"
+},
+{
+"en": "precise",
+"az": "dəqiq",
+"level": "ngsl"
+},
+{
+"en": "distant",
+"az": "uzaq",
+"level": "ngsl"
+},
+{
+"en": "stranger",
+"az": "yad adam",
+"level": "ngsl"
+},
+{
+"en": "shade",
+"az": "kölgə; çalar",
+"level": "ngsl"
+},
+{
+"en": "grain",
+"az": "taxıl",
+"level": "ngsl"
+},
+{
+"en": "situate",
+"az": "yerləşdirmək",
+"level": "ngsl"
+},
+{
+"en": "summarize",
+"az": "xülasə etmək",
+"level": "ngsl"
+},
+{
+"en": "leap",
+"az": "sıçramaq",
+"level": "ngsl"
+},
+{
+"en": "snap",
+"az": "qırılmaq; şıqqıltı",
+"level": "ngsl"
+},
+{
+"en": "probability",
+"az": "ehtimal",
+"level": "ngsl"
+},
+{
+"en": "leather",
+"az": "dəri (material)",
+"level": "ngsl"
+},
+{
+"en": "uncertainty",
+"az": "qeyri-müəyyənlik",
+"level": "ngsl"
+},
+{
+"en": "swear",
+"az": "and içmək; söyüş söymək",
+"level": "ngsl"
+},
+{
+"en": "refugee",
+"az": "qaçqın",
+"level": "ngsl"
+},
+{
+"en": "shore",
+"az": "sahil",
+"level": "ngsl"
+},
+{
+"en": "monthly",
+"az": "aylıq",
+"level": "ngsl"
+},
+{
+"en": "comprise",
+"az": "ibarət olmaq",
+"level": "ngsl"
+},
+{
+"en": "stir",
+"az": "qarışdırmaq",
+"level": "ngsl"
+},
+{
+"en": "excitement",
+"az": "həyəcan",
+"level": "ngsl"
+},
+{
+"en": "sigh",
+"az": "ah çəkmək",
+"level": "ngsl"
+},
+{
+"en": "pregnancy",
+"az": "hamiləlik",
+"level": "ngsl"
+},
+{
+"en": "experimental",
+"az": "eksperimental",
+"level": "ngsl"
+},
+{
+"en": "institutional",
+"az": "institusional",
+"level": "ngsl"
+},
+{
+"en": "slice",
+"az": "dilim",
+"level": "ngsl"
+},
+{
+"en": "wander",
+"az": "gəzib dolaşmaq",
+"level": "ngsl"
+},
+{
+"en": "empire",
+"az": "imperiya",
+"level": "ngsl"
+},
+{
+"en": "subsequently",
+"az": "sonradan",
+"level": "ngsl"
+},
+{
+"en": "gentle",
+"az": "zərif, mülayim",
+"level": "ngsl"
+},
+{
+"en": "attendance",
+"az": "davamiyyət",
+"level": "ngsl"
+},
+{
+"en": "ownership",
+"az": "mülkiyyət",
+"level": "ngsl"
+},
+{
+"en": "qualification",
+"az": "ixtisas",
+"level": "ngsl"
+},
+{
+"en": "suspend",
+"az": "dayandırmaq, asmaq",
+"level": "ngsl"
+},
+{
+"en": "functional",
+"az": "funksional",
+"level": "ngsl"
+},
+{
+"en": "voluntary",
+"az": "könüllü",
+"level": "ngsl"
+},
+{
+"en": "pale",
+"az": "solğun",
+"level": "ngsl"
+},
+{
+"en": "stain",
+"az": "ləkə",
+"level": "ngsl"
+},
+{
+"en": "athlete",
+"az": "idmançı",
+"level": "ngsl"
+},
+{
+"en": "organic",
+"az": "üzvi",
+"level": "ngsl"
+},
+{
+"en": "tongue",
+"az": "dil (orqan)",
+"level": "ngsl"
+},
+{
+"en": "server",
+"az": "server",
+"level": "ngsl"
+},
+{
+"en": "structural",
+"az": "struktur",
+"level": "ngsl"
+},
+{
+"en": "website",
+"az": "vebsayt",
+"level": "ngsl"
+},
+{
+"en": "fool",
+"az": "axmaq",
+"level": "ngsl"
+},
+{
+"en": "alongside",
+"az": "yanaşı",
+"level": "ngsl"
+},
+{
+"en": "unite",
+"az": "birləşdirmək",
+"level": "ngsl"
+},
+{
+"en": "gently",
+"az": "yavaşca",
+"level": "ngsl"
+},
+{
+"en": "compute",
+"az": "hesablamaq",
+"level": "ngsl"
+},
+{
+"en": "wipe",
+"az": "silmək",
+"level": "ngsl"
+},
+{
+"en": "weird",
+"az": "qəribə",
+"level": "ngsl"
+},
+{
+"en": "gaze",
+"az": "baxmaq (uzun)",
+"level": "ngsl"
+},
+{
+"en": "fade",
+"az": "solmaq",
+"level": "ngsl"
+},
+{
+"en": "cough",
+"az": "öskürək",
+"level": "ngsl"
+},
+{
+"en": "hypothesis",
+"az": "fərziyyə",
+"level": "ngsl"
+},
+{
+"en": "royal",
+"az": "kral (sifət)",
+"level": "ngsl"
+},
+{
+"en": "theoretical",
+"az": "nəzəri",
+"level": "ngsl"
+},
+{
+"en": "curtain",
+"az": "pərdə",
+"level": "ngsl"
+},
+{
+"en": "mayor",
+"az": "mer, bələdiyyə başçısı",
+"level": "ngsl"
+},
+{
+"en": "darkness",
+"az": "qaranlıq",
+"level": "ngsl"
+},
+{
+"en": "aunt",
+"az": "xala, bibi",
+"level": "ngsl"
+},
+{
+"en": "tournament",
+"az": "turnir",
+"level": "ngsl"
+},
+{
+"en": "registration",
+"az": "qeydiyyat",
+"level": "ngsl"
+},
+{
+"en": "fragment",
+"az": "fraqment, parça",
+"level": "ngsl"
+},
+{
+"en": "listener",
+"az": "dinləyici",
+"level": "ngsl"
+},
+{
+"en": "immigration",
+"az": "immiqrasiya",
+"level": "ngsl"
+},
+{
+"en": "tender",
+"az": "zərif; tender",
+"level": "ngsl"
+},
+{
+"en": "density",
+"az": "sıxlıq",
+"level": "ngsl"
+},
+{
+"en": "ugly",
+"az": "çirkin",
+"level": "ngsl"
+},
+{
+"en": "module",
+"az": "modul",
+"level": "ngsl"
+},
+{
+"en": "faithfully",
+"az": "sədaqətlə",
+"level": "ngsl"
+},
+{
+"en": "autumn",
+"az": "payız",
+"level": "ngsl"
+},
+{
+"en": "cheek",
+"az": "yanaq",
+"level": "ngsl"
+},
+{
+"en": "attachment",
+"az": "əlavə (fayl); bağlılıq",
+"level": "ngsl"
+},
+{
+"en": "holder",
+"az": "sahib; tutacaq",
+"level": "ngsl"
+},
+{
+"en": "solar",
+"az": "günəş",
+"level": "ngsl"
+},
+{
+"en": "grin",
+"az": "gülümsəmək (geniş)",
+"level": "ngsl"
+},
+{
+"en": "rose",
+"az": "qızılgül",
+"level": "ngsl"
+},
+{
+"en": "noun",
+"az": "isim",
+"level": "ngsl"
+},
+{
+"en": "fortunate",
+"az": "bəxtəvər",
+"level": "ngsl"
+},
+{
+"en": "alright",
+"az": "yaxşı, qaydasında",
+"level": "ngsl"
+},
+{
+"en": "lazy",
+"az": "tənbəl",
+"level": "ngsl"
+},
+{
+"en": "hello",
+"az": "salam",
+"level": "ngsl"
+},
+{
+"en": "hunger",
+"az": "aclıq",
+"level": "ngsl"
+},
+{
+"en": "insure",
+"az": "sığortalamaq",
+"level": "ngsl"
+},
+{
+"en": "ashamed",
+"az": "utanmış",
+"level": "ngsl"
+},
+{
+"en": "found",
+"az": "təsis etmək",
+"level": "ngsl"
+},
+{
+"en": "blog",
+"az": "bloq",
+"level": "ngsl"
+},
+{
+"en": "thirst",
+"az": "susuzluq",
+"level": "ngsl"
+},
+{
+"en": "eight",
+"az": "səkkiz",
+"level": "ngsl-s"
+},
+{
+"en": "eighty",
+"az": "səksən",
+"level": "ngsl-s"
+},
+{
+"en": "eleven",
+"az": "on bir",
+"level": "ngsl-s"
+},
+{
+"en": "fifteen",
+"az": "on beş",
+"level": "ngsl-s"
+},
+{
+"en": "fifty",
+"az": "əlli",
+"level": "ngsl-s"
+},
+{
+"en": "five",
+"az": "beş",
+"level": "ngsl-s"
+},
+{
+"en": "forty",
+"az": "qırx",
+"level": "ngsl-s"
+},
+{
+"en": "four",
+"az": "dörd",
+"level": "ngsl-s"
+},
+{
+"en": "hundred",
+"az": "yüz",
+"level": "ngsl-s"
+},
+{
+"en": "million",
+"az": "milyon",
+"level": "ngsl-s"
+},
+{
+"en": "nine",
+"az": "doqquz",
+"level": "ngsl-s"
+},
+{
+"en": "nineteen",
+"az": "on doqquz",
+"level": "ngsl-s"
+},
+{
+"en": "ninety",
+"az": "doxsan",
+"level": "ngsl-s"
+},
+{
+"en": "seven",
+"az": "yeddi",
+"level": "ngsl-s"
+},
+{
+"en": "seventy",
+"az": "yetmiş",
+"level": "ngsl-s"
+},
+{
+"en": "six",
+"az": "altı",
+"level": "ngsl-s"
+},
+{
+"en": "sixty",
+"az": "altmış",
+"level": "ngsl-s"
+},
+{
+"en": "ten",
+"az": "on",
+"level": "ngsl-s"
+},
+{
+"en": "thirty",
+"az": "otuz",
+"level": "ngsl-s"
+},
+{
+"en": "thousand",
+"az": "min",
+"level": "ngsl-s"
+},
+{
+"en": "three",
+"az": "üç",
+"level": "ngsl-s"
+},
+{
+"en": "twelve",
+"az": "on iki",
+"level": "ngsl-s"
+},
+{
+"en": "twenty",
+"az": "iyirmi",
+"level": "ngsl-s"
+},
+{
+"en": "two",
+"az": "iki",
+"level": "ngsl-s"
+}
+]
