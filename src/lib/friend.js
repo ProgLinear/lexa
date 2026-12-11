@@ -1,10 +1,8 @@
-// Study Friend: istifadəçinin öz Anthropic API açarı ilə Claude-a birbaşa brauzerdən müraciət edir.
-// Açar yalnız bu brauzerdə (localStorage) saxlanır və yalnız api.anthropic.com-a göndərilir.
-// SDK yalnız Study Friend istifadə olunanda yüklənir ki, saytın açılışı yavaşlamasın.
-let sdk;
-const getSdk = async () => (sdk ??= (await import('@anthropic-ai/sdk')).default);
+// Study Friend: istifadəçinin öz API açarı ilə (Claude, OpenAI, Gemini və ya OpenRouter) söhbət edir.
+// Açar yalnız bu brauzerdə saxlanır və yalnız seçilmiş provayderə göndərilir.
 import { ALL_WORDS, WORDS_PER_LESSON } from './lessons.js';
-import { loadSettings } from './settings.js';
+import { generateJson, errorMessage } from './ai.js';
+import { loadSettings, detectProvider } from './settings.js';
 
 const CHAT_KEY = 'lexa-friend-chat';
 const MAX_HISTORY = 16;
@@ -77,80 +75,31 @@ export function learnedInfo(completed) {
 }
 
 export function hasApiKey() {
-  return Boolean(loadSettings().apiKey);
-}
-
-async function makeClient(apiKey) {
-  const Anthropic = await getSdk();
-  // Açar istifadəçinin özünə məxsusdur və onun brauzerindən çıxmır, ona görə brauzerdən istifadə məqbuldur.
-  return new Anthropic({ apiKey, dangerouslyAllowBrowser: true, maxRetries: 1 });
-}
-
-// SDK xətalarını istifadəçi üçün aydın Azərbaycanca mesaja çevirir.
-export function friendlyError(err) {
-  const Anthropic = sdk;
-  if (!Anthropic) return err?.message || 'Xəta baş verdi. Yenidən yoxla.';
-  if (err instanceof Anthropic.AuthenticationError) return 'API açarı yanlışdır və ya ləğv olunub. Tənzimləmələrdə yoxla.';
-  if (err instanceof Anthropic.PermissionDeniedError) return 'Bu API açarının seçilmiş modelə icazəsi yoxdur.';
-  if (err instanceof Anthropic.RateLimitError) return 'Çox tez-tez sorğu göndərildi. Bir az gözləyib yenidən yoxla.';
-  if (err instanceof Anthropic.BadRequestError) {
-    if (/credit|balance|billing/i.test(err.message)) return 'Anthropic hesabında kifayət qədər balans yoxdur.';
-    return `Sorğu qəbul olunmadı: ${err.message}`;
-  }
-  if (err instanceof Anthropic.APIConnectionError) return 'İnternet bağlantısı yoxdur və ya Anthropic serverinə çatmaq olmur.';
-  if (err instanceof Anthropic.APIError) return `Anthropic xətası (${err.status}). Bir az sonra yenidən yoxla.`;
-  return err?.message || 'Xəta baş verdi. Yenidən yoxla.';
+  return Boolean(detectProvider(loadSettings().apiKey));
 }
 
 export async function sendToFriend({ history, message, completed }) {
-  const { apiKey, model, effort } = loadSettings();
-  if (!apiKey) throw new Error('API açarı yoxdur. Tənzimləmələr bölməsində əlavə et.');
-
   const prompt = buildPrompt({
     history: history.slice(-MAX_HISTORY),
     message: message.slice(0, 500),
     learned: learnedInfo(completed),
   });
 
-  let response;
+  let out;
   try {
-    response = await (await makeClient(apiKey)).messages.create({
-      model,
-      max_tokens: 4000,
-      system: SYSTEM,
-      output_config: { effort, format: { type: 'json_schema', schema: SCHEMA } },
-      messages: [{ role: 'user', content: prompt }],
-    });
+    out = await generateJson({ system: SYSTEM, prompt, schema: SCHEMA });
   } catch (err) {
-    throw new Error(friendlyError(err));
+    throw new Error(errorMessage(err));
   }
-
-  if (response.stop_reason === 'refusal') throw new Error('Bu mesaja cavab verilmədi. Başqa cür yaz.');
-  const text = response.content.find((b) => b.type === 'text')?.text;
-  if (!text) throw new Error('Boş cavab gəldi. Yenidən yoxla.');
-  const out = JSON.parse(text);
+  if (typeof out?.reply !== 'string') throw new Error(errorMessage({ code: 'bad_output' }));
 
   // Yalnız böyük/kiçik hərf, durğu işarəsi və ya boşluq fərqi olan düzəlişləri at.
-  const norm = (t) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
-  out.corrections = (out.corrections || []).filter(
-    (c) => c.wrong && message.includes(c.wrong) && norm(c.wrong) !== norm(c.correct)
+  const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+  out.corrections = (Array.isArray(out.corrections) ? out.corrections : []).filter(
+    (c) => c?.wrong && message.includes(c.wrong) && norm(c.wrong) !== norm(c.correct)
   );
   if (!out.corrections.length) out.corrected_sentence = '';
   return out;
-}
-
-// Tənzimləmələrdə "Yoxla" düyməsi üçün: açarın işlədiyini ən ucuz sorğu ilə yoxlayır.
-export async function testApiKey(apiKey, model) {
-  try {
-    await (await makeClient(apiKey)).messages.create({
-      model,
-      max_tokens: 16,
-      messages: [{ role: 'user', content: 'Say OK.' }],
-    });
-    return { ok: true };
-  } catch (err) {
-    return { ok: false, message: friendlyError(err) };
-  }
 }
 
 export function loadChat() {

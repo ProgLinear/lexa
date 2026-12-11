@@ -1,16 +1,21 @@
-import { useState } from 'react';
-import { EFFORTS, MODELS, loadSettings, saveSettings } from '../lib/settings.js';
-import { testApiKey } from '../lib/friend.js';
+import { useEffect, useState } from 'react';
+import { EFFORTS, PROVIDERS, detectProvider, loadSettings, saveSettings } from '../lib/settings.js';
+import { autoChoice, errorMessage, listModels, testKey } from '../lib/ai.js';
 
 function mask(key) {
-  return key.length > 14 ? `${key.slice(0, 10)}…${key.slice(-4)}` : '••••';
+  return key.length > 14 ? `${key.slice(0, 8)}…${key.slice(-4)}` : '••••';
 }
 
 export default function Settings() {
   const [settings, setSettings] = useState(loadSettings);
   const [draft, setDraft] = useState('');
-  const [show, setShow] = useState(false);
   const [status, setStatus] = useState(null); // { type: 'ok' | 'err' | 'busy', text }
+  const [auto, setAuto] = useState(null); // avtomatik seçim: { model, effort }
+  const [models, setModels] = useState([]);
+
+  const provider = detectProvider(settings.apiKey);
+  const draftProvider = detectProvider(draft);
+  const choice = (provider && settings.choices[provider]) || {};
 
   function update(patch) {
     const next = { ...settings, ...patch };
@@ -18,132 +23,161 @@ export default function Settings() {
     saveSettings(next);
   }
 
+  useEffect(() => {
+    if (!provider) return;
+    let alive = true;
+    autoChoice(provider, settings.apiKey).then((a) => alive && setAuto(a));
+    listModels(provider, settings.apiKey).then((ids) => alive && setModels(ids)).catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [provider, settings.apiKey]);
+
   async function saveKey(e) {
     e.preventDefault();
     const key = draft.trim();
     if (!key) return;
-    if (!key.startsWith('sk-ant-')) {
-      setStatus({ type: 'err', text: 'Bu, Anthropic API açarına oxşamır. Açar "sk-ant-" ilə başlayır.' });
+    if (!detectProvider(key)) {
+      setStatus({ type: 'err', text: errorMessage({ code: 'unknown_key' }) });
       return;
     }
     setStatus({ type: 'busy', text: 'Açar yoxlanılır…' });
-    const res = await testApiKey(key, settings.model);
-    if (!res.ok) {
-      setStatus({ type: 'err', text: res.message });
-      return;
+    try {
+      const p = await testKey(key);
+      update({ apiKey: key });
+      setDraft('');
+      setStatus({ type: 'ok', text: `${PROVIDERS[p].name} açarı işləyir. Study Friend hazırdır.` });
+    } catch (err) {
+      setStatus({ type: 'err', text: errorMessage(err) });
     }
-    update({ apiKey: key });
-    setDraft('');
-    setShow(false);
-    setStatus({ type: 'ok', text: 'Açar işləyir və yadda saxlanıldı. Study Friend hazırdır.' });
   }
 
-  async function retest() {
-    setStatus({ type: 'busy', text: 'Açar yoxlanılır…' });
-    const res = await testApiKey(settings.apiKey, settings.model);
-    setStatus(res.ok ? { type: 'ok', text: 'Açar işləyir.' } : { type: 'err', text: res.message });
-  }
-
-  function removeKey() {
-    update({ apiKey: '' });
-    setStatus({ type: 'ok', text: 'Açar bu brauzerdən silindi.' });
+  function setChoice(patch) {
+    const current = { model: auto?.model || '', effort: auto?.effort || 'low', ...choice };
+    update({ choices: { ...settings.choices, [provider]: { ...current, ...patch } } });
   }
 
   return (
     <div className="settings">
       <header className="page-head">
         <h1>Tənzimləmələr</h1>
-        <p>Study Friend Claude süni intellekti ilə işləyir. Bunun üçün öz Anthropic API açarını əlavə et.</p>
       </header>
 
       <section className="settings-card">
-        <h2>Anthropic API açarı</h2>
+        <h2>API açarı</h2>
 
-        {settings.apiKey ? (
+        {provider ? (
           <div className="key-row">
-            <span className="key-badge">✓ Açar əlavə olunub</span>
+            <span className="key-badge">✓ {PROVIDERS[provider].name}</span>
             <code>{mask(settings.apiKey)}</code>
-            <div className="key-actions">
-              <button type="button" className="btn-ghost-sm" onClick={retest} disabled={status?.type === 'busy'}>
-                Yoxla
-              </button>
-              <button type="button" className="btn-ghost-sm danger" onClick={removeKey}>
-                Sil
-              </button>
-            </div>
+            <button type="button" className="btn-ghost-sm danger key-remove" onClick={() => update({ apiKey: '' })}>
+              Sil
+            </button>
           </div>
         ) : (
           <form className="key-form" onSubmit={saveKey}>
-            <div className="key-input">
-              <input
-                type={show ? 'text' : 'password'}
-                value={draft}
-                onChange={(e) => setDraft(e.target.value)}
-                placeholder="sk-ant-..."
-                autoComplete="off"
-                spellCheck="false"
-                aria-label="API açarı"
-              />
-              <button type="button" className="key-toggle" onClick={() => setShow((s) => !s)}>
-                {show ? 'Gizlət' : 'Göstər'}
-              </button>
-            </div>
+            <input
+              className="key-input"
+              type="password"
+              value={draft}
+              onChange={(e) => {
+                setDraft(e.target.value);
+                setStatus(null);
+              }}
+              placeholder="API açarını yapışdır"
+              autoComplete="off"
+              spellCheck="false"
+              aria-label="API açarı"
+            />
             <button type="submit" className="btn-primary-sm" disabled={!draft.trim() || status?.type === 'busy'}>
-              Yoxla və saxla
+              Saxla
             </button>
           </form>
         )}
+        {!provider && draftProvider && <div className="key-detected">Tanındı: {PROVIDERS[draftProvider].name}</div>}
 
         {status && <div className={`settings-status ${status.type}`}>{status.text}</div>}
 
-        <ol className="settings-help">
-          <li>
-            <a href="https://platform.claude.com/settings/keys" target="_blank" rel="noreferrer">
-              platform.claude.com
-            </a>{' '}
-            saytına daxil ol (Claude.ai hesabından ayrıdır).
-          </li>
-          <li>"API Keys" bölməsində yeni açar yarat və hesabına balans əlavə et.</li>
-          <li>Açarı kopyalayıb yuxarıdakı sahəyə yapışdır.</li>
-        </ol>
+        <div className="key-types">
+          <span>Uyğun açarlar:</span>
+          <ul>
+            {Object.entries(PROVIDERS).map(([id, p]) => (
+              <li key={id} className={provider === id ? 'on' : ''}>
+                <a href={p.url} target="_blank" rel="noreferrer">
+                  {p.name}
+                </a>
+                <code>{p.hint}</code>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <section className="settings-card">
-        <h2>Model</h2>
-        <div className="option-list">
-          {MODELS.map((m) => (
-            <label key={m.id} className={`option${settings.model === m.id ? ' on' : ''}`}>
-              <input type="radio" name="model" checked={settings.model === m.id} onChange={() => update({ model: m.id })} />
-              <span>
-                <strong>{m.label}</strong>
-                <em>{m.note}</em>
-              </span>
-            </label>
-          ))}
+        <div className="toggle-row">
+          <div>
+            <h2>Model / Effort</h2>
+            <p className="toggle-sub">{settings.manual ? 'Manual: özün seçirsən' : 'Avtomatik: Lexa ən optimal seçimi edir'}</p>
+          </div>
+          <button
+            type="button"
+            role="switch"
+            aria-checked={settings.manual}
+            aria-label="Manual rejim"
+            className={`switch${settings.manual ? ' on' : ''}`}
+            onClick={() => update({ manual: !settings.manual })}
+          >
+            <span />
+          </button>
         </div>
 
-        <h2 className="settings-sub">Düşünmə səviyyəsi (effort)</h2>
-        <div className="option-list two">
-          {EFFORTS.map((ef) => (
-            <label key={ef.id} className={`option${settings.effort === ef.id ? ' on' : ''}`}>
-              <input type="radio" name="effort" checked={settings.effort === ef.id} onChange={() => update({ effort: ef.id })} />
-              <span>
-                <strong>{ef.label}</strong>
-                <em>{ef.note}</em>
-              </span>
+        {!provider ? (
+          <p className="muted-line">Əvvəlcə API açarı əlavə et.</p>
+        ) : !settings.manual ? (
+          <div className="auto-choice">
+            <span>{PROVIDERS[provider].name}</span>
+            <code>{auto?.model || '…'}</code>
+            <span>effort: {EFFORTS.find((e) => e.id === (auto?.effort || 'low'))?.label}</span>
+          </div>
+        ) : (
+          <div className="manual-grid">
+            <label className="field">
+              <span>Model</span>
+              <input
+                list="lexa-models"
+                value={choice.model ?? auto?.model ?? ''}
+                onChange={(e) => setChoice({ model: e.target.value })}
+                placeholder={auto?.model}
+                spellCheck="false"
+              />
+              <datalist id="lexa-models">
+                {models.map((id) => (
+                  <option key={id} value={id} />
+                ))}
+              </datalist>
             </label>
-          ))}
-        </div>
+            <div className="field">
+              <span>Effort</span>
+              <div className="segmented">
+                {EFFORTS.map((ef) => (
+                  <button
+                    key={ef.id}
+                    type="button"
+                    className={(choice.effort || auto?.effort || 'low') === ef.id ? 'on' : ''}
+                    onClick={() => setChoice({ effort: ef.id })}
+                  >
+                    {ef.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
       </section>
 
-      <section className="settings-card note">
-        <h2>Təhlükəsizlik</h2>
-        <ul>
-          <li>Açar yalnız bu brauzerdə saxlanır və birbaşa Anthropic-ə (api.anthropic.com) göndərilir. Lexa-nın serveri yoxdur.</li>
-          <li>Ödəniş sənin Anthropic hesabından çıxılır. Haiku ilə bir mesaj sentin kiçik bir hissəsinə başa gəlir.</li>
-          <li>Ortaq və ya başqasının kompüterində açarı saxlama, işin bitəndə "Sil" düyməsini bas.</li>
-        </ul>
-      </section>
+      <p className="settings-foot">
+        Açar yalnız bu brauzerdə saxlanır və birbaşa seçilmiş AI provayderinə göndərilir. Ödəniş sənin hesabından çıxılır.
+      </p>
     </div>
   );
 }

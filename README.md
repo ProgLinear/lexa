@@ -20,8 +20,8 @@ The idea is simple: **one small step every day**. 15 words take about 15–20 mi
 - **Dictionary.** Every word in one searchable, filterable list.
   - Double-click a word to mark it as **read**.
   - Right-click it (or use the bookmark on a lesson card) to add it to your **to-learn** list.
-- **Study Friend.** Chat in English with the words you know. Grammar mistakes that matter are marked in red, with the correct version in green and a short explanation in Azerbaijani. Uses your own Claude API key.
-- **Settings.** Add your Anthropic API key and choose the model and effort level for Study Friend.
+- **Study Friend.** Chat in English with the words you know. Grammar mistakes that matter are marked in red, with the correct version in green and a short explanation in Azerbaijani. Uses your own API key from Claude, OpenAI, Gemini or OpenRouter.
+- **Settings.** One field for your API key (provider detected automatically) and an automatic or manual model / effort choice.
 - **Progress is saved in your browser.** No account or server needed.
 - Light and dark themes (follows your system setting) and a mobile layout.
 
@@ -33,7 +33,7 @@ The only requirement is [Docker](https://docs.docker.com/get-docker/).
 git clone https://github.com/ProgLinear/lexa-ngsl.git
 cd lexa-ngsl
 docker build -t lexa .
-docker run -d -p 8080:80 --name lexa lexa
+docker run -d -p 8080:8080 --name lexa lexa
 ```
 
 Then open **http://localhost:8080** in your browser.
@@ -74,7 +74,7 @@ npm run preview    # preview the production build locally
 | localStorage | Saving progress, word marks, chat and settings |
 | Docker + nginx | Serving the static build in a container |
 | GitHub Actions + Pages | Automatic deployment |
-| [Claude API](https://platform.claude.com/) via [`@anthropic-ai/sdk`](https://github.com/anthropics/anthropic-sdk-typescript) | Study Friend conversations and grammar corrections |
+| [Claude API](https://platform.claude.com/) via [`@anthropic-ai/sdk`](https://github.com/anthropics/anthropic-sdk-typescript); OpenAI, Gemini and OpenRouter via their OpenAI-compatible APIs | Study Friend conversations and grammar corrections |
 
 No UI library or CSS framework: just plain CSS.
 
@@ -95,7 +95,8 @@ src/
     lessons.js            # Splits words into 15-word lessons and chapters
     progress.js           # Read/write localStorage
     speak.js              # Pronunciation
-    friend.js             # Study Friend prompt and Claude API call
+    friend.js             # Study Friend prompt
+    ai.js                 # AI providers: Claude, OpenAI, Gemini, OpenRouter
     settings.js           # Settings stored in the browser
     explain.js            # Loads word explanations
   data/words.json         # 2,833 words: { en, az, level }
@@ -110,27 +111,42 @@ Every push to `main` runs `.github/workflows/deploy.yml`, which builds the app a
 
 **Study Friend** is a chat partner that talks with you in simple English, built from the words you have already learned, at a level that grows with your progress. When your message has a grammar mistake that matters in spoken English, the wrong part is highlighted in red and the corrected sentence appears below it in green, with a short explanation in Azerbaijani. Small things like capitalization, punctuation or typos are ignored on purpose.
 
-It runs on the [Claude API](https://platform.claude.com/) with **your own API key** ("bring your own key"):
+It works with **your own API key** ("bring your own key") from any of these providers. The provider is detected automatically from the key:
 
-1. Create an API key at [platform.claude.com](https://platform.claude.com/settings/keys) (a Claude Console account, separate from claude.ai) and add credit to it.
-2. Open **Tənzimləmələr** (Settings) in the app, paste the key and press **Yoxla və saxla**. The key is checked with a tiny request before it is saved.
-3. Optionally pick the model (default: Claude Haiku 5.5, the cheapest) and effort level (default: low).
+| Provider | Key looks like | Get a key |
+|---|---|---|
+| Anthropic (Claude) | `sk-ant-…` | [platform.claude.com](https://platform.claude.com/settings/keys) |
+| OpenAI (ChatGPT) | `sk-…` / `sk-proj-…` | [platform.openai.com](https://platform.openai.com/api-keys) |
+| Google Gemini | `AIza…` | [aistudio.google.com](https://aistudio.google.com/apikey) |
+| OpenRouter | `sk-or-…` | [openrouter.ai](https://openrouter.ai/keys) |
+
+1. Open **Tənzimləmələr** (Settings), paste the key into the single field and press **Saxla**. The key is checked first (free: only the model list is requested).
+2. **Model / Effort**: by default Lexa picks a fast, inexpensive model for your provider (Claude Haiku 5.5, the newest GPT mini, the newest Gemini Flash, or Claude Haiku via OpenRouter) at low effort. Turn on the switch for **manual mode** to type any model your account offers and choose low / medium / high effort.
 
 How it works and what it costs:
 
-- The browser talks **directly** to `api.anthropic.com`; Lexa has no server, so the key never passes through anyone else.
+- The browser talks **directly** to the provider's API; Lexa has no server, so the key never passes through anyone else.
 - The key is stored only in your browser (`localStorage`). Don't save it on a shared computer, and use **Sil** (Remove) when you're done.
-- Usage is billed to your Anthropic account. With Haiku 5.5 at low effort a message costs a small fraction of a cent.
-- Your messages, the number of words you've learned and your 60 most recent words are sent to Anthropic with each request. Nothing else is.
+- Usage is billed to your account with that provider. With the automatic choice a message usually costs a small fraction of a cent.
+- Your messages, the number of words you've learned and your 60 most recent words are sent to the provider with each request. Nothing else is.
 
 ## Good to know
 
-- **Study Friend corrections come from AI** and can occasionally be wrong; switch to a stronger model or medium effort in Settings if you notice that.
+- **Study Friend corrections come from AI** and can occasionally be wrong; switch to manual mode in Settings and pick a stronger model or higher effort if you notice that.
 - **Progress lives only in this browser.** Clearing browser data or opening the app on another device starts from zero; there is no sync.
 - **Translations and word explanations were generated with AI** and have not been fully reviewed by hand. Words with many meanings (like `right` or `set`) only list the main 1–3 meanings, and grammar words such as `the` or `of` get an approximate explanation rather than a translation. If you spot a mistake, please open an issue or a pull request.
 - **Pronunciation depends on your system.** If no English voice is installed (common on Linux), the 🔊 button may stay silent. It works best in Chrome and Edge.
 - **Fonts** are loaded from Google Fonts; without internet the app falls back to system fonts.
 - The list contains the 2,809 NGSL words plus 24 number words from the NGSL-S (spoken) list. All other NGSL-S words are already part of the NGSL.
+
+## Security
+
+- **No server, no stored secrets.** The app is static; API keys are typed by each user and kept only in their own browser.
+- **Content Security Policy** (added to the production build): scripts load only from the site itself, and network requests may go only to the four AI providers. This limits what any injected script could do with a stored key.
+- **No HTML injection.** All text, including AI replies, is rendered by React as plain text (`dangerouslySetInnerHTML` is not used).
+- **Docker image** runs nginx as a non-root user, hides the nginx version and sends `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` and `Permissions-Policy` headers.
+- **CI** pins GitHub Actions to commit SHAs and doesn't keep the checkout token around.
+- Don't save your API key on a shared computer; remove it in Settings when you're done.
 
 ## Contributing
 

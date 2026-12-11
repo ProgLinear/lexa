@@ -1,22 +1,35 @@
-// İstifadəçi tənzimləmələri (API açarı, model). Yalnız bu brauzerdə saxlanır.
+// İstifadəçi tənzimləmələri: API açarı və model/effort. Yalnız bu brauzerdə saxlanır.
 const KEY = 'lexa-settings';
 
-export const MODELS = [
-  { id: 'claude-haiku-5-5', label: 'Claude Haiku 5.5', note: 'Sürətli və ən ucuz (tövsiyə olunur)' },
-  { id: 'claude-sonnet-5-5', label: 'Claude Sonnet 5.5', note: 'Daha dəqiq düzəlişlər, bir qədər bahalı' },
-  { id: 'claude-opus-5-5', label: 'Claude Opus 5.5', note: 'Ən güclü, ən bahalı' },
-];
+// Açarın prefiksinə görə provayder avtomatik tanınır.
+export const PROVIDERS = {
+  anthropic: { name: 'Anthropic (Claude)', hint: 'sk-ant-…', url: 'https://platform.claude.com/settings/keys' },
+  openai: { name: 'OpenAI (ChatGPT)', hint: 'sk-… / sk-proj-…', url: 'https://platform.openai.com/api-keys' },
+  gemini: { name: 'Google Gemini', hint: 'AIza…', url: 'https://aistudio.google.com/apikey' },
+  openrouter: { name: 'OpenRouter', hint: 'sk-or-…', url: 'https://openrouter.ai/keys' },
+};
+
+export function detectProvider(key) {
+  const k = (key || '').trim();
+  if (k.startsWith('sk-ant-')) return 'anthropic';
+  if (k.startsWith('sk-or-')) return 'openrouter';
+  if (k.startsWith('AIza')) return 'gemini';
+  if (k.startsWith('sk-')) return 'openai';
+  return null;
+}
 
 export const EFFORTS = [
-  { id: 'low', label: 'Aşağı', note: 'Ən sürətli, ən az token' },
-  { id: 'medium', label: 'Orta', note: 'Daha diqqətli izahlar' },
+  { id: 'low', label: 'Aşağı' },
+  { id: 'medium', label: 'Orta' },
+  { id: 'high', label: 'Yüksək' },
 ];
 
-const DEFAULTS = { apiKey: '', model: MODELS[0].id, effort: 'low' };
+const DEFAULTS = { apiKey: '', manual: false, choices: {} }; // choices: { [provider]: { model, effort } }
 
 export function loadSettings() {
   try {
-    return { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY)) };
+    const s = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY)) };
+    return { apiKey: s.apiKey || '', manual: Boolean(s.manual), choices: s.choices || {} };
   } catch {
     return { ...DEFAULTS };
   }

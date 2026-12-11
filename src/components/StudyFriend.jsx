@@ -117,7 +117,7 @@ export default function StudyFriend({ completed, onNavigate }) {
       {!hasApiKey() && (
         <div className="friend-setup">
           <strong>Study Friend üçün API açarı lazımdır</strong>
-          <p>Söhbət Claude süni intellekti ilə işləyir. Tənzimləmələrdə öz Anthropic API açarını əlavə et.</p>
+          <p>Söhbət süni intellektlə işləyir. Tənzimləmələrdə öz API açarını əlavə et: Claude, ChatGPT, Gemini və ya OpenRouter.</p>
           <button type="button" className="btn-primary-sm" onClick={() => onNavigate('settings')}>
             Tənzimləmələrə keç
           </button>
