@@ -1,0 +1,151 @@
+# Format: söz | məna :: qeyd ;; məna :: qeyd | English => Azərbaycanca ;; ... | məsləhət
+the|müəyyənlik artikli :: artıq bilinən, konkret bir şeydən danışanda işlənir; Azərbaycan dilində qarşılığı yoxdur|Close the door, please. => Qapını bağla, zəhmət olmasa. ;; The book on the table is mine. => Masanın üstündəki kitab mənimdir.|Ölkə adlarının çoxundan (Azerbaijan, France) əvvəl "the" işlənmir.
+be|olmaq :: am / is / are formalarında indiki zaman üçün;; mövcud olmaq, yerləşmək :: "harada olmaq" mənasında|I am a student. => Mən tələbəyəm. ;; She is at home now. => O, indi evdədir.|Keçmiş zamanda was (tək) və were (cəm) olur.
+and|və :: iki söz və ya cümləni birləşdirir|I like tea and coffee. => Mən çayı və qəhvəni sevirəm. ;; She sat down and opened the book. => O, oturdu və kitabı açdı.|
+of|-ın, -in, -un, -ün :: aidlik bildirir;; -dan, -dən :: hissə və ya miqdar bildirir|the name of the city => şəhərin adı ;; a cup of tea => bir fincan çay|"a lot of", "one of" kimi hazır ifadələrdə çox işlənir.
+to|-a, -ə :: istiqamət bildirir;; -maq, -mək :: feilin məsdər formasında|I go to school every day. => Mən hər gün məktəbə gedirəm. ;; I want to sleep. => Yatmaq istəyirəm.|"too" (həddindən artıq) və "two" (iki) ilə eyni səslənir.
+a|bir :: tək, qeyri-müəyyən bir şeydən danışanda samitlə başlayan sözdən əvvəl|I have a dog. => Mənim bir itim var. ;; She is a doctor. => O, həkimdir.|Saitlə başlayan sözdən əvvəl "an" olur: an apple, an hour.
+in|-da, -də :: yer, şəhər, ölkə;; içində :: bir şeyin daxilində;; -da (zaman) :: ay, il, fəsil|I live in Baku. => Mən Bakıda yaşayıram. ;; The keys are in my bag. => Açarlar çantamdadır.|Zamanda: in May, in 2026, amma on Monday, at 5 o'clock.
+have|malik olmaq, var olmaq :: "mənim ... var";; yemək, içmək :: have breakfast, have tea|I have two brothers. => Mənim iki qardaşım var. ;; Let's have lunch. => Gəl nahar edək.|"have to" = məcbur olmaq: I have to go. => Getməliyəm.
+it|o :: cansız əşya və ya heyvan haqqında;; formal mübtəda :: hava, zaman, məsafə cümlələrində|Where is my phone? It is on the table. => Telefonum haradadır? Masanın üstündədir. ;; It is cold today. => Bu gün soyuqdur.|"it's" = it is; "its" isə "onun" deməkdir.
+you|sən, siz :: həm tək, həm cəm, həm də hörmətli müraciət üçün eynidir|Are you ready? => Hazırsan? ;; I will call you tomorrow. => Sabah sənə zəng edəcəm.|
+he|o (kişi) :: yalnız kişi və ya oğlan haqqında|He is my brother. => O, mənim qardaşımdır. ;; He works in a bank. => O, bankda işləyir.|Qadın üçün "she", əşya üçün "it" işlənir.
+for|üçün :: məqsəd və ya kimsə üçün;; ərzində :: müddət bildirir|This gift is for you. => Bu hədiyyə sənin üçündür. ;; I waited for two hours. => İki saat gözlədim.|
+they|onlar :: insanlar, əşyalar və heyvanlar üçün|They are my friends. => Onlar mənim dostlarımdır. ;; They live near the sea. => Onlar dənizin yanında yaşayırlar.|"their" = onların, "them" = onları.
+not|deyil, yox :: inkar bildirir|I am not tired. => Mən yorğun deyiləm. ;; She does not like fish. => O, balığı sevmir.|Danışıqda qısaldılır: isn't, don't, can't.
+that|o, həmin :: uzaqdakı bir şeyi göstərir;; ki :: iki cümləni birləşdirir|That house is very old. => O ev çox köhnədir. ;; I think that he is right. => Düşünürəm ki, o haqlıdır.|Yaxındakı şey üçün "this" işlənir.
+we|biz :: danışan və onunla olanlar|We are late. => Biz gecikmişik. ;; We play football on Sundays. => Bazar günləri futbol oynayırıq.|
+on|üstündə :: bir səthin üzərində;; -da (gün) :: həftənin günləri və tarixlər|The cup is on the table. => Fincan masanın üstündədir. ;; See you on Friday. => Cümə günü görüşərik.|"turn on" = yandırmaq (işıq, kompüter).
+with|ilə :: birlikdə;; ilə (alət) :: bir şeyin köməyi ilə|I live with my parents. => Mən valideynlərimlə yaşayıram. ;; Write with a pen. => Qələmlə yaz.|
+this|bu :: yaxındakı bir şeyi göstərir|This is my room. => Bu, mənim otağımdır. ;; I am busy this week. => Bu həftə məşğulam.|Cəmi "these" olur: these books.
+I|mən :: həmişə böyük hərflə yazılır|I am from Azerbaijan. => Mən Azərbaycandanam. ;; I don't know. => Bilmirəm.|"me" = məni, mənə; "my" = mənim.
+do|etmək :: bir işi görmək;; köməkçi feil :: sual və inkar cümlələrində|I do my homework every evening. => Hər axşam ev tapşırığımı edirəm. ;; Do you speak English? => İngiliscə danışırsan?|"make" bir şey düzəltmək, "do" isə bir iş görməkdir: make a cake, do homework.
+as|kimi :: müqayisədə və ya rolda;; olaraq :: vəzifə, funksiya|He works as a teacher. => O, müəllim kimi işləyir. ;; She is as tall as her mother. => O, anası qədər hündürdür.|"as ... as" = "... qədər".
+at|-da, -də :: konkret yer nöqtəsi;; -da (saat) :: dəqiq vaxt|I am at work. => Mən işdəyəm. ;; The film starts at 8. => Film saat 8-də başlayır.|at home, at school, at night hazır ifadələrdir.
+she|o (qadın) :: qadın və ya qız haqqında|She is my sister. => O, mənim bacımdır. ;; She speaks three languages. => O, üç dil bilir.|"her" = onu, onun (qadın).
+but|amma, lakin :: zidd fikir bildirir|I am tired, but I am happy. => Yorğunam, amma xoşbəxtəm. ;; It is small but comfortable. => Kiçikdir, amma rahatdır.|
+from|-dan, -dən :: başlanğıc nöqtəsi, mənşə|I am from Ganja. => Mən Gəncədənam. ;; I work from 9 to 5. => Saat 9-dan 5-ə qədər işləyirəm.|
+by|tərəfindən :: işi kimin gördüyünü bildirir;; yanında :: yaxınlıq;; ilə :: nəqliyyat vasitəsi|This book was written by a famous writer. => Bu kitab məşhur bir yazıçı tərəfindən yazılıb. ;; I go to work by bus. => İşə avtobusla gedirəm.|"by Friday" = cüməyə qədər (son tarix).
+will|-acaq, -əcək :: gələcək zaman;; iradə :: isim kimi|I will call you later. => Sənə sonra zəng edəcəyəm. ;; It will rain tomorrow. => Sabah yağış yağacaq.|Danışıqda qısalır: I'll, you'll, won't (will not).
+or|və ya, yoxsa :: seçim bildirir|Tea or coffee? => Çay, yoxsa qəhvə? ;; You can call or write. => Zəng edə və ya yaza bilərsən.|
+say|demək :: sözləri dilə gətirmək|What did you say? => Nə dedin? ;; She said that she was tired. => O, yorğun olduğunu dedi.|"say" sözü deyir, "tell" isə kiməsə deyir: tell me, say something.
+go|getmək :: bir yerə hərəkət etmək|I go to the gym on Mondays. => Bazar ertəsi idman zalına gedirəm. ;; Let's go home. => Gəl evə gedək.|Keçmiş forması "went" olur.
+so|belə, o qədər :: dərəcə bildirir;; buna görə :: nəticə bildirir|I am so happy! => Mən o qədər xoşbəxtəm ki! ;; It was late, so I went home. => Gec idi, buna görə evə getdim.|"I think so" = Elə düşünürəm.
+all|hamısı, bütün :: tam miqdar|All my friends came. => Bütün dostlarım gəldi. ;; I ate all the cake. => Tortun hamısını yedim.|
+if|əgər :: şərt bildirir|If it rains, we will stay home. => Əgər yağış yağsa, evdə qalacağıq. ;; Call me if you need help. => Köməyə ehtiyacın olsa, mənə zəng et.|
+one|bir :: rəqəm;; biri :: təkrar olmasın deyə əvəzlik kimi|I have one sister. => Mənim bir bacım var. ;; I don't like this shirt, I want the blue one. => Bu köynəyi bəyənmirəm, mavisini istəyirəm.|
+would|-ardı, -ərdi :: şərt və ehtimal;; nəzakətli xahiş :: "would you...?"|I would help you if I could. => Bacarsaydım, sənə kömək edərdim. ;; Would you like some tea? => Bir az çay istəyərdiniz?|"I'd like" = istərdim, "I want"-dan daha nəzakətlidir.
+about|haqqında :: mövzu bildirir;; təxminən :: miqdar və vaxtda|This film is about love. => Bu film sevgi haqqındadır. ;; It takes about an hour. => Təxminən bir saat çəkir.|
+can|bilmək, bacarmaq :: qabiliyyət;; olar :: icazə|I can swim. => Mən üzə bilirəm. ;; Can I sit here? => Burada otura bilərəm?|İnkarı "cannot" və ya "can't" olur.
+which|hansı :: seçim sualı;; hansı ki :: əlaqə bildirən söz|Which color do you like? => Hansı rəngi bəyənirsən? ;; The car which I bought is red. => Aldığım maşın qırmızıdır.|
+there|orada :: yer bildirir;; var :: "there is / there are" quruluşunda|Put the bag over there. => Çantanı oraya qoy. ;; There is a cat in the garden. => Bağda bir pişik var.|"their" (onların) ilə eyni səslənir.
+know|bilmək :: məlumatı olmaq;; tanımaq :: bir insanı tanımaq|I know the answer. => Cavabı bilirəm. ;; Do you know my brother? => Qardaşımı tanıyırsan?|"k" hərfi oxunmur: /noʊ/.
+more|daha çox :: miqdar;; daha :: sifətlərin müqayisə formasında|I need more time. => Mənə daha çox vaxt lazımdır. ;; This book is more interesting. => Bu kitab daha maraqlıdır.|Qısa sifətlərdə "-er" işlənir: bigger, faster.
+get|əldə etmək, almaq :: bir şey qazanmaq və ya almaq;; olmaq :: vəziyyət dəyişməsi;; çatmaq :: bir yerə gəlmək|I got a letter today. => Bu gün məktub aldım. ;; It's getting dark. => Hava qaralır.|Çox mənalı sözdür: get up (qalxmaq), get on (minmək).
+who|kim :: sual;; hansı ki :: insanlar haqqında əlaqə bildirən söz|Who is that man? => O kişi kimdir? ;; The girl who lives next door is a nurse. => Qonşuda yaşayan qız tibb bacısıdır.|
+like|bəyənmək, xoşlamaq :: feil kimi;; kimi :: oxşarlıq bildirir|I like music. => Musiqini bəyənirəm. ;; She looks like her mother. => O, anasına oxşayır.|"What is it like?" = O necədir?
+when|nə vaxt :: sual;; -anda, -əndə :: zaman bildirir|When is your birthday? => Ad günün nə vaxtdır? ;; Call me when you arrive. => Çatanda mənə zəng et.|
+think|düşünmək :: fikirləşmək;; hesab etmək :: fikir bildirmək|I'm thinking about my exam. => İmtahanım haqqında düşünürəm. ;; I think it's a good idea. => Məncə, bu yaxşı fikirdir.|Keçmiş forması "thought" olur.
+make|düzəltmək, hazırlamaq :: bir şey yaratmaq;; məcbur etmək :: kimisə bir şey etdirmək|She makes great pizza. => O, əla pizza hazırlayır. ;; Don't make me laugh. => Məni güldürmə.|make a decision, make a mistake, make money hazır ifadələrdir.
+time|vaxt, zaman :: ümumi vaxt;; dəfə :: təkrar sayı|What time is it? => Saat neçədir? ;; I have been there three times. => Orada üç dəfə olmuşam.|"on time" = vaxtında.
+see|görmək :: gözlə;; başa düşmək :: "I see" ifadəsində|I can see the sea from my window. => Pəncərəmdən dənizi görə bilirəm. ;; I see what you mean. => Nə demək istədiyini başa düşürəm.|"See you!" = Görüşərik!
+what|nə :: sual;; hansı :: isimdən əvvəl|What is your name? => Adın nədir? ;; What time do you wake up? => Saat neçədə oyanırsan?|
+up|yuxarı :: istiqamət;; tamamilə :: bəzi feillərlə|Look up! => Yuxarı bax! ;; Please stand up. => Zəhmət olmasa, ayağa qalxın.|"What's up?" = Necəsən? / Nə var nə yox?
+some|bir qədər, bir az :: qeyri-müəyyən miqdar;; bəzi :: hamısı yox|Would you like some water? => Bir az su istərdin? ;; Some people like winter. => Bəzi insanlar qışı sevir.|Sual və inkarda adətən "any" işlənir.
+other|başqa, digər :: fərqli olanı bildirir|Do you have other questions? => Başqa sualın var? ;; The other students left. => Digər tələbələr getdi.|"each other" = bir-birini.
+out|çöldə, çölə :: içəridən kənara|Let's go out tonight. => Gəl bu axşam çölə çıxaq. ;; She is out at the moment. => O, hazırda yerində yoxdur.|"out of" = -dan çıxmaq; "out of milk" = süd qurtarıb.
+good|yaxşı :: keyfiyyət;; bacarıqlı :: "good at" ifadəsində|This is a good book. => Bu, yaxşı kitabdır. ;; She is good at math. => O, riyaziyyatda yaxşıdır.|Zərf forması "well" olur: She sings well.
+people|insanlar, adamlar :: "person" sözünün cəmi|Many people live in this city. => Bu şəhərdə çox insan yaşayır. ;; People are friendly here. => Burada insanlar mehribandır.|"peoples" yalnız "xalqlar" mənasında işlənir.
+year|il :: 12 ay;; yaş :: "years old" ifadəsində|I was born in 2005. This year I am twenty. => 2005-ci ildə doğulmuşam. Bu il iyirmi yaşım var. ;; He is ten years old. => O, on yaşındadır.|
+take|götürmək :: əllə almaq;; aparmaq :: bir yerə daşımaq;; çəkmək (vaxt) :: müddət|Take your umbrella. => Çətirini götür. ;; It takes 20 minutes to get there. => Ora getmək 20 dəqiqə çəkir.|take a photo, take a shower, take a bus hazır ifadələrdir.
+no|xeyr, yox :: inkar cavab;; heç bir :: isimdən əvvəl|No, thank you. => Xeyr, təşəkkür edirəm. ;; There is no milk. => Heç süd yoxdur.|
+well|yaxşı :: "good" sözünün zərf forması;; yaxşı, deməli :: danışıqda söz başlanğıcı;; quyu :: isim kimi|She speaks English well. => O, ingiliscə yaxşı danışır. ;; Well, I don't know. => Yaxşı, bilmirəm.|"I'm well" = Yaxşıyam (sağlamlıq).
+because|çünki :: səbəb bildirir|I stayed home because I was sick. => Evdə qaldım, çünki xəstə idim. ;; I like her because she is kind. => Onu bəyənirəm, çünki mehribandır.|"because of" isimdən əvvəl işlənir: because of the rain.
+very|çox :: sifət və zərfi gücləndirir|It is very hot today. => Bu gün çox istidir. ;; Thank you very much. => Çox sağ ol.|"çox" miqdar mənasında "very" yox, "much / many" işlənir.
+just|sadəcə, yalnız :: məhdudluq;; indicə :: yaxın keçmiş|I just want to sleep. => Sadəcə yatmaq istəyirəm. ;; He has just left. => O, indicə getdi.|
+come|gəlmək :: danışana tərəf hərəkət|Come here, please. => Bura gəl, zəhmət olmasa. ;; She came home late. => O, evə gec gəldi.|Keçmiş forması "came" olur.
+could|bilərdi, bacardı :: "can" feilinin keçmişi;; nəzakətli xahiş :: "could you...?"|I could swim when I was five. => Beş yaşımda üzə bilirdim. ;; Could you help me? => Mənə kömək edə bilərsiniz?|"l" hərfi oxunmur: /kʊd/.
+work|işləmək :: işdə olmaq;; işləmək (cihaz) :: düzgün fəaliyyət göstərmək;; iş :: isim kimi|I work in a hospital. => Xəstəxanada işləyirəm. ;; My phone doesn't work. => Telefonum işləmir.|"work" sayılmayan isimdir: a job, amma "a work" deyilmir.
+use|istifadə etmək :: bir şeydən faydalanmaq|Can I use your pen? => Qələmindən istifadə edə bilərəm? ;; We use computers every day. => Hər gün kompüterdən istifadə edirik.|"used to" = keçmişdə vərdiş: I used to smoke.
+than|-dan, -dən :: müqayisədə|He is taller than me. => O, məndən hündürdür. ;; Tea is cheaper than coffee. => Çay qəhvədən ucuzdur.|"then" (sonra) ilə qarışdırmayın.
+now|indi :: hazırkı an|I am busy now. => İndi məşğulam. ;; Do it now! => İndi et!|"right now" = elə indi.
+then|sonra :: ardıcıllıq;; o zaman :: keçmişdə həmin vaxt|First wash your hands, then eat. => Əvvəl əllərini yu, sonra ye. ;; I was a child then. => O zaman uşaq idim.|"than" (müqayisə) ilə qarışdırmayın.
+also|həmçinin, də :: əlavə məlumat|I speak English and also Russian. => İngiliscə, həmçinin rusca danışıram. ;; She is also a teacher. => O da müəllimdir.|Adətən feildən əvvəl gəlir.
+into|içinə :: içəriyə doğru hərəkət|She went into the room. => O, otağa girdi. ;; Put the milk into the fridge. => Südü soyuducuya qoy.|"in" yer, "into" hərəkət bildirir.
+only|yalnız, ancaq :: məhdudluq;; tək :: sifət kimi|I have only five manats. => Məndə cəmi beş manat var. ;; She is an only child. => O, ailənin tək övladıdır.|
+look|baxmaq :: diqqətlə görmək;; görünmək :: "look + sifət"|Look at this picture. => Bu şəklə bax. ;; You look tired. => Yorğun görünürsən.|"look for" = axtarmaq, "look after" = qayğısına qalmaq.
+want|istəmək :: arzulamaq|I want a new phone. => Yeni telefon istəyirəm. ;; Do you want to come? => Gəlmək istəyirsən?|"would like" daha nəzakətlidir.
+give|vermək :: bir şeyi kiməsə təqdim etmək|Give me your hand. => Əlini ver. ;; He gave her flowers. => O, ona gül verdi.|Keçmiş forması "gave" olur.
+first|birinci, ilk :: sıra;; əvvəlcə :: zərf kimi|This is my first visit to London. => Bu, mənim Londona ilk səfərimdir. ;; First, read the question. => Əvvəlcə sualı oxu.|"at first" = əvvəlcə (sonra dəyişən vəziyyət).
+new|yeni :: təzə, köhnə olmayan|I bought a new car. => Yeni maşın aldım. ;; She is new here. => O, burada yenidir.|
+way|yol :: istiqamət;; üsul :: bir şeyi etmə tərzi|Which way is the station? => Stansiya hansı tərəfdədir? ;; This is the best way to learn. => Öyrənməyin ən yaxşı üsulu budur.|"by the way" = yeri gəlmişkən.
+find|tapmaq :: axtarıb əldə etmək;; hesab etmək :: fikir bildirmək|I can't find my keys. => Açarlarımı tapa bilmirəm. ;; I find this book interesting. => Bu kitabı maraqlı hesab edirəm.|Keçmiş forması "found" olur. "find out" = öyrənmək.
+over|üstündən, üzərindən :: yer;; bitmiş :: hadisənin sonu;; çox :: miqdarda|The plane flew over the city. => Təyyarə şəhərin üstündən uçdu. ;; The game is over. => Oyun bitdi.|"over 100" = 100-dən çox.
+any|hər hansı :: sual və inkarda;; istənilən :: təsdiq cümləsində|Do you have any questions? => Hər hansı sualın var? ;; I don't have any money. => Heç pulum yoxdur.|
+after|sonra :: zaman|Let's meet after work. => İşdən sonra görüşək. ;; After dinner, we watched TV. => Şam yeməyindən sonra televizora baxdıq.|
+day|gün :: 24 saat;; gündüz :: gecənin əksi|I study every day. => Hər gün dərs oxuyuram. ;; Have a nice day! => Gününüz xoş keçsin!|"the day after tomorrow" = birigün.
+where|harada, hara :: yer sualı|Where do you live? => Harada yaşayırsan? ;; Where are you going? => Hara gedirsən?|
+thing|şey :: əşya;; iş, məsələ :: mücərrəd mənada|What is that thing? => O şey nədir? ;; I have many things to do. => Görəcək çox işim var.|
+most|ən çox :: miqdar;; ən :: uzun sifətlərin üstünlük dərəcəsi|Most people like music. => İnsanların çoxu musiqini sevir. ;; This is the most beautiful place. => Bura ən gözəl yerdir.|
+should|-malı, -məli :: məsləhət və ya öhdəlik|You should see a doctor. => Həkimə getməlisən. ;; We should go now. => İndi getməliyik.|"must"-dan daha yumşaqdır.
+need|ehtiyac duymaq, lazım olmaq :: zəruri olmaq|I need your help. => Mənə sənin köməyin lazımdır. ;; You need to sleep more. => Daha çox yatmalısan.|
+much|çox :: sayılmayan isimlərlə|I don't have much time. => Çox vaxtım yoxdur. ;; How much is it? => Bu neçəyədir?|Sayılan isimlərlə "many" işlənir.
+right|düzgün, doğru :: səhv olmayan;; sağ :: istiqamət;; hüquq :: isim kimi|You are right. => Sən haqlısan. ;; Turn right at the corner. => Küncdə sağa dön.|"right now" = elə indi.
+how|necə :: üsul və vəziyyət sualı|How are you? => Necəsən? ;; How do you say this in English? => Bunu ingiliscə necə deyirlər?|How much / how many = nə qədər; how old = neçə yaş.
+back|geri :: əvvəlki yerə;; arxa, kürək :: isim kimi|I'll be back soon. => Tezliklə qayıdacağam. ;; My back hurts. => Belim ağrıyır.|
+mean|nəzərdə tutmaq, demək istəmək :: niyyət;; mənası olmaq :: söz və işarə üçün|What do you mean? => Nə demək istəyirsən? ;; What does this word mean? => Bu sözün mənası nədir?|Sifət kimi "mean" = xəsis, pis.
+even|hətta :: gözlənilməzliyi vurğulayır|Even children know this. => Hətta uşaqlar da bunu bilir. ;; It's even colder today. => Bu gün daha da soyuqdur.|"even number" = cüt ədəd.
+may|ola bilər :: ehtimal;; olar :: rəsmi icazə|It may rain later. => Sonra yağış yağa bilər. ;; May I come in? => Girə bilərəm?|"May" böyük hərflə ay adıdır: may.
+here|burada, bura :: yaxın yer|Come here. => Bura gəl. ;; I live here. => Mən burada yaşayıram.|"Here you are" = Buyurun (bir şey verəndə).
+many|çox :: sayılan isimlərlə|I have many friends. => Çoxlu dostum var. ;; How many books do you have? => Neçə kitabın var?|Sayılmayan isimlərlə "much" işlənir.
+such|belə, elə :: dərəcəni gücləndirir|It was such a nice day. => Elə gözəl gün idi ki. ;; I have never seen such a big dog. => Heç vaxt belə böyük it görməmişəm.|"such as" = məsələn, kimi.
+last|sonuncu, axırıncı :: sıra;; keçən :: zaman;; davam etmək :: feil kimi|This is the last question. => Bu, sonuncu sualdır. ;; I saw him last week. => Onu keçən həftə gördüm.|"at last" = nəhayət.
+child|uşaq :: kiçik yaşlı insan;; övlad :: valideynə görə|The child is sleeping. => Uşaq yatır. ;; They have three children. => Onların üç övladı var.|Cəmi qeyri-adidir: children.
+tell|demək, söyləmək :: kiməsə məlumat vermək;; danışmaq :: hekayə və s.|Tell me your name. => Adını mənə de. ;; Grandma told us a story. => Nənəm bizə nağıl danışdı.|"tell" sonra adətən kimə deyildiyi gəlir: tell me, tell him.
+really|həqiqətən :: doğruluğu vurğulayır;; çox :: gücləndirici|I really like this song. => Bu mahnını həqiqətən bəyənirəm. ;; Really? => Doğrudan?|
+call|zəng etmək :: telefonla;; çağırmaq, adlandırmaq :: ad vermək|I'll call you tonight. => Bu axşam sənə zəng edəcəm. ;; We call him Sasha. => Biz onu Saşa çağırırıq.|
+before|əvvəl :: zaman;; qabaqcadan :: zərf kimi|Wash your hands before eating. => Yeməkdən əvvəl əllərini yu. ;; I have seen this film before. => Bu filmi əvvəl görmüşəm.|
+company|şirkət :: biznes təşkilatı;; yoldaşlıq :: başqasının yanında olmaq|She works for a big company. => O, böyük bir şirkətdə işləyir. ;; I enjoy your company. => Səninlə vaxt keçirməkdən zövq alıram.|
+through|içindən, arasından :: bir tərəfdən o biri tərəfə;; vasitəsilə :: üsul|We walked through the park. => Parkın içindən keçdik. ;; I found this job through a friend. => Bu işi bir dost vasitəsilə tapdım.|"th" səsi dil ucu dişlər arasında deyilir.
+down|aşağı :: istiqamət|Sit down, please. => Oturun, zəhmət olmasa. ;; She walked down the stairs. => O, pilləkənlə aşağı düşdü.|"feel down" = kefi olmamaq.
+show|göstərmək :: başqasına nümayiş etdirmək;; şou, veriliş :: isim kimi|Show me your photos. => Mənə şəkillərini göstər. ;; I watch this show every week. => Bu verilişə hər həftə baxıram.|
+life|həyat :: yaşamaq;; həyat tərzi :: gündəlik yaşayış|Life is beautiful. => Həyat gözəldir. ;; City life is very busy. => Şəhər həyatı çox sıxdır.|Cəmi "lives" olur.
+man|kişi :: yetkin kişi;; insan :: ümumi mənada (köhnəlmiş)|That man is my teacher. => O kişi mənim müəllimimdir. ;; There are two men at the door. => Qapıda iki kişi var.|Cəmi qeyri-adidir: men.
+change|dəyişmək :: fərqli olmaq və ya etmək;; dəyişiklik :: isim kimi;; xırda pul :: qalıq|The weather changes quickly here. => Burada hava tez dəyişir. ;; Keep the change. => Qalığı saxlayın.|
+place|yer :: məkan;; qoymaq :: feil kimi|This is a nice place. => Bura gözəl yerdir. ;; Let's meet at my place. => Gəl məndə görüşək.|"take place" = baş vermək.
+long|uzun :: ölçü;; uzun müddət :: zaman|She has long hair. => Onun uzun saçı var. ;; I waited a long time. => Uzun müddət gözlədim.|"How long?" = Nə qədər (vaxt / uzunluq)?
+between|arasında :: iki şeyin ortasında|The bank is between the school and the park. => Bank məktəblə parkın arasındadır. ;; Come between 2 and 4. => Saat 2 ilə 4 arasında gəl.|İkidən çox şey üçün çox vaxt "among" işlənir.
+feel|hiss etmək :: emosiya və ya fiziki vəziyyət;; toxunub hiss etmək :: əllə|I feel happy today. => Bu gün özümü xoşbəxt hiss edirəm. ;; How do you feel? => Özünü necə hiss edirsən?|Keçmiş forması "felt" olur.
+too|həm də, da :: cümlənin sonunda;; həddindən artıq, çox :: sifətdən əvvəl|I like it too. => Mən də bunu bəyənirəm. ;; This coffee is too hot. => Bu qəhvə çox istidir.|"too" mənfi çalarlıdır: too expensive = (almaq üçün) çox bahalı.
+still|hələ də :: davam edən vəziyyət;; hərəkətsiz :: sifət kimi|I still live with my parents. => Hələ də valideynlərimlə yaşayıram. ;; Please stand still. => Zəhmət olmasa, tərpənmə.|
+problem|problem, çətinlik :: həll tələb edən vəziyyət|We have a problem. => Bir problemimiz var. ;; No problem! => Problem deyil!|
+write|yazmaq :: mətn yaratmaq|Write your name here. => Adını bura yaz. ;; She writes books for children. => O, uşaqlar üçün kitab yazır.|"w" hərfi oxunmur. Keçmiş forması "wrote" olur.
+same|eyni :: fərqsiz|We are the same age. => Biz eyni yaşdayıq. ;; I have the same phone. => Məndə eyni telefon var.|Həmişə "the" ilə işlənir: the same.
+lot|çox :: "a lot (of)" ifadəsində|I have a lot of work. => Çoxlu işim var. ;; Thanks a lot! => Çox sağ ol!|Danışıqda "lots of" da deyilir.
+great|əla, möhtəşəm :: çox yaxşı;; böyük :: ölçü və əhəmiyyət|That's a great idea! => Əla fikirdir! ;; He was a great writer. => O, böyük yazıçı idi.|
+try|cəhd etmək :: sınamaq;; dadına baxmaq :: yemək|I'll try to come early. => Tez gəlməyə çalışacağam. ;; Try this cake. => Bu tortun dadına bax.|"try on" = geyinib yoxlamaq (paltar).
+leave|tərk etmək, getmək :: bir yerdən çıxmaq;; qoyub getmək :: bir şeyi yerində saxlamaq|The train leaves at 6. => Qatar saat 6-da yola düşür. ;; I left my phone at home. => Telefonumu evdə qoymuşam.|Keçmiş forması "left" olur.
+number|rəqəm, nömrə :: say;; say :: miqdar|What is your phone number? => Telefon nömrən neçədir? ;; A large number of people came. => Çoxlu insan gəldi.|
+both|hər ikisi :: iki şeyin ikisi də|Both my parents are teachers. => Hər iki valideynim müəllimdir. ;; I like both of them. => Onların hər ikisini bəyənirəm.|"both ... and" = həm ..., həm də.
+own|öz :: sahiblik;; sahib olmaq :: feil kimi|I have my own room. => Mənim öz otağım var. ;; Who owns this car? => Bu maşın kimindir?|"on my own" = təkbaşına.
+part|hissə :: bütövün bir parçası;; rol :: tamaşada|This is the best part of the film. => Bu, filmin ən yaxşı hissəsidir. ;; She took part in the game. => O, oyunda iştirak etdi.|"take part in" = iştirak etmək.
+point|məqam, fikir :: əsas mətləb;; nöqtə :: işarə;; göstərmək :: barmaqla|That's a good point. => Bu, yaxşı fikirdir. ;; Don't point at people. => İnsanlara barmaqla işarə etmə.|"What's the point?" = Bunun nə mənası var?
+little|kiçik :: ölçü;; az :: sayılmayan isimlərlə|She has a little dog. => Onun kiçik bir iti var. ;; I speak a little English. => Bir az ingiliscə danışıram.|"a little" = bir az (müsbət), "little" = demək olar ki, heç (mənfi).
+help|kömək etmək :: dəstək olmaq;; kömək :: isim kimi|Can you help me? => Mənə kömək edə bilərsən? ;; Thank you for your help. => Köməyin üçün sağ ol.|"Help!" = İmdad!
+ask|soruşmaq :: sual vermək;; xahiş etmək :: bir şey istəmək|Can I ask a question? => Sual verə bilərəm? ;; She asked me to wait. => O, məndən gözləməyimi xahiş etdi.|"ask for" = bir şey istəmək: ask for help.
+meet|görüşmək :: əvvəlcədən razılaşıb;; tanış olmaq :: ilk dəfə|Let's meet tomorrow. => Sabah görüşək. ;; Nice to meet you. => Tanış olduğuma şadam.|Keçmiş forması "met" olur.
+start|başlamaq :: bir işə başlamaq;; başlanğıc :: isim kimi|The lesson starts at nine. => Dərs saat doqquzda başlayır. ;; Let's start! => Başlayaq!|"begin" ilə eyni mənadadır, "start" daha danışıq dilidir.
+talk|danışmaq :: söhbət etmək;; söhbət, çıxış :: isim kimi|We talked for hours. => Saatlarla danışdıq. ;; Can we talk? => Danışa bilərik?|"talk to / with" = biri ilə danışmaq. "l" oxunmur: /tɔːk/.
+something|nəsə, bir şey :: qeyri-müəyyən şey|I want to tell you something. => Sənə bir şey demək istəyirəm. ;; Would you like something to drink? => İçməyə bir şey istəyərsən?|Sual və inkarda "anything" işlənir.
+put|qoymaq :: bir şeyi bir yerə yerləşdirmək|Put the book on the shelf. => Kitabı rəfə qoy. ;; Where did you put my glasses? => Eynəyimi hara qoydun?|Formaları dəyişmir: put - put - put.
+another|başqa, digər :: fərqli biri;; daha bir :: əlavə|Can I have another cup of tea? => Daha bir fincan çay ala bilərəm? ;; Let's try another way. => Başqa yolu yoxlayaq.|Yalnız tək isimlərlə işlənir.
+become|olmaq, çevrilmək :: dəyişib bir hala gəlmək|She became a doctor. => O, həkim oldu. ;; It is becoming cold. => Hava soyuyur.|Keçmiş forması "became" olur.
+interest|maraq :: bir şeyə həvəs;; faiz :: bankda|I have an interest in history. => Tarixə marağım var. ;; The bank pays 5% interest. => Bank 5% faiz verir.|"interested in" = bir şeylə maraqlanan.
+country|ölkə :: dövlət;; kənd yeri :: şəhərdən kənar|Azerbaijan is a beautiful country. => Azərbaycan gözəl ölkədir. ;; They live in the country. => Onlar kənd yerində yaşayırlar.|
+old|qoca, yaşlı :: insanlar üçün;; köhnə :: əşyalar üçün|My grandfather is very old. => Babam çox yaşlıdır. ;; This is an old house. => Bu, köhnə evdir.|"How old are you?" = Neçə yaşın var?
+each|hər biri :: ayrı-ayrılıqda|Each student has a book. => Hər tələbənin bir kitabı var. ;; The tickets cost ten manats each. => Biletlərin hər biri on manatdır.|"each other" = bir-birini.
+school|məktəb :: təhsil müəssisəsi|My children go to school by bus. => Uşaqlarım məktəbə avtobusla gedir. ;; School starts in September. => Məktəb sentyabrda başlayır.|"at school" = məktəbdə (dərsdə).
+late|gec :: gözləniləndən sonra;; mərhum :: rəsmi dildə|Sorry, I'm late. => Bağışlayın, gecikdim. ;; We stayed up late. => Gec yatdıq.|"lately" = son vaxtlar (gec yox!).
+high|hündür, yüksək :: ölçü və səviyyə|The mountain is very high. => Dağ çox hündürdür. ;; Prices are high this year. => Bu il qiymətlər yüksəkdir.|İnsanın boyu üçün "tall" işlənir. "gh" oxunmur.
+different|fərqli :: eyni olmayan|We have different opinions. => Bizim fikirlərimiz fərqlidir. ;; This city is different from my hometown. => Bu şəhər doğma şəhərimdən fərqlidir.|"different from" düzgün ifadədir.
+off|söndürülmüş :: cihazlar üçün;; uzaqlaşma :: bir yerdən ayrılmaq;; endirim :: qiymətdə|Turn off the light. => İşığı söndür. ;; Get off the bus here. => Avtobusdan burada düş. ;; 20% off => 20% endirim|"day off" = istirahət günü.

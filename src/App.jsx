@@ -3,11 +3,16 @@ import Sidebar from './components/Sidebar.jsx';
 import Path from './components/Path.jsx';
 import Lesson from './components/Lesson.jsx';
 import Dictionary from './components/Dictionary.jsx';
+import StudyFriend from './components/StudyFriend.jsx';
+import Settings from './components/Settings.jsx';
+import About from './components/About.jsx';
 import { lessons } from './lib/lessons.js';
 import { loadProgress, saveProgress, loadMarks, saveMarks } from './lib/progress.js';
 
 // Səhifə URL-in hash hissəsində saxlanır ki, yeniləyəndə itməsin (#/lugat).
-const viewFromHash = () => (location.hash === '#/lugat' ? 'dictionary' : 'learn');
+const ROUTES = { learn: '#/', dictionary: '#/lugat', friend: '#/study-friend', settings: '#/tenzimlemeler', about: '#/haqqinda' };
+const viewFromHash = () =>
+  Object.keys(ROUTES).find((v) => ROUTES[v] === location.hash && v !== 'learn') || 'learn';
 
 export default function App() {
   const [view, setView] = useState(viewFromHash);
@@ -23,7 +28,7 @@ export default function App() {
   }, []);
 
   function navigate(next) {
-    location.hash = next === 'dictionary' ? '#/lugat' : '#/';
+    location.hash = ROUTES[next];
     setView(next);
   }
 
@@ -52,11 +57,13 @@ export default function App() {
     <div className="app">
       <Sidebar view={view} onNavigate={navigate} completed={completed} />
       <main className="main">
-        {view === 'learn' ? (
+        {view === 'learn' && (
           <Path completed={completed} justDone={justDone} marks={marks} onOpen={setOpenIndex} />
-        ) : (
-          <Dictionary marks={marks} onMark={setMark} completed={completed} />
         )}
+        {view === 'dictionary' && <Dictionary marks={marks} onMark={setMark} completed={completed} />}
+        {view === 'friend' && <StudyFriend completed={completed} onNavigate={navigate} />}
+        {view === 'settings' && <Settings />}
+        {view === 'about' && <About />}
       </main>
       {openIndex !== null && (
         <Lesson

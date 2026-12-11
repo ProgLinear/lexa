@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { speak } from '../lib/speak.js';
+import Explain from './Explain.jsx';
 
 export default function Lesson({ lesson, isReview, marks, onMark, onClose, onFinish }) {
   const total = lesson.words.length;
@@ -104,6 +105,7 @@ export default function Lesson({ lesson, isReview, marks, onMark, onClose, onFin
             >
               {revealed ? word.az : 'Tərcüməni görmək üçün bas'}
             </button>
+            <Explain word={word} />
           </div>
         </div>
       ) : (
