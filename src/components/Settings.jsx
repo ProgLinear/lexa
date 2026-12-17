@@ -1,12 +1,14 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { EFFORTS, PROVIDERS, detectProvider, loadSettings, saveSettings } from '../lib/settings.js';
 import { autoChoice, errorMessage, listModels, testKey } from '../lib/ai.js';
+import { exportBackup, mergeImport, parseBackup, wordsOnly } from '../lib/mywords.js';
+import Modal from './Modal.jsx';
 
 function mask(key) {
   return key.length > 14 ? `${key.slice(0, 8)}…${key.slice(-4)}` : '••••';
 }
 
-export default function Settings() {
+export default function Settings({ myWords, onMyWordsChange }) {
   const [settings, setSettings] = useState(loadSettings);
   const [draft, setDraft] = useState('');
   const [status, setStatus] = useState(null); // { type: 'ok' | 'err' | 'busy', text }
@@ -178,6 +180,113 @@ export default function Settings() {
       <p className="settings-foot">
         Açar yalnız bu brauzerdə saxlanır və birbaşa seçilmiş AI provayderinə göndərilir. Ödəniş sənin hesabından çıxılır.
       </p>
+
+      <MyWordsBackup words={myWords} onChange={onMyWordsChange} />
     </div>
+  );
+}
+
+// "Sözlərim" üçün ixrac / idxal / təmizləmə.
+function MyWordsBackup({ words, onChange }) {
+  const [status, setStatus] = useState(null); // { type: 'ok' | 'err', text }
+  const [incoming, setIncoming] = useState(null); // idxal ediləcək siyahı
+  const [confirmClear, setConfirmClear] = useState(false);
+  const fileRef = useRef(null);
+  const clearTimer = useRef(null);
+  const count = wordsOnly(words).length;
+
+  useEffect(() => () => clearTimeout(clearTimer.current), []);
+
+  function exportWords() {
+    if (count === 0) {
+      setStatus({ type: 'err', text: 'Sözlərim boşdur: ixrac ediləcək söz yoxdur.' });
+      return;
+    }
+    const blob = new Blob([JSON.stringify(exportBackup(words), null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `lexa-sozlerim-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    setStatus({ type: 'ok', text: `${count} söz ixrac edildi.` });
+  }
+
+  async function onFile(e) {
+    const file = e.target.files?.[0];
+    e.target.value = ''; // eyni faylı yenidən seçmək olsun
+    if (!file) return;
+    try {
+      const list = parseBackup(await file.text());
+      if (wordsOnly(list).length === 0) throw new Error('empty');
+      setStatus(null);
+      setIncoming(list);
+    } catch {
+      setStatus({ type: 'err', text: 'Faylda söz tapılmadı və ya format yanlışdır.' });
+    }
+  }
+
+  function confirmImport(mode) {
+    const next = mergeImport(words, incoming, mode);
+    onChange(next);
+    setIncoming(null);
+    setStatus({ type: 'ok', text: `İdxal edildi. İndi Sözlərimdə ${wordsOnly(next).length} söz var.` });
+  }
+
+  function clear() {
+    clearTimeout(clearTimer.current);
+    if (!confirmClear) {
+      setConfirmClear(true);
+      clearTimer.current = setTimeout(() => setConfirmClear(false), 2500);
+      return;
+    }
+    setConfirmClear(false);
+    onChange([]);
+    setStatus({ type: 'ok', text: 'Sözlərim təmizləndi.' });
+  }
+
+  return (
+    <section className="settings-card mw-backup">
+      <h2>Sözlərim</h2>
+      <p className="toggle-sub">
+        {count} söz. Yedək .json faylı kimi saxlanır. Köhnə Lexa tərcüməçisinin <code>dictionary.json</code> faylını da idxal etmək olar.
+      </p>
+      <div className="mw-backup-actions">
+        <button type="button" className="btn-primary-sm" onClick={exportWords}>
+          İxrac et
+        </button>
+        <button type="button" className="btn-ghost-sm" onClick={() => fileRef.current?.click()}>
+          İdxal et
+        </button>
+        <button type="button" className={`btn-ghost-sm danger key-remove${confirmClear ? ' confirm' : ''}`} onClick={clear}>
+          {confirmClear ? 'Əminsən? Yenidən bas' : 'Təmizlə'}
+        </button>
+        <input ref={fileRef} type="file" accept=".json,application/json" hidden onChange={onFile} />
+      </div>
+      {status && <div className={`settings-status ${status.type}`}>{status.text}</div>}
+
+      {incoming && (
+        <Modal title="Sözləri idxal et" onClose={() => setIncoming(null)}>
+          <p className="modal-text">
+            Faylda <strong>{wordsOnly(incoming).length}</strong> söz tapıldı. Mövcud sözlərlə nə edilsin?
+          </p>
+          <div className="import-choices">
+            <button type="button" className="import-choice" onClick={() => confirmImport('merge')}>
+              <strong>Birləşdir</strong>
+              <span>Mövcud sözlər qalır, yalnız yenilər əlavə olunur</span>
+            </button>
+            <button type="button" className="import-choice danger" onClick={() => confirmImport('overwrite')}>
+              <strong>Əvəz et</strong>
+              <span>Mövcud sözlər silinir</span>
+            </button>
+          </div>
+          <div className="modal-actions">
+            <button type="button" className="btn-ghost-sm" onClick={() => setIncoming(null)}>
+              Ləğv et
+            </button>
+          </div>
+        </Modal>
+      )}
+    </section>
   );
 }

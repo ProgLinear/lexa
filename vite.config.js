@@ -10,7 +10,8 @@ const CSP = [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   "img-src 'self' data:",
-  "connect-src 'self' https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com https://openrouter.ai",
+  // AI provayderləri (Study Friend) və tərcümə xidmətləri (Sözlərim)
+  "connect-src 'self' https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com https://openrouter.ai https://translate.googleapis.com https://api.mymemory.translated.net",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",

@@ -6,7 +6,7 @@ const DEVELOPER = {
   github: 'https://github.com/ProgLinear',
   linkedin: 'https://www.linkedin.com/in/omar-karimov', // boşdursa göstərilmir
 };
-const REPO = 'https://github.com/ProgLinear/lexa-ngsl';
+const REPO = 'https://github.com/ProgLinear/lexa';
 
 const TEXT = {
   az: {
@@ -17,6 +17,7 @@ const TEXT = {
       'Söz siyahısı NGSL (New General Service List) əsasındadır: bu sözlər gündəlik ingilis mətninin təxminən 92%-ni əhatə edir.',
       'Məqsəd hər gün kiçik bir addım atmaqdır. Gün sadəcə hədəfdir: istədiyin qədər dərs keçə bilərsən.',
       'Study Friend ilə öyrəndiyin sözləri söhbətdə işlədir, səhvlərini dərhal görürsən.',
+      'Sözlərim bölməsində istənilən sözü tərcümə edib öz şəxsi lüğətini yarada bilərsən.',
     ],
     devTitle: 'Developer',
     source: 'Mənbə kodu',
@@ -30,6 +31,7 @@ const TEXT = {
       'The word list is based on the NGSL (New General Service List), which covers about 92% of everyday English text.',
       'The idea is one small step every day. The "day" is only a target: you can complete as many lessons as you like.',
       'With Study Friend you use the words you have learned in conversation and see your mistakes right away.',
+      'In My words (Sözlərim) you can translate any word and build your own personal dictionary.',
     ],
     devTitle: 'Developer',
     source: 'Source code',

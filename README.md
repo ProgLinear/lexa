@@ -2,7 +2,7 @@
 
 A simple web app for learning the **2,833 most common English words**, 15 words a day, with **Azerbaijani translations**.
 
-🔗 **Live demo:** https://proglinear.github.io/lexa-ngsl/
+🔗 **Live demo:** https://proglinear.github.io/lexa/
 
 ## Why Lexa?
 
@@ -20,6 +20,14 @@ The idea is simple: **one small step every day**. 15 words take about 15–20 mi
 - **Dictionary.** Every word in one searchable, filterable list.
   - Double-click a word to mark it as **read**.
   - Right-click it (or use the bookmark on a lesson card) to add it to your **to-learn** list.
+- **Sözlərim (My words).** A built-in English → Azerbaijani translator and your own personal dictionary.
+  - Type a word or phrase and press `Enter`; the result appears on a card with pronunciation (🔊), **Copy** and **Add to My words**. `Right Shift` + `Enter` saves the last translation straight away.
+  - Two engines, switchable next to the language pills: **Google** (free) and **✦ AI** (uses the same API key as Study Friend). Words you have saved are looked up first; MyMemory is the fallback when Google is unavailable.
+  - Google shows every meaning grouped by part of speech (with English hints for each sense) and alternative translations for phrases. For NGSL words, Lexa's own hand-picked translation is used as the main one.
+  - AI gives a context-aware, natural translation, the main senses by part of speech, two example sentences and a usage tip when it helps.
+  - Click meanings to add or remove them, or edit the translation by hand before saving.
+  - Search, sort (newest, oldest, A–Z, favourites, longest), star favourites, add words by hand, and group them with date or title **separators** you can drag into place.
+  - Export / import your words as a `.json` file in **Settings**. Backups from the old Lexa translator (`dictionary.json` or its export files) can be imported too.
 - **Study Friend.** Chat in English with the words you know. Grammar mistakes that matter are marked in red, with the correct version in green and a short explanation in Azerbaijani. Uses your own API key from Claude, OpenAI, Gemini or OpenRouter.
 - **Settings.** One field for your API key (provider detected automatically) and an automatic or manual model / effort choice.
 - **Progress is saved in your browser.** No account or server needed.
@@ -30,8 +38,8 @@ The idea is simple: **one small step every day**. 15 words take about 15–20 mi
 The only requirement is [Docker](https://docs.docker.com/get-docker/).
 
 ```bash
-git clone https://github.com/ProgLinear/lexa-ngsl.git
-cd lexa-ngsl
+git clone https://github.com/ProgLinear/lexa.git
+cd lexa
 docker build -t lexa .
 docker run -d -p 8080:8080 --name lexa lexa
 ```
@@ -71,7 +79,8 @@ npm run preview    # preview the production build locally
 | [Vite 7](https://vite.dev/) | Dev server and build |
 | [canvas-confetti](https://github.com/catdad/canvas-confetti) | Confetti when a lesson is finished |
 | Web Speech API | Pronunciation (the browser's built-in voices) |
-| localStorage | Saving progress, word marks, chat and settings |
+| Google Translate (`translate.googleapis.com`), [MyMemory](https://mymemory.translated.net/), or your AI provider | Translations in Sözlərim, called directly from the browser |
+| localStorage | Saving progress, word marks, My words, chat and settings |
 | Docker + nginx | Serving the static build in a container |
 | GitHub Actions + Pages | Automatic deployment |
 | [Claude API](https://platform.claude.com/) via [`@anthropic-ai/sdk`](https://github.com/anthropics/anthropic-sdk-typescript); OpenAI, Gemini and OpenRouter via their OpenAI-compatible APIs | Study Friend conversations and grammar corrections |
@@ -88,12 +97,17 @@ src/
     Path.jsx              # Learning path (timeline)
     Lesson.jsx            # Flashcards and the completion screen
     Dictionary.jsx        # Dictionary, filters, right-click menu
+    MyWords.jsx           # Sözlərim: translator and personal dictionary
+    Modal.jsx             # Dialog window
+    Toast.jsx             # Short notifications
     StudyFriend.jsx       # Study Friend chat with grammar corrections
-    Settings.jsx          # API key, model and effort settings
+    Settings.jsx          # API key, model / effort, My words backup
     Explain.jsx           # ✦ word explanation panel on lesson cards
   lib/
     lessons.js            # Splits words into 15-word lessons and chapters
     progress.js           # Read/write localStorage
+    mywords.js            # My words: storage, import / export, editing
+    translate.js          # Translation: My words → Google → MyMemory
     speak.js              # Pronunciation
     friend.js             # Study Friend prompt
     ai.js                 # AI providers: Claude, OpenAI, Gemini, OpenRouter
@@ -133,6 +147,7 @@ How it works and what it costs:
 ## Good to know
 
 - **Study Friend corrections come from AI** and can occasionally be wrong; switch to manual mode in Settings and pick a stronger model or higher effort if you notice that.
+- **Translations in Sözlərim are sent to Google Translate** (or MyMemory if Google fails), or to your AI provider when the ✦ AI engine is on (billed to your key, usually a fraction of a cent). Only the text you type in the translator is sent; nothing else. Saved words stay in your browser.
 - **Progress lives only in this browser.** Clearing browser data or opening the app on another device starts from zero; there is no sync.
 - **Translations and word explanations were generated with AI** and have not been fully reviewed by hand. Words with many meanings (like `right` or `set`) only list the main 1–3 meanings, and grammar words such as `the` or `of` get an approximate explanation rather than a translation. If you spot a mistake, please open an issue or a pull request.
 - **Pronunciation depends on your system.** If no English voice is installed (common on Linux), the 🔊 button may stay silent. It works best in Chrome and Edge.
